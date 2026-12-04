@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Aludra
  * Plugin URI: https://github.com/imagewize/aludra
- * Description: Everything a page builder gives you, inside the editor you already have: 35 blocks, 22 section patterns and 8 page layouts. No second editor, no shortcodes, any theme.
+ * Description: Everything a page builder gives you, inside the editor you already have: 36 blocks, 22 section patterns and 8 page layouts. No second editor, no shortcodes, any theme.
  * Version: 2.44.0
  * Requires at least: 7.0
  * Requires PHP: 7.4
@@ -31,6 +31,7 @@ require_once ALUDRA_PLUGIN_DIR . 'includes/woocommerce.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/block-hooks.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/palette.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/abilities.php';
+require_once ALUDRA_PLUGIN_DIR . 'includes/svg.php';
 
 // Load admin settings page.
 if ( is_admin() ) {
@@ -193,6 +194,7 @@ add_action(
 				'stat-item'              => true,
 				'spine-section'          => true,
 				'split-section'          => true,
+				'svg'                    => true,
 				'comparison-table'       => true,
 				'comparison-row'         => true,
 				'comparison-cell'        => true,
