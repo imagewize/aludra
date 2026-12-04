@@ -532,14 +532,15 @@ function aludra_is_store_pattern_file( $pattern_file ) {
  * new pattern file needs no change here to land in the right place.
  *
  * @param string $pattern_glob Glob relative to the patterns directory.
+ * @param string $dir          Pattern directory relative to the plugin root.
  * @return void
  */
-function aludra_register_pattern_files( $pattern_glob ) {
+function aludra_register_pattern_files( $pattern_glob, $dir = 'patterns' ) {
 	if ( ! function_exists( 'register_block_pattern' ) ) {
 		return;
 	}
 
-	$patterns_dir = ALUDRA_PLUGIN_DIR . 'patterns';
+	$patterns_dir = ALUDRA_PLUGIN_DIR . $dir;
 
 	if ( ! is_dir( $patterns_dir ) ) {
 		return;
@@ -619,9 +620,39 @@ add_action(
 		aludra_register_pattern_files( 'carousel-*.php' );
 		aludra_register_pattern_files( 'header-*.php' );
 		aludra_register_pattern_files( 'footer-*.php' );
+
+		if ( aludra_dev_patterns_enabled() ) {
+			aludra_register_pattern_files( '*.php', 'patterns-dev' );
+		}
 	},
 	10
 );
+
+/**
+ * Whether to register the development reference patterns (patterns-dev/*.php).
+ *
+ * The patterns-dev/ folder holds an example for every block and style
+ * variation that no shipped pattern shows, so a developer or a coding agent can copy a block's
+ * exact saved markup and see every variation in the inserter. The folder is
+ * excluded from the release zip (.distignore) and from Composer archives
+ * (.gitattributes), so it only exists in a Git checkout. Even there it is
+ * registered only on a local or development site, or when the site sets
+ * ALUDRA_DEV_PATTERNS to true (e.g. a Valet site, whose environment type
+ * defaults to production). ALUDRA_DEV_PATTERNS set to false turns it off.
+ *
+ * @return bool
+ */
+function aludra_dev_patterns_enabled() {
+	if ( ! is_dir( ALUDRA_PLUGIN_DIR . 'patterns-dev' ) ) {
+		return false;
+	}
+
+	if ( defined( 'ALUDRA_DEV_PATTERNS' ) ) {
+		return (bool) ALUDRA_DEV_PATTERNS;
+	}
+
+	return in_array( wp_get_environment_type(), array( 'local', 'development' ), true );
+}
 
 /**
  * Register block patterns category and load pattern files
@@ -673,6 +704,13 @@ add_action(
 					__( 'Mega menu patterns for navigation template parts.', 'aludra' ),
 				),
 			);
+
+			if ( aludra_dev_patterns_enabled() ) {
+				$pattern_categories['aludra-dev'] = array(
+					__( 'Aludra: Dev Examples', 'aludra' ),
+					__( 'Development reference: blocks and style variations no shipped pattern shows.', 'aludra' ),
+				);
+			}
 
 			// Store sections are only offered where WooCommerce can render them.
 			if ( aludra_woocommerce_active() ) {

@@ -9,6 +9,7 @@
 /docs export-ignore
 /designs export-ignore
 /bin export-ignore
+/patterns-dev export-ignore
 /.agents export-ignore
 /.vibe export-ignore
 /.github export-ignore

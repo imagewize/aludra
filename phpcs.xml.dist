@@ -18,6 +18,7 @@
     <exclude-pattern>*/blocks/*/build/*</exclude-pattern>
     <exclude-pattern>*/blocks/carousel/slick/*</exclude-pattern>
     <exclude-pattern>*/patterns/*</exclude-pattern>
+    <exclude-pattern>*/patterns-dev/*</exclude-pattern>
 
     <!-- Minimum PHP version -->
     <config name="minimum_supported_wp_version" value="6.7"/>
