@@ -403,6 +403,23 @@ npm run validate:file patterns/page-homepage.php   # one pattern
 
 Each pattern takes ~60s (real editor, real login), so a full run is a few minutes.
 
+**Login rejected ("The password you entered for the username admin is incorrect").**
+Sentinel logs in as `admin` with the `admin_password` from the Trellis vault. When the
+demo database has been pulled from production, `admin` has production's password and
+the vault no longer matches. Don't change `admin`'s password and don't touch the vault.
+Use a temporary administrator for the run and delete it afterwards (the usernames
+allow only lowercase letters and digits; pass each `wp` argument separately to
+`trellis vm shell`, not as one quoted string):
+
+```bash
+cd ~/code/imagewize.com/trellis
+trellis vm shell --workdir /srv/www/demo.imagewize.com/current -- wp user create sentineltmp sentineltmp@example.com --role=administrator --user_pass=<random> --url=demo.imagewize.test/aviendha/
+cd ~/code/aludra
+npm run validate -- --user=sentineltmp --pass=<random>
+cd ~/code/imagewize.com/trellis
+trellis vm shell --workdir /srv/www/demo.imagewize.com/current -- wp user delete sentineltmp --network --yes
+```
+
 **Two kinds of failure, and only one of them takes the `savedContent` fix.**
 Read the log's error entries before reaching for it:
 
