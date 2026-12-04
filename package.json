@@ -7,7 +7,10 @@
     "validate": "sentinel --trellis --trellis-dir=$HOME/code/imagewize.com/trellis --site=demo.imagewize.com --subsite=aviendha --log patterns/",
     "validate:new": "sentinel --trellis --trellis-dir=$HOME/code/imagewize.com/trellis --site=demo.imagewize.com --subsite=aviendha --cache --log patterns/",
     "validate:file": "sentinel --trellis --trellis-dir=$HOME/code/imagewize.com/trellis --site=demo.imagewize.com --subsite=aviendha",
-    "validate:clear-cache": "sentinel --clear-cache"
+    "validate:clear-cache": "sentinel --clear-cache",
+    "catalog": "node bin/build-catalog.mjs",
+    "catalog:check": "node bin/build-catalog.mjs --check",
+    "validate:dev": "sentinel --trellis --trellis-dir=$HOME/code/imagewize.com/trellis --site=demo.imagewize.com --subsite=aviendha --log patterns-dev/"
   },
   "devDependencies": {
     "@imwz/wp-pattern-sentinel": "^1.2.1",

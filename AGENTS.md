@@ -100,6 +100,9 @@ install they have Aludra installed on; adjust paths and site names accordingly.
   writes) rather than hand-editing markup — see CLAUDE.md "Validate Patterns Before Opening
   a PR" for the procedure and the usual causes (sourced attributes duplicated in the block
   comment, attributes equal to defaults, class order, deprecated attribute forms).
+- **Dev examples and the catalog:** `patterns-dev/` holds unshipped examples for blocks and
+  style variations no shipped pattern shows (`npm run validate:dev`). `docs/catalog.md` is
+  generated: run `npm run catalog` after changing a block or pattern, never edit it by hand.
 - **Separator blocks:** Use WordPress 6.7+ compatible format without inline opacity styles:
   - Correct: `<!-- wp:separator {"className":"is-style-wide"} --><hr class="wp-block-separator has-alpha-channel-opacity is-style-wide"/><!-- /wp:separator -->`
   - Avoid: Custom background colors and opacity in inline styles (causes validation errors)

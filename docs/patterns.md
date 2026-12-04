@@ -16,6 +16,8 @@ Blocks are the raw components; **patterns** are what you actually build a page f
 
 Every content block is reachable as one of these. The two that are not — Mega Menu and Search Overlay Trigger — belong to a navigation template part rather than to a page; Mega Menu has its own eight template-part patterns below.
 
+**Dev examples** (`patterns-dev/*.php`, not shipped) — in a Git checkout, one example for each block and style variation the patterns above don't show, such as Photo Grid and the light styles of the dark blocks. They appear under **Aludra: Dev Examples** on a local or development site, or when `ALUDRA_DEV_PATTERNS` is `true`. The [block catalog](catalog.md) lists every block with its styles, parts and example patterns.
+
 **Header and footer patterns** (`patterns/header-*.php`, `patterns/footer-*.php`) — offered under **Replace** when you select a theme's header or footer template part in the Site Editor, in any block theme. They paint with the theme's own palette and fonts, and switch layouts per screen size with WordPress's built-in per-viewport block visibility (WordPress 7.0+), so nothing extra loads.
 
 | Pattern | What it holds | Responsive behaviour |
