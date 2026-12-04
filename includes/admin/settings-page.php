@@ -124,6 +124,7 @@ function aludra_get_default_settings() {
 		'feature-list-grid'      => true,
 		'contact-section'        => true,
 		'hero-banner'            => true,
+		'hero-photo'             => true,
 		'cta-banner'             => true,
 		'about'                  => true,
 		'services-block'         => true,
@@ -244,6 +245,11 @@ function aludra_get_available_blocks() {
 		'hero-banner'            => array(
 			'label'       => __( 'Hero Banner', 'aludra' ),
 			'description' => __( 'Dark full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons.', 'aludra' ),
+			'category'    => 'aludra-hero',
+		),
+		'hero-photo'             => array(
+			'label'       => __( 'Hero Photo', 'aludra' ),
+			'description' => __( 'Full-bleed photo hero with an overlay, eyebrow, heading, lead text and CTA buttons over the image.', 'aludra' ),
 			'category'    => 'aludra-hero',
 		),
 		'cta-banner'             => array(
@@ -413,6 +419,7 @@ function aludra_get_block_glyph( $slug ) {
 		'feature-list-grid'      => '<path d="M5 7l1.5 1.5L9 6M5 13l1.5 1.5L9 12M5 19l1.5 1.5L9 18" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 7h8M12 13h8M12 19h6" stroke-linecap="round"/>',
 		'contact-section'        => '<rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3 8l9 6 9-6" stroke-linecap="round" stroke-linejoin="round"/>',
 		'hero-banner'            => '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 9h6M7 12.5h10M7 16h4" stroke-linecap="round"/>',
+		'hero-photo'             => '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M3 16l5-5 4 4 3-3 6 6" stroke-linejoin="round"/><circle cx="16" cy="8.5" r="1.5"/>',
 		'cta-banner'             => '<rect x="3" y="7" width="18" height="10" rx="1.5"/><path d="M8 12h5" stroke-linecap="round"/><rect x="15" y="10.5" width="3" height="3" rx="0.5"/>',
 		'about'                  => '<rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 8h10M7 11h10" stroke-linecap="round"/><circle cx="8.5" cy="15" r="0.9"/><circle cx="8.5" cy="18" r="0.9"/><path d="M11 15h6M11 18h6" stroke-linecap="round"/>',
 		'services-block'         => '<rect x="3" y="4" width="8" height="7" rx="1.5"/><rect x="13" y="4" width="8" height="7" rx="1.5"/><rect x="3" y="13" width="8" height="7" rx="1.5"/><rect x="13" y="13" width="8" height="7" rx="1.5"/>',

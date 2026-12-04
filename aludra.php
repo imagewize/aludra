@@ -180,6 +180,7 @@ add_action(
 				'feature-list-grid'      => true,
 				'contact-section'        => true,
 				'hero-banner'            => true,
+				'hero-photo'             => true,
 				'cta-banner'             => true,
 				'about'                  => true,
 				'services-block'         => true,
