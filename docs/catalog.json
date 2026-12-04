@@ -1,0 +1,1979 @@
+{
+	"blocks": [
+		{
+			"name": "aludra/about",
+			"title": "About Section",
+			"category": "aludra-layout",
+			"description": "Full-width about/value-proposition section with heading, lead text, an offer list, and closing copy — colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [],
+			"innerBlocks": [
+				"core/heading",
+				"core/list",
+				"core/list-item",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"contrast",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-about.php",
+					"title": "Section: About",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/carousel",
+			"title": "Carousel",
+			"category": "aludra-layout",
+			"description": "Create a customizable slideshow of content with this carousel block.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [
+				"aludra/slide",
+				"core/block-editor"
+			],
+			"colorSlugs": [
+				"border-light",
+				"main-accent",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/carousel-hero-carousel.php",
+					"title": "Hero Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-portfolio-showcase.php",
+					"title": "Portfolio Showcase",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-product-gallery.php",
+					"title": "Product Gallery with Thumbnails",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-team-members.php",
+					"title": "Team Members Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-testimonial-carousel.php",
+					"title": "Testimonial Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-client-carousel.php",
+					"title": "Section: Client Carousel",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/comparison-cell",
+			"title": "Comparison Cell",
+			"category": "aludra-proof",
+			"description": "One vendor's answer for a single row of a comparison table — a short heading plus a description. The first cell in every row is styled as the highlighted column automatically.",
+			"parent": [
+				"aludra/comparison-row"
+			],
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"body",
+				"heading"
+			],
+			"innerBlocks": [
+				"core/bold",
+				"core/italic"
+			],
+			"colorSlugs": [
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-comparison.php",
+					"title": "Section: Comparison Table",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/comparison-row",
+			"title": "Comparison Row",
+			"category": "aludra-proof",
+			"description": "One structural parameter in a comparison table — a label plus four fixed answer cells (yours, then three competitors). Tag it with a category to control which filter pill reveals it.",
+			"parent": [
+				"aludra/comparison-table"
+			],
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"key",
+				"label",
+				"param"
+			],
+			"innerBlocks": [
+				"aludra/comparison-cell"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"primary-accent",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-comparison.php",
+					"title": "Section: Comparison Table",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/comparison-table",
+			"title": "Comparison Table",
+			"category": "aludra-proof",
+			"description": "A filterable spec-sheet comparison: a centred header, a row of pills that filter the table by category, and a bordered table with your own column highlighted against up to three competitors.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"eyebrow",
+				"head-cell",
+				"head-cell--ours",
+				"head-cell--param",
+				"head-cell--v1",
+				"head-cell--v2",
+				"head-cell--v3",
+				"header",
+				"heading",
+				"lead",
+				"pills",
+				"pills-note",
+				"row",
+				"row--head",
+				"shell",
+				"surface"
+			],
+			"innerBlocks": [
+				"aludra/comparison-cell",
+				"aludra/comparison-row",
+				"core/italic",
+				"core/link"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"primary",
+				"primary-accent",
+				"secondary",
+				"tertiary",
+				"white"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-comparison.php",
+					"title": "Section: Comparison Table",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/contact-section",
+			"title": "Contact Section",
+			"category": "aludra-convert",
+			"description": "Contact section with info column and Contact Form 7 form card. Dark by default; the Light style gives a white-ground variant.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"light"
+			],
+			"defaultBackground": "main",
+			"parts": [
+				"card",
+				"details",
+				"grid",
+				"heading",
+				"info",
+				"info-heading",
+				"info-text",
+				"inner",
+				"intro",
+				"label",
+				"sub"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph",
+				"core/shortcode"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"main",
+				"primary",
+				"primary-alt",
+				"secondary",
+				"white"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-contact.php",
+					"title": "Contact Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-contact.php",
+					"title": "Section: Contact",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns-dev/contact-section-light.php",
+					"title": "Dev: Contact Section, Light style",
+					"styles": [
+						"light"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/cta-banner",
+			"title": "CTA Banner",
+			"category": "aludra-convert",
+			"description": "Full-width call-to-action band with heading, lead text, and button — colours adapt to the active theme's palette. Dark by default; the Light style gives a white-ground variant.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"light"
+			],
+			"defaultBackground": "primary",
+			"parts": [
+				"content",
+				"ctas",
+				"lead",
+				"title"
+			],
+			"innerBlocks": [
+				"core/button",
+				"core/buttons",
+				"core/heading",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"contrast",
+				"primary",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/footer-cta.php",
+					"title": "Footer: Call to Action",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-cta-banner.php",
+					"title": "Section: CTA Banner",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns-dev/cta-banner-light.php",
+					"title": "Dev: CTA Banner, Light style",
+					"styles": [
+						"light"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/cta-columns",
+			"title": "CTA Columns",
+			"category": "aludra-convert",
+			"description": "Dual call-to-action cards with headings, descriptions, and buttons",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"button--large",
+				"buttons",
+				"buttons--accent",
+				"buttons--dark",
+				"cards",
+				"description",
+				"heading"
+			],
+			"innerBlocks": [
+				"core/button",
+				"core/buttons",
+				"core/column",
+				"core/columns",
+				"core/heading",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main",
+				"primary-accent",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-cta-columns.php",
+					"title": "Section: CTA Columns",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/faq-tab-answer",
+			"title": "FAQ Tab Answer",
+			"category": "aludra-convert",
+			"description": "A single FAQ tab answer with customizable content.",
+			"parent": [
+				"aludra/faq-tabs"
+			],
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [
+				"core/paragraph"
+			],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-faq.php",
+					"title": "Section: FAQ",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/faq-tabs",
+			"title": "FAQ Tabs",
+			"category": "aludra-convert",
+			"description": "FAQ list with vertical tab navigation, a stacked accordion, or native <details> elements that need no JavaScript.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [
+				"aludra/faq-tab-answer",
+				"core/block-editor",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"primary",
+				"secondary",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-faq.php",
+					"title": "Section: FAQ",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/feature-cards",
+			"title": "Feature Cards",
+			"category": "aludra-features",
+			"description": "A responsive grid of feature highlight cards with icons, hover effects, and a section header.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "tertiary",
+			"parts": [
+				"eyebrow",
+				"grid",
+				"header",
+				"inner",
+				"lead"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main",
+				"main-accent",
+				"primary",
+				"primary-accent",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-capabilities.php",
+					"title": "Section: Capability Cards",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/feature-list-grid",
+			"title": "Feature List Grid",
+			"category": "aludra-features",
+			"description": "Display features in a 2-column grid with checkmarks and hover effects.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"card",
+				"columns",
+				"list"
+			],
+			"innerBlocks": [
+				"core/column",
+				"core/columns",
+				"core/group",
+				"core/heading",
+				"core/list"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"primary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-feature-list.php",
+					"title": "Section: Feature List",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/free-shipping-bar",
+			"title": "Free Shipping Progress",
+			"category": "aludra-convert",
+			"description": "Shows how far the WooCommerce cart is from free shipping, with a progress bar that updates as items are added or removed. Needs WooCommerce and a free shipping method with a minimum order amount.",
+			"parent": null,
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"fill",
+				"text",
+				"track"
+			],
+			"innerBlocks": [],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns-dev/free-shipping-bar.php",
+					"title": "Dev: Free Shipping Bar",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/hero-banner",
+			"title": "Hero Banner",
+			"category": "aludra-hero",
+			"description": "Full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons. Dark by default; the Canvas style gives a light, centred variant.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"canvas"
+			],
+			"defaultBackground": "main",
+			"parts": [
+				"content",
+				"ctas",
+				"eyebrow",
+				"lead",
+				"title"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/button",
+				"core/buttons",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"main",
+				"primary",
+				"primary-alt",
+				"secondary",
+				"white"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-hero-banner.php",
+					"title": "Section: Hero Banner",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns-dev/hero-banner-canvas.php",
+					"title": "Dev: Hero Banner, Canvas style",
+					"styles": [
+						"canvas"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/hero-split",
+			"title": "Hero Split",
+			"category": "aludra-hero",
+			"description": "Split-pane hero with heading, lead text, and a button on one side, and a desktop/mobile image pair on the other — colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"night"
+			],
+			"defaultBackground": null,
+			"parts": [
+				"check",
+				"content",
+				"ctas",
+				"eyebrow",
+				"image",
+				"image--desktop",
+				"image--mobile",
+				"inner",
+				"lead",
+				"media",
+				"title",
+				"trust"
+			],
+			"innerBlocks": [
+				"core/button",
+				"core/buttons",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"accent",
+				"base",
+				"contrast",
+				"main",
+				"primary",
+				"secondary",
+				"terracotta"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"night"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"night"
+					]
+				},
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"night"
+					]
+				},
+				{
+					"file": "patterns/section-hero-split.php",
+					"title": "Section: Split Hero",
+					"styles": [
+						"night"
+					]
+				},
+				{
+					"file": "patterns/section-woo-hero.php",
+					"title": "Section: Store Hero",
+					"styles": [
+						"night"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/icon-grid",
+			"title": "Icon Grid",
+			"category": "aludra-features",
+			"description": "Responsive auto-fit grid of icon + text items with an eyebrow, title, and lead.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [
+				"grid",
+				"icon",
+				"inner",
+				"item",
+				"label",
+				"lead",
+				"text",
+				"title"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main",
+				"main-accent",
+				"primary",
+				"primary-accent",
+				"terracotta",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-icon-grid.php",
+					"title": "Section: Before and After Icon Grids",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/instagram-embed",
+			"title": "Instagram Embed",
+			"category": "aludra-proof",
+			"description": "Live Instagram profile feed via Instagram's own public embed iframe — no developer app or API key. Loads only after a visitor clicks 'Load feed', so nothing from instagram.com fires before consent. Unofficial and undocumented by Meta: this is the same kind of endpoint that broke without notice in 2020 (Meta's old oEmbed shutdown) — verify it still works before relying on it, and always give the client a plain profile link as a fallback.",
+			"parent": null,
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [
+				"fallback",
+				"frame",
+				"hint",
+				"inspector-note",
+				"load-btn",
+				"placeholder"
+			],
+			"innerBlocks": [],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"primary",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns-dev/instagram-embed.php",
+					"title": "Dev: Instagram Embed",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/load-waterfall",
+			"title": "Load Waterfall",
+			"category": "aludra-hero",
+			"description": "A network load-time waterfall panel with an animated LCP marker, for hero sections that need to show off site speed.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [],
+			"innerBlocks": [],
+			"colorSlugs": [
+				"accent",
+				"base",
+				"border-light",
+				"contrast",
+				"main",
+				"main-accent",
+				"primary",
+				"sand-deep",
+				"secondary",
+				"terracotta",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-hero-split.php",
+					"title": "Section: Split Hero",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-split.php",
+					"title": "Section: Split with Steps",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/mega-menu",
+			"title": "Mega Menu",
+			"category": "aludra-navigation",
+			"description": "Create dynamic mega menus with template parts and advanced styling options.",
+			"parent": [
+				"core/navigation",
+				"aludra/nav-builder"
+			],
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"backdrop",
+				"layout-panel",
+				"panel",
+				"settings-panel",
+				"toggle",
+				"toggle-icon",
+				"trigger"
+			],
+			"innerBlocks": [
+				"aludra/mega-menu",
+				"core/bold",
+				"core/image",
+				"core/italic",
+				"core/strikethrough"
+			],
+			"colorSlugs": [
+				"base"
+			],
+			"examples": [
+				{
+					"file": "patterns/header-mega-menu.php",
+					"title": "Header: Mega Menu",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/photo-grid",
+			"title": "Photo Grid",
+			"category": "aludra-proof",
+			"description": "Full-width band with a heading, a follow link, and a tight square photo grid — for an Instagram-style feed section. Fully static: drop in your own photos, no API key or live connection to maintain. Colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [
+				"content",
+				"grid",
+				"lead",
+				"photo",
+				"title"
+			],
+			"innerBlocks": [
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"contrast",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns-dev/photo-grid.php",
+					"title": "Dev: Photo Grid",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/pricing-tiers",
+			"title": "Pricing Tiers",
+			"category": "aludra-convert",
+			"description": "Display pricing options in a multi-column comparison layout (default: 3 columns) with featured tier highlighting — as separate cards (default) or as one bordered spec sheet split by internal hairlines.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"cards (default)",
+				"spec-sheet"
+			],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [
+				"core/button",
+				"core/buttons",
+				"core/column",
+				"core/columns",
+				"core/group",
+				"core/heading",
+				"core/paragraph",
+				"core/spacer"
+			],
+			"colorSlugs": [
+				"accent",
+				"base",
+				"border-light",
+				"primary",
+				"primary-accent",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"spec-sheet"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"spec-sheet"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"spec-sheet"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"spec-sheet"
+					]
+				},
+				{
+					"file": "patterns/section-pricing.php",
+					"title": "Section: Pricing Tiers",
+					"styles": [
+						"spec-sheet"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/review-profiles",
+			"title": "Review Profiles",
+			"category": "aludra-proof",
+			"description": "Full-width client review section with a heading and a row of quotes — as round avatar photos (default) or as avatar-free quote cards with role and sector attribution. Colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"avatars (default)",
+				"quotes"
+			],
+			"defaultBackground": "primary",
+			"parts": [
+				"avatar",
+				"content",
+				"grid",
+				"item",
+				"quote",
+				"title"
+			],
+			"innerBlocks": [
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"contrast",
+				"primary",
+				"sand-deep",
+				"secondary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"quotes"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"quotes"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"quotes"
+					]
+				},
+				{
+					"file": "patterns/section-reviews.php",
+					"title": "Section: Client Reviews",
+					"styles": [
+						"quotes"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/search-overlay-trigger",
+			"title": "Search Overlay Trigger",
+			"category": "aludra-navigation",
+			"description": "A search icon that opens a full-screen search overlay when clicked.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns/header-search.php",
+					"title": "Header: Search and Social",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/service-blocks",
+			"title": "Service Detail Cards",
+			"category": "aludra-features",
+			"description": "Stacked, numbered service cards with a heading, description, and checklist — colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"steps"
+			],
+			"defaultBackground": null,
+			"parts": [
+				"inner",
+				"label",
+				"lead",
+				"list",
+				"title"
+			],
+			"innerBlocks": [
+				"core/group",
+				"core/heading",
+				"core/list",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"main",
+				"main-accent",
+				"primary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-service-details.php",
+					"title": "Section: Service Detail Cards",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-split.php",
+					"title": "Section: Split with Steps",
+					"styles": [
+						"steps"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/service-intro",
+			"title": "Service Intro",
+			"category": "aludra-layout",
+			"description": "Introductory text section for service pages — constrained width, colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [
+				"inner"
+			],
+			"innerBlocks": [
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main",
+				"main-accent"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-service-intro.php",
+					"title": "Section: Service Intro",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/services-block",
+			"title": "Services Block",
+			"category": "aludra-features",
+			"description": "Section header with icon, heading, and text services — as a two-per-row card grid (default) or as a numbered hairline list. Colours adapt to the active theme's palette.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"cards (default)",
+				"list"
+			],
+			"defaultBackground": "tertiary",
+			"parts": [
+				"card",
+				"content",
+				"grid",
+				"header",
+				"icon",
+				"inner",
+				"lead"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"main",
+				"main-accent",
+				"primary",
+				"primary-accent",
+				"secondary",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"list"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"list"
+					]
+				},
+				{
+					"file": "patterns/section-services.php",
+					"title": "Section: Services Grid",
+					"styles": [
+						"list"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/slide",
+			"title": "Slide",
+			"category": "aludra-layout",
+			"description": "A single slide container that can hold any content within the carousel.",
+			"parent": [
+				"aludra/carousel"
+			],
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [
+				"core/block-editor"
+			],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns/carousel-hero-carousel.php",
+					"title": "Hero Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-portfolio-showcase.php",
+					"title": "Portfolio Showcase",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-product-gallery.php",
+					"title": "Product Gallery with Thumbnails",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-team-members.php",
+					"title": "Team Members Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/carousel-testimonial-carousel.php",
+					"title": "Testimonial Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-client-carousel.php",
+					"title": "Section: Client Carousel",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/spine-section",
+			"title": "Spine Section",
+			"category": "aludra-layout",
+			"description": "A page section with a sticky label/heading column on the left and its content on the right. Collapses to a single stacked column on narrow screens.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"aside",
+				"content",
+				"heading",
+				"label",
+				"shell",
+				"spine"
+			],
+			"innerBlocks": [
+				"core/italic",
+				"core/link"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"main-accent",
+				"secondary",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-pricing.php",
+					"title": "Pricing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-about.php",
+					"title": "Section: About",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-capabilities.php",
+					"title": "Section: Capability Cards",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-client-carousel.php",
+					"title": "Section: Client Carousel",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-faq.php",
+					"title": "Section: FAQ",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-feature-list.php",
+					"title": "Section: Feature List",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-icon-grid.php",
+					"title": "Section: Before and After Icon Grids",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-pricing.php",
+					"title": "Section: Pricing Tiers",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-reviews.php",
+					"title": "Section: Client Reviews",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-services.php",
+					"title": "Section: Services Grid",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/split-section",
+			"title": "Split Section",
+			"category": "aludra-layout",
+			"description": "A page section with a centred header and two panes — media on one side, content on the other. Collapses to a single stacked column on narrow screens.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"content",
+				"header",
+				"heading",
+				"label",
+				"lead",
+				"media",
+				"panes",
+				"shell"
+			],
+			"innerBlocks": [
+				"core/group",
+				"core/image",
+				"core/italic",
+				"core/link"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"main-accent",
+				"primary",
+				"secondary",
+				"tertiary"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-split.php",
+					"title": "Section: Split with Steps",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-woo-story.php",
+					"title": "Section: Store Story",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/stat-item",
+			"title": "Stat Item",
+			"category": "aludra-proof",
+			"description": "A single big-number stat with a caption, used inside Stat Rail.",
+			"parent": [
+				"aludra/stat-rail"
+			],
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-stat-rail.php",
+					"title": "Section: Stat Rail",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns-dev/stat-rail-light.php",
+					"title": "Dev: Stat Rail, Light style",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/stat-rail",
+			"title": "Stat Rail",
+			"category": "aludra-proof",
+			"description": "A full-width band of big-number stats with captions, for the seam between a hero and the rest of the page.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"light"
+			],
+			"defaultBackground": "main",
+			"parts": [
+				"shell"
+			],
+			"innerBlocks": [
+				"aludra/stat-item"
+			],
+			"colorSlugs": [
+				"accent",
+				"base",
+				"border-light",
+				"contrast",
+				"main",
+				"secondary",
+				"white"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-homepage.php",
+					"title": "Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-landing.php",
+					"title": "Landing Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-stat-rail.php",
+					"title": "Section: Stat Rail",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns-dev/stat-rail-light.php",
+					"title": "Dev: Stat Rail, Light style",
+					"styles": [
+						"light"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/sticky-add-to-cart",
+			"title": "Sticky Add to Cart",
+			"category": "aludra-convert",
+			"description": "A bar with the product name, price and a button that appears once the main add to cart form has scrolled out of view. Place it in the single product template.",
+			"parent": null,
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [],
+			"colorSlugs": [
+				"base",
+				"border-light"
+			],
+			"examples": [
+				{
+					"file": "patterns-dev/sticky-add-to-cart.php",
+					"title": "Dev: Sticky Add to Cart",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/testimonial-grid",
+			"title": "Testimonial Grid",
+			"category": "aludra-proof",
+			"description": "Display customer testimonials in a 3-column grid with metrics.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "primary-accent",
+			"parts": [
+				"author",
+				"card",
+				"company",
+				"metric",
+				"quote"
+			],
+			"innerBlocks": [
+				"core/block-editor",
+				"core/group",
+				"core/heading",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"border-light",
+				"primary",
+				"primary-accent"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-testimonials.php",
+					"title": "Section: Testimonial Grid",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-woo-testimonials.php",
+					"title": "Section: Store Testimonials",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/trust-bar",
+			"title": "Trust Bar",
+			"category": "aludra-proof",
+			"description": "Inline bar of trust-signal items (icon + text) that wraps on mobile.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [],
+			"defaultBackground": "base",
+			"parts": [
+				"inner",
+				"items"
+			],
+			"innerBlocks": [
+				"aludra/icon",
+				"core/group",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main"
+			],
+			"examples": [
+				{
+					"file": "patterns/page-about.php",
+					"title": "About Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-service.php",
+					"title": "Service Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-services.php",
+					"title": "Services Overview Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-store-home.php",
+					"title": "Store Homepage",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/page-team.php",
+					"title": "Team Page",
+					"styles": [
+						"default"
+					]
+				},
+				{
+					"file": "patterns/section-trust-bar.php",
+					"title": "Section: Trust Bar",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		}
+	]
+}
