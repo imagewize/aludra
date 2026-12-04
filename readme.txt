@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.44.0
+Stable tag: 2.45.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -256,6 +256,10 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.45.0 =
+* Added: Hero Photo block, a full-bleed photo hero with the eyebrow, heading, lead text and buttons over the image. The photo is a regular Image block, so alt text and responsive sizes work as usual. Light, medium or strong overlay, and a Centered style. New section pattern: Section: Hero Photo
+* Added: Inline SVG block, for illustrations in patterns. It prints an SVG from a file in your theme or from pasted markup, and cleans it on every page load (no scripts, event handlers, links or embedded images). It keeps the page's fonts and colours, unlike an image. Use it instead of a Custom HTML block, which loses its content in a pattern since WordPress 7.1. Pasted markup is kept only for users who may post unfiltered HTML, so themes should use a file
 
 = 2.44.0 =
 * Added: Abilities for coding agents. Five Abilities API abilities let an agent such as Claude Code, Codex or Mistral Vibe list Aludra's patterns and blocks, compose a page from them and check it, over the REST API with an application password. New pages are drafts. Turn it off with the `aludra_abilities_enabled` filter
