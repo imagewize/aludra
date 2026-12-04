@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "aludra/hero-photo",
+	"version": "1.0.0",
+	"title": "Hero Photo",
+	"category": "aludra-hero",
+	"icon": "format-image",
+	"description": "Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Centered style centres it.",
+	"keywords": [ "hero", "photo", "cover", "full bleed", "image", "banner" ],
+	"example": {},
+	"supports": {
+		"html": false,
+		"align": [ "wide", "full" ],
+		"anchor": true,
+		"spacing": {
+			"margin": true,
+			"padding": true
+		}
+	},
+	"styles": [
+		{ "name": "default", "label": "Bottom left", "isDefault": true },
+		{ "name": "centered", "label": "Centered" }
+	],
+	"textdomain": "aludra",
+	"editorScript": "file:./index.js",
+	"editorStyle": "file:./index.css",
+	"style": "file:./style-index.css",
+	"attributes": {
+		"overlay": {
+			"type": "string",
+			"enum": [ "light", "medium", "strong" ],
+			"default": "medium"
+		},
+		"align": {
+			"type": "string",
+			"default": "full"
+		},
+		"style": {
+			"type": "object",
+			"default": {
+				"spacing": {
+					"margin": { "top": "0", "bottom": "0" }
+				}
+			}
+		}
+	}
+}

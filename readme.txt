@@ -12,7 +12,7 @@ Ready-made sections and full page layouts for the WordPress block editor. No sec
 
 == Description ==
 
-Aludra is a page builder for the WordPress block editor — not a separate editing app bolted on top of it. 34 native blocks, 21 ready-made sections, 8 whole page layouts and 5 headers and footers, built and edited in the editor you already have. No shortcodes, no proprietary markup, and nothing that turns into a wall of broken tags the day you switch it off.
+Aludra is a page builder for the WordPress block editor — not a separate editing app bolted on top of it. 35 native blocks, 22 ready-made sections, 8 whole page layouts and 5 headers and footers, built and edited in the editor you already have. No shortcodes, no proprietary markup, and nothing that turns into a wall of broken tags the day you switch it off.
 
 A theme gives you the palette, the type and a default header and footer; Aludra gives you everything between them — the bands a page is actually made of: heroes, stat rails, trust bars, feature grids, pricing tiers, comparison tables, FAQs, reviews, contact sections and CTA bands — plus headers and footers to swap in when the theme's own are not enough.
 
@@ -25,7 +25,7 @@ You rarely start from an empty block. You pick a section — a hero that already
 * **21 section patterns** — one page band each, grouped into Heroes, Proof, Features & Services, Layout and Convert. Every content block has one
 * **8 page patterns** — homepage, landing, service, services overview, pricing, about, team and contact, offered when you create a new page
 * **5 header and footer patterns** — a header with a mega menu, a dark header with social icons and full-screen search, a shop header with account and mini cart (WooCommerce), a four-column link footer and a footer with a call-to-action band. Select the header or footer in the Site Editor and choose Replace to use one, in any block theme
-* **34 blocks** — grouped into six inserter categories that follow the order a page gets built in, and individually enable/disable-able under Settings → Aludra
+* **35 blocks** — grouped into six inserter categories that follow the order a page gets built in, and individually enable/disable-able under Settings → Aludra
 * **13 more patterns** — five pre-configured carousels and eight mega menu layouts for menu template parts
 * **Show or hide any section per device** — every Aludra block works with the block editor's own visibility controls, so a band can be hidden on mobile, tablet or desktop (WordPress 7.0 and later). No extra markup or scripts: core adds one class and one media query
 * **Different styles per device** — on WordPress 7.1 and later, switch the editor's preview to Tablet or Mobile and change a block's spacing, colours or typography for that device only. Works on every Aludra block with those settings
@@ -176,6 +176,11 @@ It's WordPress's official frontend reactivity system. The mega menu block uses i
 **Hero Banner Block**
 * Dark full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons
 * Theme color presets with fallbacks, so it renders correctly on any theme
+
+**Hero Photo Block**
+* Full-bleed photo hero: the photo fills the band edge to edge, with the eyebrow, heading, lead text and buttons over it
+* The photo is a regular Image block, so alt text, responsive sizes and the media library work as usual
+* Light, medium or strong overlay tinted with the theme's dark colour; a Centered style centres the text
 
 **Load Waterfall Block**
 * Animated network load-time waterfall panel with an LCP marker, for hero sections that need to show off site speed
