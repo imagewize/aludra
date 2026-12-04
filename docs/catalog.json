@@ -1122,7 +1122,6 @@
 				"trigger"
 			],
 			"innerBlocks": [
-				"aludra/mega-menu",
 				"core/bold",
 				"core/image",
 				"core/italic",
@@ -1893,6 +1892,28 @@
 				{
 					"file": "patterns-dev/sticky-add-to-cart.php",
 					"title": "Dev: Sticky Add to Cart",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
+			"name": "aludra/svg",
+			"title": "Inline SVG",
+			"category": "aludra-layout",
+			"description": "An inline SVG illustration, from pasted markup or a file in the active theme. Sanitised on every render; keeps the page's fonts and currentColor. Use it where a Custom HTML block would lose its content in a pattern.",
+			"parent": null,
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [],
+			"innerBlocks": [],
+			"colorSlugs": [],
+			"examples": [
+				{
+					"file": "patterns-dev/svg.php",
+					"title": "Dev: Inline SVG",
 					"styles": [
 						"default"
 					]

@@ -1,0 +1,51 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "aludra/svg",
+  "version": "1.0.0",
+  "title": "Inline SVG",
+  "category": "aludra-layout",
+  "icon": "art",
+  "description": "An inline SVG illustration, from pasted markup or a file in the active theme. Sanitised on every render; keeps the page's fonts and currentColor. Use it where a Custom HTML block would lose its content in a pattern.",
+  "keywords": [
+    "svg",
+    "illustration",
+    "drawing",
+    "vector",
+    "inline"
+  ],
+  "example": {},
+  "supports": {
+    "html": false,
+    "align": [
+      "left",
+      "center",
+      "right",
+      "wide",
+      "full"
+    ],
+    "anchor": true,
+    "spacing": {
+      "margin": true
+    }
+  },
+  "textdomain": "aludra",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css",
+  "render": "file:./render.php",
+  "attributes": {
+    "file": {
+      "type": "string",
+      "default": ""
+    },
+    "svg": {
+      "type": "string",
+      "default": ""
+    },
+    "label": {
+      "type": "string",
+      "default": ""
+    }
+  }
+}

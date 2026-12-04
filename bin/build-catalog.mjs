@@ -100,7 +100,7 @@ function blockEntry( dir, patterns ) {
 		styles: ( meta.styles || [] ).map( ( s ) => ( s.isDefault ? `${ s.name } (default)` : s.name ) ),
 		defaultBackground: defaultBackground( scss, `wp-block-aludra-${ short }` ),
 		parts: uniq( [ ...code.matchAll( new RegExp( `${ short }__([a-z0-9-]+)`, 'g' ) ) ].map( ( m ) => m[ 1 ] ) ),
-		innerBlocks: uniq( [ ...code.matchAll( /['"](core\/[a-z-]+|aludra\/[a-z-]+)['"]/g ) ].map( ( m ) => m[ 1 ] ) ),
+		innerBlocks: uniq( [ ...code.matchAll( /['"](core\/[a-z-]+|aludra\/[a-z-]+)['"]/g ) ].map( ( m ) => m[ 1 ] ) ).filter( ( n ) => n !== name ),
 		colorSlugs: uniq( [ ...scss.matchAll( /--wp--preset--color--([a-z0-9-]+)/g ) ].map( ( m ) => m[ 1 ] ) ),
 		examples,
 	};

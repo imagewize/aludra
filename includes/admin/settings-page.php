@@ -137,6 +137,7 @@ function aludra_get_default_settings() {
 		'stat-item'              => true,
 		'spine-section'          => true,
 		'split-section'          => true,
+		'svg'                    => true,
 		'comparison-table'       => true,
 		'comparison-row'         => true,
 		'comparison-cell'        => true,
@@ -313,6 +314,11 @@ function aludra_get_available_blocks() {
 			'description' => __( 'Layout host: a centred header above two panes, media on one side and content on the other.', 'aludra' ),
 			'category'    => 'aludra-layout',
 		),
+		'svg'                    => array(
+			'label'       => __( 'Inline SVG', 'aludra' ),
+			'description' => __( 'An inline SVG illustration from pasted markup or a theme file, sanitised on every render.', 'aludra' ),
+			'category'    => 'aludra-layout',
+		),
 		'comparison-table'       => array(
 			'label'       => __( 'Comparison Table', 'aludra' ),
 			'description' => __( 'A filterable spec-sheet comparison: pill filters above a bordered table with your column highlighted against up to three competitors.', 'aludra' ),
@@ -413,6 +419,7 @@ function aludra_get_block_glyph( $slug ) {
 		'feature-cards'          => '<rect x="4" y="5" width="7" height="7" rx="1"/><rect x="13" y="5" width="7" height="7" rx="1"/><rect x="4" y="14" width="7" height="5" rx="1"/><rect x="13" y="14" width="7" height="5" rx="1"/>',
 		'icon-grid'              => '<circle cx="7" cy="7" r="2.5"/><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',
 		'trust-bar'              => '<rect x="3" y="9" width="18" height="6" rx="2"/><path d="M7 12h.01M11 12h.01M15 12h.01" stroke-linecap="round"/>',
+		'svg'                    => '<path d="M8 4 4 12l4 8M16 4l4 8-4 8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="2.5"/>',
 		'pricing-tiers'          => '<rect x="4" y="6" width="4.5" height="13" rx="1"/><rect x="9.75" y="4" width="4.5" height="15" rx="1"/><rect x="15.5" y="8" width="4.5" height="11" rx="1"/>',
 		'testimonial-grid'       => '<path d="M5 5h14v9H12l-3 3v-3H5z" stroke-linejoin="round"/><path d="M8 9h8M8 11.5h5" stroke-linecap="round"/>',
 		'cta-columns'            => '<rect x="3" y="7" width="8" height="10" rx="1.5"/><rect x="13" y="7" width="8" height="10" rx="1.5"/>',

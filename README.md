@@ -13,7 +13,7 @@ Everything a page builder gives you,<br>inside the editor you already have.
 
 ## What it is
 
-Aludra gives you what people install a page builder like Elementor for (ready-made sections, whole page layouts, per-device control) without the second editor, the heavy front end or the lock-in. **35 blocks, 22 sections, 8 page layouts and 5 headers and footers**, built and edited in the block editor WordPress already has.
+Aludra gives you what people install a page builder like Elementor for (ready-made sections, whole page layouts, per-device control) without the second editor, the heavy front end or the lock-in. **36 blocks, 22 sections, 8 page layouts and 5 headers and footers**, built and edited in the block editor WordPress already has.
 
 Your theme sets the colours and fonts and ships a default header and footer. Aludra provides everything between them: heroes, stat rails, trust bars, feature grids, pricing tiers, comparison tables, FAQs, reviews, contact sections and CTA bands. It also adds headers and footers you can swap in, with a mega menu, a full-screen search or a shop bar.
 
