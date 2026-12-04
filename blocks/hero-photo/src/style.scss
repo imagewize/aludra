@@ -8,7 +8,7 @@
  * palette.
  */
 .wp-block-aludra-hero-photo {
-	--hero-photo-overlay: 0.55;
+	--hero-photo-overlay: 0.65;
 	position: relative;
 	isolation: isolate;
 	overflow: hidden;
@@ -19,11 +19,11 @@
 	color: var(--wp--preset--color--base, #fff);
 
 	&.hero-photo--overlay-light {
-		--hero-photo-overlay: 0.35;
+		--hero-photo-overlay: 0.45;
 	}
 
 	&.hero-photo--overlay-strong {
-		--hero-photo-overlay: 0.75;
+		--hero-photo-overlay: 0.82;
 	}
 
 	&::after {
@@ -32,7 +32,7 @@
 		inset: 0;
 		z-index: -1;
 		pointer-events: none;
-		background: linear-gradient(to top, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 100%), transparent) 0%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 60%), transparent) 55%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 25%), transparent) 100%);
+		background: linear-gradient(to top, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 100%), transparent) 0%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 90%), transparent) 55%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 30%), transparent) 100%);
 	}
 
 	.hero-photo__inner {
