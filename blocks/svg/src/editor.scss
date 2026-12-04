@@ -1,0 +1,7 @@
+/**
+ * Editor-only styles for aludra/svg: the server-rendered preview sits inside
+ * the block wrapper, so its own <figure> margin is reset.
+ */
+.wp-block-aludra-svg > .wp-block-aludra-svg {
+	margin: 0;
+}

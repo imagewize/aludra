@@ -1,0 +1,24 @@
+/**
+ * Frontend + editor styles for aludra/svg.
+ *
+ * The SVG scales to its container and keeps its aspect ratio from the
+ * viewBox. Width comes from the container (a media slot, a column) or the
+ * block's alignment; a fixed width/height on the <svg> is overridden.
+ */
+.wp-block-aludra-svg {
+	margin-left: 0;
+	margin-right: 0;
+	line-height: 0;
+
+	svg {
+		display: block;
+		width: 100%;
+		max-width: 100%;
+		height: auto;
+	}
+
+	&.aligncenter svg {
+		margin-left: auto;
+		margin-right: auto;
+	}
+}
