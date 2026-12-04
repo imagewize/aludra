@@ -14,6 +14,7 @@ Every block is individually enable/disable-able under **Settings → Aludra → 
 - **Feature List Grid Block** (`aludra/feature-list-grid`) - Two-column grid of features with checkmarks and hover effects
 - **Free Shipping Progress Block** (`aludra/free-shipping-bar`) - Shows how far the cart is from free shipping, updating as items are added or removed (WooCommerce)
 - **Hero Banner Block** (`aludra/hero-banner`) - Dark full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons
+- **Hero Photo Block** (`aludra/hero-photo`) - Full-bleed photo hero with an overlay and the eyebrow, heading, lead text and buttons over the image; Bottom left (default) and Centered styles
 - **Hero Split Block** (`aludra/hero-split`) - Split-pane hero with heading, lead text, CTA button, and a desktop/mobile image pair
 - **Icon Grid Block** (`aludra/icon-grid`) - Auto-fit grid of icon + text items with a section header
 - **Instagram Embed Block** (`aludra/instagram-embed`) - Live Instagram profile feed via Instagram's public embed iframe, gated behind a click-to-load button for consent-friendly loading; unofficial/undocumented endpoint

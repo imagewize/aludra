@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **`aludra/hero-photo`**: a full-bleed photo hero, a section type no block covered before (`hero-split` puts the image beside the text and `hero-banner` has none). The photo is the first inner block, a regular `core/image` with the `hero-photo__image` class, stretched behind the content with `object-fit: cover`, so alt text, `srcset` and the media library work as usual. The overlay is light, medium or strong (an `overlay` attribute, saved as a `hero-photo--overlay-*` class) and tinted with the theme's `main` colour. The default style sets the text bottom left over a gradient; the Centered style centres it over a flat tint. New section pattern **Section: Hero Photo** (`section-hero-photo.php`). Block version 1.0.0.
+
 ## [2.44.0] - 2026-11-26
 
 ### Added
