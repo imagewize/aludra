@@ -45,6 +45,7 @@ Aviendha palette); `–` means it has none and shows the page behind it.
 | [`aludra/stat-item`](#aludrastat-item) | aludra-proof | – | – | 5 |
 | [`aludra/stat-rail`](#aludrastat-rail) | aludra-proof | default (default), light | main | 5 |
 | [`aludra/sticky-add-to-cart`](#aludrasticky-add-to-cart) | aludra-convert | – | – | 1 |
+| [`aludra/svg`](#aludrasvg) | aludra-layout | – | – | 1 |
 | [`aludra/testimonial-grid`](#aludratestimonial-grid) | aludra-proof | – | primary-accent | 3 |
 | [`aludra/trust-bar`](#aludratrust-bar) | aludra-proof | – | base | 6 |
 
@@ -339,7 +340,7 @@ A network load-time waterfall panel with an animated LCP marker, for hero sectio
 Create dynamic mega menus with template parts and advanced styling options.
 
 - Parts: `__backdrop`, `__layout-panel`, `__panel`, `__settings-panel`, `__toggle`, `__toggle-icon`, `__trigger`
-- Inner blocks: `aludra/mega-menu`, `core/bold`, `core/image`, `core/italic`, `core/strikethrough`
+- Inner blocks: `core/bold`, `core/image`, `core/italic`, `core/strikethrough`
 - Colour slugs read: `base`
 - Examples:
   - [`patterns/header-mega-menu.php`](../patterns/header-mega-menu.php) (default)
@@ -541,6 +542,15 @@ A bar with the product name, price and a button that appears once the main add t
 - Colour slugs read: `base`, `border-light`
 - Examples:
   - [`patterns-dev/sticky-add-to-cart.php`](../patterns-dev/sticky-add-to-cart.php) (default)
+
+## aludra/svg
+
+**Inline SVG** · dynamic
+
+An inline SVG illustration, from pasted markup or a file in the active theme. Sanitised on every render; keeps the page's fonts and currentColor. Use it where a Custom HTML block would lose its content in a pattern.
+
+- Examples:
+  - [`patterns-dev/svg.php`](../patterns-dev/svg.php) (default)
 
 ## aludra/testimonial-grid
 
