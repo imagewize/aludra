@@ -841,6 +841,50 @@
 			]
 		},
 		{
+			"name": "aludra/hero-photo",
+			"title": "Hero Photo",
+			"category": "aludra-hero",
+			"description": "Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Centered style centres it.",
+			"parent": null,
+			"dynamic": false,
+			"styles": [
+				"default (default)",
+				"centered"
+			],
+			"defaultBackground": "main",
+			"parts": [
+				"content",
+				"ctas",
+				"eyebrow",
+				"image",
+				"inner",
+				"lead",
+				"title"
+			],
+			"innerBlocks": [
+				"core/button",
+				"core/buttons",
+				"core/group",
+				"core/heading",
+				"core/image",
+				"core/paragraph"
+			],
+			"colorSlugs": [
+				"base",
+				"main",
+				"primary"
+			],
+			"examples": [
+				{
+					"file": "patterns/section-hero-photo.php",
+					"title": "Section: Hero Photo",
+					"styles": [
+						"default"
+					]
+				}
+			]
+		},
+		{
 			"name": "aludra/hero-split",
 			"title": "Hero Split",
 			"category": "aludra-hero",
