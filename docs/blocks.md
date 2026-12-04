@@ -30,6 +30,7 @@ Every block is individually enable/disable-able under **Settings → Aludra → 
 - **Slide Block** (`aludra/slide`) - Individual carousel slides with InnerBlocks support
 - **Spine Section Block** (`aludra/spine-section`) - Page section with a sticky label/heading column beside its content, collapsing to one column on narrow screens
 - **Split Section Block** (`aludra/split-section`) - Page section with a centred header above two panes, media on one side and content on the other, collapsing to one column on narrow screens
+- **Inline SVG Block** (`aludra/svg`) - An inline SVG illustration from a theme file (`file`, e.g. `assets/svg/hero.svg`) or pasted markup (`svg`), sanitised on every render and printed inline so it keeps the page's fonts and `currentColor`. Use it instead of a Custom HTML block in patterns. Pasted markup survives only for users with `unfiltered_html` (WordPress strips HTML from block attributes for everyone else on save), so themes and patterns should use `file`
 - **Stat Item Block** (`aludra/stat-item`) - Single big-number stat with a caption, used inside Stat Rail; number and caption colours are set independently, and the number can render as a heading
 - **Stat Rail Block** (`aludra/stat-rail`) - Full-width band of big-number stats, for the seam between a hero and the rest of the page, in a dark or light band style
 - **Sticky Add to Cart Block** (`aludra/sticky-add-to-cart`) - Bar with the product name, price and add-to-cart button that appears once the product's own add-to-cart form scrolls out of view (WooCommerce)

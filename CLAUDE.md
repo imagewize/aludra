@@ -414,11 +414,18 @@ allow only lowercase letters and digits; pass each `wp` argument separately to
 ```bash
 cd ~/code/imagewize.com/trellis
 trellis vm shell --workdir /srv/www/demo.imagewize.com/current -- wp user create sentineltmp sentineltmp@example.com --role=administrator --user_pass=<random> --url=demo.imagewize.test/aviendha/
+trellis vm shell --workdir /srv/www/demo.imagewize.com/current -- wp super-admin add sentineltmp
 cd ~/code/aludra
 npm run validate -- --user=sentineltmp --pass=<random>
 cd ~/code/imagewize.com/trellis
 trellis vm shell --workdir /srv/www/demo.imagewize.com/current -- wp user delete sentineltmp --network --yes
 ```
+
+Make the temporary user a super admin (`wp super-admin add`). Sentinel saves the post, and
+on multisite only super admins have `unfiltered_html`. For anyone else WordPress runs kses
+over block attributes on save, so a pattern that keeps markup in an attribute (such as
+`aludra/svg`'s `svg`) fails with that attribute emptied, a false failure. Deleting the user
+also removes the grant.
 
 **Two kinds of failure, and only one of them takes the `savedContent` fix.**
 Read the log's error entries before reaching for it:
