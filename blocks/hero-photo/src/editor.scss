@@ -1,0 +1,18 @@
+/**
+ * Editor-only styles for aludra/hero-photo.
+ *
+ * On the frontend the photo sits behind the content. In the editor an image
+ * block without a photo shows a placeholder, which would be hidden under the
+ * content and impossible to click, so it stays in the flow until a photo is
+ * chosen. A chosen photo can be selected through List View or the breadcrumb.
+ */
+.wp-block-aludra-hero-photo {
+
+	.hero-photo__image:has(.components-placeholder),
+	.hero-photo__image:has(.block-editor-media-placeholder) {
+		position: relative;
+		inset: auto;
+		z-index: 0;
+		margin-bottom: 24px !important;
+	}
+}
