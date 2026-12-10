@@ -145,6 +145,7 @@ function aludra_get_default_settings() {
 		'instagram-embed'        => true,
 		'free-shipping-bar'      => true,
 		'sticky-add-to-cart'     => true,
+		'product-gallery'        => true,
 	);
 }
 
@@ -356,6 +357,11 @@ function aludra_get_available_blocks() {
 			'description' => __( 'WooCommerce: a bar with the product name, price and button once the add to cart form scrolls out of view.', 'aludra' ),
 			'category'    => 'aludra-convert',
 		),
+		'product-gallery'        => array(
+			'label'       => __( 'Product Gallery', 'aludra' ),
+			'description' => __( 'WooCommerce: the product images as a slider with Prev / Next controls or as a grid.', 'aludra' ),
+			'category'    => 'aludra-convert',
+		),
 	);
 }
 
@@ -437,6 +443,7 @@ function aludra_get_block_glyph( $slug ) {
 		'photo-grid'             => '<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9.5" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="5" height="6" rx="1"/><rect x="3" y="9.5" width="6" height="6" rx="1"/><rect x="9.5" y="9.5" width="6" height="6" rx="1"/><rect x="16" y="9.5" width="5" height="6" rx="1"/>',
 		'free-shipping-bar'      => '<rect x="2" y="7" width="13" height="9" rx="1.5"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="18" cy="18" r="1.8"/>',
 		'sticky-add-to-cart'     => '<rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 17h5"/><path d="M3 5h18M3 9h10"/>',
+		'product-gallery'        => '<rect x="3" y="4" width="14" height="12" rx="1.5"/><path d="M7 20h6M20 8v4M20 12l-1.5-1.5M20 12l-1.5 1.5" stroke-linecap="round"/>',
 		'instagram-embed'        => '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17" cy="7" r="0.9" fill="currentColor" stroke="none"/>',
 	);
 

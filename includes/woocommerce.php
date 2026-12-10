@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
  * @return string[] Block slugs, without the `aludra/` prefix.
  */
 function aludra_woocommerce_blocks() {
-	return array( 'free-shipping-bar', 'sticky-add-to-cart' );
+	return array( 'free-shipping-bar', 'sticky-add-to-cart', 'product-gallery' );
 }
 
 /**

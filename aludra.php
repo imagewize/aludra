@@ -202,6 +202,7 @@ add_action(
 				'instagram-embed'        => true,
 				'free-shipping-bar'      => true,
 				'sticky-add-to-cart'     => true,
+				'product-gallery'        => true,
 			)
 		);
 

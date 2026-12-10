@@ -34,5 +34,6 @@ Every block is individually enable/disable-able under **Settings → Aludra → 
 - **Stat Item Block** (`aludra/stat-item`) - Single big-number stat with a caption, used inside Stat Rail; number and caption colours are set independently, and the number can render as a heading
 - **Stat Rail Block** (`aludra/stat-rail`) - Full-width band of big-number stats, for the seam between a hero and the rest of the page, in a dark or light band style
 - **Sticky Add to Cart Block** (`aludra/sticky-add-to-cart`) - Bar with the product name, price and add-to-cart button that appears once the product's own add-to-cart form scrolls out of view (WooCommerce)
+- **Product Gallery Block** (`aludra/product-gallery`) - The product's images as a slider with Prev / Next controls or as a grid; a drop-in for the WooCommerce gallery in the single product template (WooCommerce)
 - **Testimonial Grid Block** (`aludra/testimonial-grid`) - Customer testimonial grid with metrics, using Slick Carousel on larger sets
 - **Trust Bar Block** (`aludra/trust-bar`) - Inline bar of trust-signal items that wraps on mobile

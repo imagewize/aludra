@@ -1247,6 +1247,33 @@
 			]
 		},
 		{
+			"name": "aludra/product-gallery",
+			"title": "Product Gallery",
+			"category": "aludra-convert",
+			"description": "The product's featured and gallery images as a slider with Prev and Next controls, or as a grid. Place it in the single product template in place of the WooCommerce gallery.",
+			"parent": null,
+			"dynamic": true,
+			"styles": [],
+			"defaultBackground": null,
+			"parts": [
+				"controls",
+				"count",
+				"current",
+				"next",
+				"note",
+				"prev",
+				"slide",
+				"slide--placeholder",
+				"thumbs",
+				"track"
+			],
+			"innerBlocks": [],
+			"colorSlugs": [
+				"tertiary"
+			],
+			"examples": []
+		},
+		{
 			"name": "aludra/review-profiles",
 			"title": "Review Profiles",
 			"category": "aludra-proof",

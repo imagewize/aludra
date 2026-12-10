@@ -34,6 +34,7 @@ Aviendha palette); `–` means it has none and shows the page behind it.
 | [`aludra/mega-menu`](#aludramega-menu) | aludra-navigation | – | – | 1 |
 | [`aludra/photo-grid`](#aludraphoto-grid) | aludra-proof | – | base | 1 |
 | [`aludra/pricing-tiers`](#aludrapricing-tiers) | aludra-convert | cards (default), spec-sheet | – | 5 |
+| [`aludra/product-gallery`](#aludraproduct-gallery) | aludra-convert | – | – | 0 |
 | [`aludra/review-profiles`](#aludrareview-profiles) | aludra-proof | avatars (default), quotes | primary | 5 |
 | [`aludra/search-overlay-trigger`](#aludrasearch-overlay-trigger) | aludra-navigation | – | – | 1 |
 | [`aludra/service-blocks`](#aludraservice-blocks) | aludra-features | default (default), steps | – | 2 |
@@ -373,6 +374,16 @@ Display pricing options in a multi-column comparison layout (default: 3 columns)
   - [`patterns/page-pricing.php`](../patterns/page-pricing.php) (spec-sheet)
   - [`patterns/page-service.php`](../patterns/page-service.php) (spec-sheet)
   - [`patterns/section-pricing.php`](../patterns/section-pricing.php) (spec-sheet)
+
+## aludra/product-gallery
+
+**Product Gallery** · dynamic
+
+The product's featured and gallery images as a slider with Prev and Next controls, or as a grid. Place it in the single product template in place of the WooCommerce gallery.
+
+- Parts: `__controls`, `__count`, `__current`, `__next`, `__note`, `__prev`, `__slide`, `__slide--placeholder`, `__thumbs`, `__track`
+- Colour slugs read: `tertiary`
+- Examples: none yet
 
 ## aludra/review-profiles
 
