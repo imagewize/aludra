@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+- **`aludra/product-gallery`** (WooCommerce): the product's featured and gallery images as a slider with Prev / Next text controls, a `1 / 3` counter and optional thumbnails, or as a two-column grid of every image (a `layout` attribute, plus `showThumbnails`). The slider is a scroll-snap track, so it swipes and scrolls from the keyboard without JavaScript; `view.js` only wires the buttons and keeps the counter and active thumbnail in step. A product with one image renders plain, with no controls; one with none shows WooCommerce's placeholder. Use it in place of `woocommerce/product-image-gallery` in a single-product template. Block version 1.0.0.
+
 ## [2.45.0] - 2026-12-04
 
 ### Added
