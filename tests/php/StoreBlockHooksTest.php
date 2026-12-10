@@ -9,6 +9,7 @@ use PHPUnit\Framework\TestCase;
 
 use function Aludra\aludra_merge_store_block_hooks;
 use function Aludra\aludra_resolve_store_block_hook;
+use function Aludra\aludra_store_block_hook_template_matches;
 
 /**
  * Covers how a saved Store tab choice and the default theme list decide whether
@@ -129,5 +130,25 @@ class StoreBlockHooksTest extends TestCase {
 				$this->blocks()
 			)
 		);
+	}
+
+	/**
+	 * The sticky bar follows a product onto custom and per-product templates.
+	 */
+	public function test_template_hook_matches_single_product_variants() {
+		$this->assertTrue( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template', 'single-product' ) );
+		$this->assertTrue( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template', 'single-product-wide-gallery' ) );
+		$this->assertTrue( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template', 'single-product-hydrating-cleanser' ) );
+	}
+
+	/**
+	 * Unrelated templates, other template types and template parts stay out.
+	 */
+	public function test_template_hook_does_not_match_unrelated_slugs() {
+		$this->assertFalse( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template', 'single-productive' ), 'Only a hyphenated variant matches.' );
+		$this->assertFalse( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template', 'archive-product' ) );
+		$this->assertFalse( aludra_store_block_hook_template_matches( 'wp_template', 'single-product', 'wp_template_part', 'single-product' ) );
+		$this->assertFalse( aludra_store_block_hook_template_matches( 'wp_template_part', 'announcement-bar', 'wp_template_part', 'announcement-bar-dark' ), 'Template parts match exactly.' );
+		$this->assertTrue( aludra_store_block_hook_template_matches( 'wp_template_part', 'announcement-bar', 'wp_template_part', 'announcement-bar' ) );
 	}
 }

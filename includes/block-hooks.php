@@ -10,7 +10,8 @@
  * - `aludra/free-shipping-bar` as the last child of the group in the
  *   `announcement-bar` template part;
  * - `aludra/sticky-add-to-cart` before the footer template part of the
- *   `single-product` template.
+ *   `single-product` template and its `single-product-*` variants (custom
+ *   product templates).
  *
  * Hooked blocks show up in the Site Editor like any other block, and a user who
  * removes one there keeps it removed. They are only inserted while the block is
@@ -208,6 +209,34 @@ function aludra_store_block_hook_anchor_found( $block_name ) {
 }
 
 /**
+ * Whether a template's slug is the one a store block is hooked into.
+ *
+ * Templates match on the exact slug. A `wp_template` also matches its
+ * `{slug}-*` variants, so the sticky bar follows a product onto the custom
+ * templates a theme offers under Product → Template (such as
+ * `single-product-wide-gallery`) and onto WordPress's own per-product
+ * `single-product-{post_name}` templates. Template parts stay exact: the
+ * announcement bar is one part.
+ *
+ * @param string $hook_type     Hook's template type, `wp_template` or `wp_template_part`.
+ * @param string $hook_slug     Hook's template slug.
+ * @param string $template_type Type of the template being processed.
+ * @param string $template_slug Slug of the template being processed.
+ * @return bool
+ */
+function aludra_store_block_hook_template_matches( $hook_type, $hook_slug, $template_type, $template_slug ) {
+	if ( $hook_type !== $template_type ) {
+		return false;
+	}
+
+	if ( $hook_slug === $template_slug ) {
+		return true;
+	}
+
+	return 'wp_template' === $hook_type && 0 === strpos( $template_slug, $hook_slug . '-' );
+}
+
+/**
  * Whether a template or template part should receive a given store block.
  *
  * @param string $block_name Hooked block name.
@@ -223,7 +252,7 @@ function aludra_store_block_hook_applies( $block_name, $context ) {
 
 	$hook = $hooks[ $block_name ];
 
-	if ( $hook['type'] !== $context->type || $hook['slug'] !== $context->slug ) {
+	if ( ! aludra_store_block_hook_template_matches( $hook['type'], $hook['slug'], $context->type, $context->slug ) ) {
 		return false;
 	}
 

@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - **`aludra/product-gallery`** (WooCommerce): the product's featured and gallery images as a slider with Prev / Next text controls, a `1 / 3` counter and optional thumbnails, or as a two-column grid of every image (a `layout` attribute, plus `showThumbnails`). The slider is a scroll-snap track, so it swipes and scrolls from the keyboard without JavaScript; `view.js` only wires the buttons and keeps the counter and active thumbnail in step. A product with one image renders plain, with no controls; one with none shows WooCommerce's placeholder. Use it in place of `woocommerce/product-image-gallery` in a single-product template. Block version 1.0.0.
 
+### Fixed
+- **`aludra/sticky-add-to-cart` was missing on custom product templates.** The Block Hooks entry matched the template slug exactly (`single-product`), so a product assigned to any other template under Product → Template (Winespring's `single-product-wide-gallery`, for instance) lost the bar. A hooked `wp_template` now also matches its `single-product-*` variants, which covers theme-provided custom templates and WordPress's per-product `single-product-{post_name}` templates. Template parts still match exactly, so the free shipping bar is unchanged. The existing guards still apply: a template that already contains the block is skipped and the header copy is dropped, so each page gets one bar. New `aludra_store_block_hook_template_matches()`, with tests.
+
 ## [2.45.0] - 2026-12-04
 
 ### Added
