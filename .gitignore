@@ -82,3 +82,6 @@ bin/sync-demo.sh
 
 # PHPUnit
 .phpunit.result.cache
+
+# Nightflower README-mark generator (local design tool; the SVG it emits is committed)
+assets/logos/generate-nightflower.py
