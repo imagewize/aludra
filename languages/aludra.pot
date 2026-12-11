@@ -2,20 +2,21 @@
 # This file is distributed under the GPL v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aludra 2.42.2\n"
+"Project-Id-Version: Aludra 2.45.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-13T08:23:53+00:00\n"
+"POT-Creation-Date: 2026-12-11T00:28:17+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: aludra\n"
 
 #. Plugin Name of the plugin
 #: aludra.php
+#: includes/abilities.php:727
 #: includes/admin/settings-page.php:22
 msgid "Aludra"
 msgstr ""
@@ -27,7 +28,7 @@ msgstr ""
 
 #. Description of the plugin
 #: aludra.php
-msgid "Everything a page builder gives you, inside the editor you already have: 34 blocks, 21 section patterns and 8 page layouts. No second editor, no shortcodes, any theme."
+msgid "Everything a page builder gives you, inside the editor you already have: 36 blocks, 22 section patterns and 8 page layouts. No second editor, no shortcodes, any theme."
 msgstr ""
 
 #. Author of the plugin
@@ -40,93 +41,101 @@ msgstr ""
 msgid "https://github.com/imagewize"
 msgstr ""
 
-#: aludra.php:63
+#: aludra.php:65
 msgid "Aludra Icon"
 msgstr ""
 
-#: aludra.php:395
-#: aludra.php:647
+#: aludra.php:400
+#: aludra.php:683
 msgid "Aludra: Heroes"
 msgstr ""
 
-#: aludra.php:400
-#: aludra.php:651
+#: aludra.php:405
+#: aludra.php:687
 msgid "Aludra: Proof"
 msgstr ""
 
-#: aludra.php:405
-#: aludra.php:655
+#: aludra.php:410
+#: aludra.php:691
 msgid "Aludra: Features & Services"
 msgstr ""
 
-#: aludra.php:410
-#: aludra.php:659
+#: aludra.php:415
+#: aludra.php:695
 msgid "Aludra: Layout"
 msgstr ""
 
-#: aludra.php:415
-#: aludra.php:663
+#: aludra.php:420
+#: aludra.php:699
 msgid "Aludra: Convert"
 msgstr ""
 
-#: aludra.php:420
+#: aludra.php:425
 msgid "Aludra: Navigation"
 msgstr ""
 
-#: aludra.php:439
-#: aludra.php:671
+#: aludra.php:444
+#: aludra.php:707
 msgid "Menus"
 msgstr ""
 
-#: aludra.php:440
+#: aludra.php:445
 msgid "Template parts for navigation and mega menu content"
 msgstr ""
 
-#: aludra.php:643
+#: aludra.php:679
 msgid "Aludra: Full Pages"
 msgstr ""
 
-#: aludra.php:644
+#: aludra.php:680
 msgid "Complete page layouts assembled from Aludra sections."
 msgstr ""
 
-#: aludra.php:648
+#: aludra.php:684
 msgid "Opening sections for a page."
 msgstr ""
 
-#: aludra.php:652
+#: aludra.php:688
 msgid "Stats, trust signals, reviews and comparisons."
 msgstr ""
 
-#: aludra.php:656
+#: aludra.php:692
 msgid "Sections describing what you do."
 msgstr ""
 
-#: aludra.php:660
+#: aludra.php:696
 msgid "Structural sections and content bands."
 msgstr ""
 
-#: aludra.php:664
+#: aludra.php:700
 msgid "Pricing, FAQ, contact and call-to-action sections."
 msgstr ""
 
-#: aludra.php:667
+#: aludra.php:703
 msgid "Aludra: Carousels"
 msgstr ""
 
-#: aludra.php:668
+#: aludra.php:704
 msgid "Pre-configured Aludra carousel setups."
 msgstr ""
 
-#: aludra.php:672
+#: aludra.php:708
 msgid "Mega menu patterns for navigation template parts."
 msgstr ""
 
-#: aludra.php:679
+#: aludra.php:714
+msgid "Aludra: Dev Examples"
+msgstr ""
+
+#: aludra.php:715
+msgid "Development reference: blocks and style variations no shipped pattern shows."
+msgstr ""
+
+#: aludra.php:722
 msgid "Aludra: Store"
 msgstr ""
 
-#: aludra.php:680
+#: aludra.php:723
 msgid "WooCommerce sections: product grids and category showcases."
 msgstr ""
 
@@ -186,6 +195,28 @@ msgstr ""
 msgid "Close menu"
 msgstr ""
 
+#: blocks/product-gallery/build/render.php:50
+#: blocks/product-gallery/src/render.php:50
+msgid "carousel"
+msgstr ""
+
+#: blocks/product-gallery/build/render.php:70
+#: blocks/product-gallery/src/render.php:70
+msgid "Prev"
+msgstr ""
+
+#: blocks/product-gallery/build/render.php:72
+#: blocks/product-gallery/src/render.php:72
+msgid "Next"
+msgstr ""
+
+#. translators: %d: image number
+#: blocks/product-gallery/build/render.php:79
+#: blocks/product-gallery/src/render.php:79
+#, php-format
+msgid "Show image %d"
+msgstr ""
+
 #: blocks/sticky-add-to-cart/build/render.php:27
 #: blocks/sticky-add-to-cart/src/render.php:27
 #: blocks/sticky-add-to-cart/build/index.js:1
@@ -198,428 +229,570 @@ msgstr ""
 msgid "Choose options"
 msgstr ""
 
+#. translators: 1: style name, 2: block name, 3: comma-separated style names.
+#: includes/abilities.php:303
+#, php-format
+msgid "Style \"%1$s\" is not registered for %2$s. Available: %3$s."
+msgstr ""
+
+#. translators: %s: block name.
+#: includes/abilities.php:326
+#, php-format
+msgid "%s does not take a section colour scheme."
+msgstr ""
+
+#. translators: %s: pattern slug.
+#: includes/abilities.php:509
+#, php-format
+msgid "Unknown pattern \"%s\". Call aludra/list-patterns for valid slugs."
+msgstr ""
+
+#. translators: %s: pattern slug.
+#: includes/abilities.php:514
+#, php-format
+msgid "Pattern \"%s\" belongs in a template part, not in page content."
+msgstr ""
+
+#. translators: 1: pattern slug, 2: comma-separated block names.
+#: includes/abilities.php:525
+#, php-format
+msgid "Pattern \"%1$s\" uses blocks this site has not registered: %2$s."
+msgstr ""
+
+#. translators: 1: section index, 2: find string.
+#: includes/abilities.php:588
+#, php-format
+msgid "Section %1$d: \"%2$s\" matched nothing in the pattern; call aludra/get-pattern for its exact texts and links."
+msgstr ""
+
+#: includes/abilities.php:655
+msgid "Page not found."
+msgstr ""
+
+#: includes/abilities.php:670
+msgid "Markup outside any block (classic content). Wrap it in a block."
+msgstr ""
+
+#: includes/abilities.php:682
+msgid "Block type is not registered on this site."
+msgstr ""
+
+#. translators: %s: comma-separated block names.
+#: includes/abilities.php:690
+#, php-format
+msgid "Must be a direct child of: %s."
+msgstr ""
+
+#. translators: %s: comma-separated block names.
+#: includes/abilities.php:697
+#, php-format
+msgid "Must be inside one of: %s."
+msgstr ""
+
+#: includes/abilities.php:714
+msgid "Structural check only. Whether each block matches its save() output can only be checked in the block editor."
+msgstr ""
+
+#: includes/abilities.php:728
+msgid "Build pages from Aludra patterns and blocks."
+msgstr ""
+
+#: includes/abilities.php:777
+msgid "List Aludra patterns"
+msgstr ""
+
+#: includes/abilities.php:778
+msgid "Lists Aludra block patterns: slug, title, kind (page, section, carousel, header, footer, mega-menu), categories and description. Pages are built from section patterns with aludra/compose-page; a page pattern is a complete, ready layout. Header, footer and mega-menu patterns belong in template parts and cannot be composed into a page."
+msgstr ""
+
+#: includes/abilities.php:832
+msgid "Get an Aludra pattern"
+msgstr ""
+
+#: includes/abilities.php:833
+msgid "Returns one pattern: its block markup, the exact text strings that aludra/compose-page can replace (\"texts\") and its link targets (\"links\"). Use these strings verbatim as \"find\" values. Each text is one whole text run; a heading with inline emphasis has one text per run."
+msgstr ""
+
+#. translators: %s: pattern slug.
+#: includes/abilities.php:870
+#, php-format
+msgid "Unknown pattern \"%s\"."
+msgstr ""
+
+#: includes/abilities.php:904
+msgid "List Aludra blocks"
+msgstr ""
+
+#: includes/abilities.php:905
+msgid "Lists the Aludra block types registered on this site with their attributes (type, default, source), parent/ancestor constraints and style variations. For hand-writing markup beyond patterns; prefer aludra/compose-page, whose output is already validated."
+msgstr ""
+
+#: includes/abilities.php:948
+msgid "Compose a page from Aludra patterns"
+msgstr ""
+
+#: includes/abilities.php:949
+msgid "Creates a page (or replaces the content of an existing one, when page_id is given) from an ordered list of page, section or carousel patterns. Per section, \"texts\" and \"links\" swap exact strings from aludra/get-pattern; replacements are plain text or URLs, never HTML. \"style\" sets the section's style variation (or \"default\" to clear it); \"scheme\" sets its section colour scheme: tint, invert, brand, or page to clear it (only where aludra/get-pattern reports scheme: true). New pages are drafts unless status says otherwise. Returns warnings for find strings that matched nothing."
+msgstr ""
+
+#: includes/abilities.php:1016
+msgid "Check a page's blocks"
+msgstr ""
+
+#: includes/abilities.php:1017
+msgid "Structural check of a page's blocks: every block registered on this site, child blocks inside their required parent, no markup outside blocks. It cannot tell whether a block's markup matches its save() output — only the block editor can — so a clean result is necessary, not sufficient."
+msgstr ""
+
 #: includes/admin/settings-page.php:21
 msgid "Aludra Settings"
 msgstr ""
 
-#: includes/admin/settings-page.php:156
+#: includes/admin/settings-page.php:159
 msgid "Heroes"
 msgstr ""
 
-#: includes/admin/settings-page.php:157
+#: includes/admin/settings-page.php:160
 msgid "Proof"
 msgstr ""
 
-#: includes/admin/settings-page.php:158
+#: includes/admin/settings-page.php:161
 msgid "Features & Services"
 msgstr ""
 
-#: includes/admin/settings-page.php:159
+#: includes/admin/settings-page.php:162
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:270
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/edit.js:218
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:23
 msgid "Layout"
 msgstr ""
 
-#: includes/admin/settings-page.php:160
+#: includes/admin/settings-page.php:163
 msgid "Convert"
 msgstr ""
 
-#: includes/admin/settings-page.php:161
+#: includes/admin/settings-page.php:164
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:456
 msgid "Navigation"
 msgstr ""
 
-#: includes/admin/settings-page.php:173
+#: includes/admin/settings-page.php:176
 msgid "Carousel"
 msgstr ""
 
-#: includes/admin/settings-page.php:174
+#: includes/admin/settings-page.php:177
 msgid "A no-JavaScript scroll rail, or a Slick slider with arrows, dots and autoplay."
 msgstr ""
 
-#: includes/admin/settings-page.php:178
+#: includes/admin/settings-page.php:181
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/AnimationControls.jsx:29
 msgid "Slide"
 msgstr ""
 
-#: includes/admin/settings-page.php:179
+#: includes/admin/settings-page.php:182
 msgid "Individual slides placed inside a Carousel block."
 msgstr ""
 
-#: includes/admin/settings-page.php:184
+#: includes/admin/settings-page.php:187
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/AnimationControls.jsx:227
 msgid "Mega Menu"
 msgstr ""
 
-#: includes/admin/settings-page.php:185
+#: includes/admin/settings-page.php:188
 msgid "Add expandable mega menus to a navigation block."
 msgstr ""
 
-#: includes/admin/settings-page.php:189
+#: includes/admin/settings-page.php:192
 msgid "FAQ Tabs"
 msgstr ""
 
-#: includes/admin/settings-page.php:190
+#: includes/admin/settings-page.php:193
 msgid "Interactive FAQ with vertical tabs and content panels."
 msgstr ""
 
-#: includes/admin/settings-page.php:194
+#: includes/admin/settings-page.php:197
 msgid "FAQ Tab Answer"
 msgstr ""
 
-#: includes/admin/settings-page.php:195
+#: includes/admin/settings-page.php:198
 msgid "A single question and answer inside FAQ Tabs."
 msgstr ""
 
-#: includes/admin/settings-page.php:200
+#: includes/admin/settings-page.php:203
 msgid "Search Overlay Trigger"
 msgstr ""
 
-#: includes/admin/settings-page.php:201
+#: includes/admin/settings-page.php:204
 msgid "A search icon that opens a full-screen search overlay."
 msgstr ""
 
-#: includes/admin/settings-page.php:205
+#: includes/admin/settings-page.php:208
 msgid "Feature Cards"
 msgstr ""
 
-#: includes/admin/settings-page.php:206
+#: includes/admin/settings-page.php:209
 msgid "Responsive grid of feature highlight cards with icons."
 msgstr ""
 
-#: includes/admin/settings-page.php:210
+#: includes/admin/settings-page.php:213
 msgid "Icon Grid"
 msgstr ""
 
-#: includes/admin/settings-page.php:211
+#: includes/admin/settings-page.php:214
 msgid "Auto-fit grid of icon and text items with a section header."
 msgstr ""
 
-#: includes/admin/settings-page.php:215
+#: includes/admin/settings-page.php:218
 msgid "Trust Bar"
 msgstr ""
 
-#: includes/admin/settings-page.php:216
+#: includes/admin/settings-page.php:219
 msgid "Inline bar of trust-signal items with icons."
 msgstr ""
 
-#: includes/admin/settings-page.php:220
+#: includes/admin/settings-page.php:223
 msgid "Pricing Tiers"
 msgstr ""
 
-#: includes/admin/settings-page.php:221
+#: includes/admin/settings-page.php:224
 msgid "Three-column pricing table with a featured tier."
 msgstr ""
 
-#: includes/admin/settings-page.php:225
+#: includes/admin/settings-page.php:228
 msgid "Testimonial Grid"
 msgstr ""
 
-#: includes/admin/settings-page.php:226
+#: includes/admin/settings-page.php:229
 msgid "Customer testimonials with metrics; carousels on larger sets."
 msgstr ""
 
-#: includes/admin/settings-page.php:230
+#: includes/admin/settings-page.php:233
 msgid "CTA Columns"
 msgstr ""
 
-#: includes/admin/settings-page.php:231
+#: includes/admin/settings-page.php:234
 msgid "Dual call-to-action cards with headings, text, and buttons."
 msgstr ""
 
-#: includes/admin/settings-page.php:235
+#: includes/admin/settings-page.php:238
 msgid "Feature List Grid"
 msgstr ""
 
-#: includes/admin/settings-page.php:236
+#: includes/admin/settings-page.php:239
 msgid "Two-column grid of features with checkmarks and hover effects."
 msgstr ""
 
-#: includes/admin/settings-page.php:240
+#: includes/admin/settings-page.php:243
 msgid "Contact Section"
 msgstr ""
 
-#: includes/admin/settings-page.php:241
+#: includes/admin/settings-page.php:244
 msgid "Dark contact section with an info column and Contact Form 7 form card."
 msgstr ""
 
-#: includes/admin/settings-page.php:245
+#: includes/admin/settings-page.php:248
 msgid "Hero Banner"
 msgstr ""
 
-#: includes/admin/settings-page.php:246
+#: includes/admin/settings-page.php:249
 msgid "Dark full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons."
 msgstr ""
 
-#: includes/admin/settings-page.php:250
+#: includes/admin/settings-page.php:253
+msgid "Hero Photo"
+msgstr ""
+
+#: includes/admin/settings-page.php:254
+msgid "Full-bleed photo hero with an overlay, eyebrow, heading, lead text and CTA buttons over the image."
+msgstr ""
+
+#: includes/admin/settings-page.php:258
 msgid "CTA Banner"
 msgstr ""
 
-#: includes/admin/settings-page.php:251
+#: includes/admin/settings-page.php:259
 msgid "Full-width call-to-action band with heading, lead text, and button; colours adapt to the active theme."
 msgstr ""
 
-#: includes/admin/settings-page.php:255
+#: includes/admin/settings-page.php:263
 msgid "About Section"
 msgstr ""
 
-#: includes/admin/settings-page.php:256
+#: includes/admin/settings-page.php:264
 msgid "Full-width about/value-proposition section with heading, lead text, an offer list, and closing copy."
 msgstr ""
 
-#: includes/admin/settings-page.php:260
+#: includes/admin/settings-page.php:268
 msgid "Services Block"
 msgstr ""
 
-#: includes/admin/settings-page.php:261
+#: includes/admin/settings-page.php:269
 msgid "Section header with a two-per-row grid of icon, heading, and text service cards."
 msgstr ""
 
-#: includes/admin/settings-page.php:265
+#: includes/admin/settings-page.php:273
 msgid "Review Profiles"
 msgstr ""
 
-#: includes/admin/settings-page.php:266
+#: includes/admin/settings-page.php:274
 msgid "Full-width client review section with a heading and a row of round avatar photos with quotes."
 msgstr ""
 
-#: includes/admin/settings-page.php:270
+#: includes/admin/settings-page.php:278
 msgid "Hero Split"
 msgstr ""
 
-#: includes/admin/settings-page.php:271
+#: includes/admin/settings-page.php:279
 msgid "Split-pane hero with heading, lead text, and a button on one side, and a desktop/mobile image pair on the other."
 msgstr ""
 
-#: includes/admin/settings-page.php:275
+#: includes/admin/settings-page.php:283
 msgid "Service Intro"
 msgstr ""
 
-#: includes/admin/settings-page.php:276
+#: includes/admin/settings-page.php:284
 msgid "Introductory text section for service pages with constrained-width editable paragraphs."
 msgstr ""
 
-#: includes/admin/settings-page.php:280
+#: includes/admin/settings-page.php:288
 msgid "Service Detail Cards"
 msgstr ""
 
-#: includes/admin/settings-page.php:281
+#: includes/admin/settings-page.php:289
 msgid "Stacked, numbered service cards with a heading, description, and checklist."
 msgstr ""
 
-#: includes/admin/settings-page.php:285
+#: includes/admin/settings-page.php:293
 msgid "Load Waterfall"
 msgstr ""
 
-#: includes/admin/settings-page.php:286
+#: includes/admin/settings-page.php:294
 msgid "Network load-time waterfall panel with an animated LCP marker, for hero sections."
 msgstr ""
 
-#: includes/admin/settings-page.php:290
+#: includes/admin/settings-page.php:298
 msgid "Stat Rail"
 msgstr ""
 
-#: includes/admin/settings-page.php:291
+#: includes/admin/settings-page.php:299
 msgid "Full-width band of big-number stats with captions, for the seam between a hero and the rest of the page."
 msgstr ""
 
-#: includes/admin/settings-page.php:295
+#: includes/admin/settings-page.php:303
 msgid "Stat Item"
 msgstr ""
 
-#: includes/admin/settings-page.php:296
+#: includes/admin/settings-page.php:304
 msgid "A single big-number stat with a caption, used inside Stat Rail."
 msgstr ""
 
-#: includes/admin/settings-page.php:301
+#: includes/admin/settings-page.php:309
 msgid "Spine Section"
 msgstr ""
 
-#: includes/admin/settings-page.php:302
+#: includes/admin/settings-page.php:310
 msgid "Layout host: a sticky label/heading column on the left and section content on the right."
 msgstr ""
 
-#: includes/admin/settings-page.php:306
+#: includes/admin/settings-page.php:314
 msgid "Split Section"
 msgstr ""
 
-#: includes/admin/settings-page.php:307
+#: includes/admin/settings-page.php:315
 msgid "Layout host: a centred header above two panes, media on one side and content on the other."
 msgstr ""
 
-#: includes/admin/settings-page.php:311
+#: includes/admin/settings-page.php:319
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:17
+msgid "Inline SVG"
+msgstr ""
+
+#: includes/admin/settings-page.php:320
+msgid "An inline SVG illustration from pasted markup or a theme file, sanitised on every render."
+msgstr ""
+
+#: includes/admin/settings-page.php:324
 msgid "Comparison Table"
 msgstr ""
 
-#: includes/admin/settings-page.php:312
+#: includes/admin/settings-page.php:325
 msgid "A filterable spec-sheet comparison: pill filters above a bordered table with your column highlighted against up to three competitors."
 msgstr ""
 
-#: includes/admin/settings-page.php:316
+#: includes/admin/settings-page.php:329
 msgid "Comparison Row"
 msgstr ""
 
-#: includes/admin/settings-page.php:317
+#: includes/admin/settings-page.php:330
 msgid "One structural parameter and its four answer cells, used inside Comparison Table."
 msgstr ""
 
-#: includes/admin/settings-page.php:322
+#: includes/admin/settings-page.php:335
 msgid "Comparison Cell"
 msgstr ""
 
-#: includes/admin/settings-page.php:323
+#: includes/admin/settings-page.php:336
 msgid "One vendor's answer for a single comparison row, used inside Comparison Row."
 msgstr ""
 
-#: includes/admin/settings-page.php:328
+#: includes/admin/settings-page.php:341
 msgid "Photo Grid"
 msgstr ""
 
-#: includes/admin/settings-page.php:329
+#: includes/admin/settings-page.php:342
 msgid "Full-width band with a heading, a follow line, and a tight square photo grid, for an Instagram-style feed section. Fully static — no API key or live connection."
 msgstr ""
 
-#: includes/admin/settings-page.php:333
+#: includes/admin/settings-page.php:346
 #: blocks/instagram-embed/build/index.js:2
 #: blocks/instagram-embed/src/edit.js:57
 msgid "Instagram Embed"
 msgstr ""
 
-#: includes/admin/settings-page.php:334
+#: includes/admin/settings-page.php:347
 msgid "Live Instagram profile feed via Instagram's public embed iframe, gated behind a click-to-load button. Unofficial and undocumented by Meta — could change without notice."
 msgstr ""
 
-#: includes/admin/settings-page.php:338
+#: includes/admin/settings-page.php:351
 msgid "Free Shipping Progress"
 msgstr ""
 
-#: includes/admin/settings-page.php:339
+#: includes/admin/settings-page.php:352
 msgid "WooCommerce: shows how far the cart is from free shipping, updating as items are added or removed."
 msgstr ""
 
-#: includes/admin/settings-page.php:343
+#: includes/admin/settings-page.php:356
 msgid "Sticky Add to Cart"
 msgstr ""
 
-#: includes/admin/settings-page.php:344
+#: includes/admin/settings-page.php:357
 msgid "WooCommerce: a bar with the product name, price and button once the add to cart form scrolls out of view."
 msgstr ""
 
+#: includes/admin/settings-page.php:361
+msgid "Product Gallery"
+msgstr ""
+
+#: includes/admin/settings-page.php:362
+msgid "WooCommerce: the product images as a slider with Prev / Next controls or as a grid."
+msgstr ""
+
 #. translators: %s: block name
-#: includes/admin/settings-page.php:480
+#: includes/admin/settings-page.php:501
 #, php-format
 msgid "Enable %s block"
 msgstr ""
 
 #. translators: %s: parent block name
-#: includes/admin/settings-page.php:492
+#: includes/admin/settings-page.php:513
 #, php-format
 msgid "Requires %s"
 msgstr ""
 
 #. translators: %d: total number of blocks
-#: includes/admin/settings-page.php:552
+#: includes/admin/settings-page.php:573
 #, php-format
 msgid "Page builder · %d blocks for any block theme"
 msgstr ""
 
-#: includes/admin/settings-page.php:561
+#: includes/admin/settings-page.php:582
 msgid "Start"
 msgstr ""
 
-#: includes/admin/settings-page.php:562
+#: includes/admin/settings-page.php:583
 #: includes/admin/start-tab.php:345
 msgid "Blocks"
 msgstr ""
 
-#: includes/admin/settings-page.php:563
+#: includes/admin/settings-page.php:584
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/IconPicker.jsx:34
 msgid "Store"
 msgstr ""
 
-#: includes/admin/settings-page.php:579
+#: includes/admin/settings-page.php:600
 msgid "enabled"
 msgstr ""
 
-#: includes/admin/settings-page.php:582
+#: includes/admin/settings-page.php:603
 msgid "Enable all"
 msgstr ""
 
-#: includes/admin/settings-page.php:583
+#: includes/admin/settings-page.php:604
 msgid "Disable all"
 msgstr ""
 
 #. translators: %d: number of blocks in category
-#: includes/admin/settings-page.php:610
+#: includes/admin/settings-page.php:631
 #, php-format
 msgid "%d block"
 msgid_plural "%d blocks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/settings-page.php:625
-#: includes/admin/settings-page.php:699
+#: includes/admin/settings-page.php:646
+#: includes/admin/settings-page.php:720
 msgid "Save changes"
 msgstr ""
 
-#: includes/admin/settings-page.php:626
+#: includes/admin/settings-page.php:647
 msgid "Disabled blocks are hidden from the inserter and their assets stop loading."
 msgstr ""
 
-#: includes/admin/settings-page.php:644
+#: includes/admin/settings-page.php:665
 msgid "Added as the last block of the announcement bar template part."
 msgstr ""
 
-#: includes/admin/settings-page.php:645
+#: includes/admin/settings-page.php:666
 msgid "Added before the footer on the single product template."
 msgstr ""
 
-#: includes/admin/settings-page.php:653
+#: includes/admin/settings-page.php:674
 msgid "Aludra adds these WooCommerce blocks to the active theme's templates with the WordPress Block Hooks API. They are on by default for the Winespring theme, which is built for them: WordPress.org does not let a theme ship plugin blocks, so Aludra places them instead. Other themes can switch them on here."
 msgstr ""
 
-#: includes/admin/settings-page.php:656
+#: includes/admin/settings-page.php:677
 msgid "Sticky Add to Cart works with any WooCommerce block theme, since each one has a single product template. Free Shipping Progress needs a template part with the slug announcement-bar, which Winespring provides. A hooked block shows up in the Site Editor like any other block, and removing it there keeps it removed for that template."
 msgstr ""
 
 #. translators: %s: active theme name
-#: includes/admin/settings-page.php:665
+#: includes/admin/settings-page.php:686
 #, php-format
 msgid "Active theme: %s"
 msgstr ""
 
-#: includes/admin/settings-page.php:682
+#: includes/admin/settings-page.php:703
 #: includes/admin/start-tab.php:234
 msgid "Needs WooCommerce"
 msgstr ""
 
-#: includes/admin/settings-page.php:684
+#: includes/admin/settings-page.php:705
 msgid "Turned off in the Blocks tab"
 msgstr ""
 
 #. translators: %s: template or template part slug
-#: includes/admin/settings-page.php:687
+#: includes/admin/settings-page.php:708
 #, php-format
 msgid "This theme has no matching %s template"
 msgstr ""
 
-#: includes/admin/settings-page.php:700
+#: includes/admin/settings-page.php:721
 msgid "Choices are saved for the active theme only."
 msgstr ""
 
 #. translators: %s: block name
-#: includes/admin/settings-page.php:748
+#: includes/admin/settings-page.php:769
 #, php-format
 msgid "Add %s automatically"
 msgstr ""
 
-#: includes/admin/settings-page.php:755
+#: includes/admin/settings-page.php:776
 msgid "Template found"
 msgstr ""
 
@@ -1454,13 +1627,47 @@ msgid "Free shipping"
 msgstr ""
 
 #: blocks/free-shipping-bar/build/index.js:2
-#: blocks/free-shipping-bar/src/edit.js:37
+#: blocks/free-shipping-bar/src/edit.js:38
 msgid "Threshold override"
 msgstr ""
 
 #: blocks/free-shipping-bar/build/index.js:2
-#: blocks/free-shipping-bar/src/edit.js:38
+#: blocks/free-shipping-bar/src/edit.js:39
 msgid "Leave at 0 to use the minimum order amount of the free shipping method in the visitor's shipping zone."
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:80
+#: blocks/mega-menu/build/index.js:1
+#: blocks/mega-menu/src/components/LayoutPicker.jsx:31
+msgid "Overlay"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:84
+msgid "Overlay strength"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:85
+msgid "Darkens the photo so the text stays readable. Check the contrast on the real photo."
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:91
+msgid "Light"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:93
+#: blocks/mega-menu/build/index.js:1
+#: blocks/mega-menu/src/components/StylePanel.jsx:53
+msgid "Medium"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:97
+msgid "Strong"
 msgstr ""
 
 #: blocks/instagram-embed/build/index.js:1
@@ -1870,11 +2077,6 @@ msgid "Classic dropdown below trigger"
 msgstr ""
 
 #: blocks/mega-menu/build/index.js:1
-#: blocks/mega-menu/src/components/LayoutPicker.jsx:31
-msgid "Overlay"
-msgstr ""
-
-#: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/LayoutPicker.jsx:33
 msgid "Full-screen overlay"
 msgstr ""
@@ -1897,11 +2099,6 @@ msgstr ""
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:47
 msgid "Small"
-msgstr ""
-
-#: blocks/mega-menu/build/index.js:1
-#: blocks/mega-menu/src/components/StylePanel.jsx:53
-msgid "Medium"
 msgstr ""
 
 #: blocks/mega-menu/build/index.js:1
@@ -2232,6 +2429,31 @@ msgstr ""
 msgid "✓ 15 min response time"
 msgstr ""
 
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:21
+msgid "Gallery"
+msgstr ""
+
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:27
+msgid "Slider with Prev / Next"
+msgstr ""
+
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:31
+msgid "Grid of all images"
+msgstr ""
+
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:43
+msgid "Show thumbnails"
+msgstr ""
+
+#: blocks/product-gallery/build/index.js:1
+#: blocks/product-gallery/src/edit.js:63
+msgid "Shows the product's featured and gallery images on the front end."
+msgstr ""
+
 #: blocks/search-overlay-trigger/build/index.js:1
 #: blocks/search-overlay-trigger/src/edit.js:29
 msgid "Overlay Settings"
@@ -2402,6 +2624,46 @@ msgstr ""
 msgid "Shown at the bottom of the screen once the add to cart form scrolls out of view."
 msgstr ""
 
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:18
+msgid "Paste SVG markup or name a file in the theme in the block settings."
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:33
+msgid "SVG"
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:37
+msgid "Theme file"
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:38
+msgid "Path inside the active theme, e.g. assets/svg/hero.svg. Used instead of the markup below when set."
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:49
+msgid "SVG markup"
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:50
+msgid "Scripts, event handlers, links and embedded images are removed when the page is rendered."
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:63
+msgid "Accessible label"
+msgstr ""
+
+#: blocks/svg/build/index.js:1
+#: blocks/svg/src/edit.js:64
+msgid "Describe the drawing if it carries meaning. Leave empty for a decorative illustration."
+msgstr ""
+
 #: blocks/testimonial-grid/build/index.js:1
 #: blocks/testimonial-grid/src/edit.js:583
 msgid "Click plus (+) to add testimonial cards"
@@ -2503,6 +2765,8 @@ msgstr ""
 
 #: blocks/carousel/build/block.json
 #: blocks/carousel/src/block.json
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
 #: blocks/slide/build/block.json
 #: blocks/slide/src/block.json
 msgctxt "block keyword"
@@ -2519,6 +2783,8 @@ msgstr ""
 #: blocks/carousel/src/block.json
 #: blocks/photo-grid/build/block.json
 #: blocks/photo-grid/src/block.json
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
 msgctxt "block keyword"
 msgid "gallery"
 msgstr ""
@@ -2705,6 +2971,8 @@ msgstr ""
 #: blocks/cta-banner/src/block.json
 #: blocks/hero-banner/build/block.json
 #: blocks/hero-banner/src/block.json
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
 #: blocks/hero-split/build/block.json
 #: blocks/hero-split/src/block.json
 msgctxt "block keyword"
@@ -2923,6 +3191,8 @@ msgstr ""
 
 #: blocks/free-shipping-bar/build/block.json
 #: blocks/free-shipping-bar/src/block.json
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
 #: blocks/sticky-add-to-cart/build/block.json
 #: blocks/sticky-add-to-cart/src/block.json
 msgctxt "block keyword"
@@ -2957,6 +3227,8 @@ msgstr ""
 
 #: blocks/hero-banner/build/block.json
 #: blocks/hero-banner/src/block.json
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
 #: blocks/hero-split/build/block.json
 #: blocks/hero-split/src/block.json
 #: blocks/load-waterfall/build/block.json
@@ -2987,6 +3259,56 @@ msgctxt "block style label"
 msgid "Canvas"
 msgstr ""
 
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block title"
+msgid "Hero Photo"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block description"
+msgid "Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Centered style centres it."
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block keyword"
+msgid "photo"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block keyword"
+msgid "cover"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block keyword"
+msgid "full bleed"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+#: blocks/hero-split/build/block.json
+#: blocks/hero-split/src/block.json
+msgctxt "block keyword"
+msgid "image"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block style label"
+msgid "Bottom left"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block style label"
+msgid "Centered"
+msgstr ""
+
 #: blocks/hero-split/build/block.json
 #: blocks/hero-split/src/block.json
 msgctxt "block title"
@@ -3005,12 +3327,6 @@ msgstr ""
 #: blocks/split-section/src/block.json
 msgctxt "block keyword"
 msgid "split"
-msgstr ""
-
-#: blocks/hero-split/build/block.json
-#: blocks/hero-split/src/block.json
-msgctxt "block keyword"
-msgid "image"
 msgstr ""
 
 #: blocks/hero-split/build/block.json
@@ -3209,6 +3525,32 @@ msgstr ""
 #: blocks/pricing-tiers/src/block.json
 msgctxt "block style label"
 msgid "Spec sheet"
+msgstr ""
+
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
+msgctxt "block title"
+msgid "Product Gallery"
+msgstr ""
+
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
+msgctxt "block description"
+msgid "The product's featured and gallery images as a slider with Prev and Next controls, or as a grid. Place it in the single product template in place of the WooCommerce gallery."
+msgstr ""
+
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
+#: blocks/sticky-add-to-cart/build/block.json
+#: blocks/sticky-add-to-cart/src/block.json
+msgctxt "block keyword"
+msgid "product"
+msgstr ""
+
+#: blocks/product-gallery/build/block.json
+#: blocks/product-gallery/src/block.json
+msgctxt "block keyword"
+msgid "images"
 msgstr ""
 
 #: blocks/review-profiles/build/block.json
@@ -3563,10 +3905,46 @@ msgctxt "block description"
 msgid "A bar with the product name, price and a button that appears once the main add to cart form has scrolled out of view. Place it in the single product template."
 msgstr ""
 
-#: blocks/sticky-add-to-cart/build/block.json
-#: blocks/sticky-add-to-cart/src/block.json
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block title"
+msgid "Inline SVG"
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block description"
+msgid "An inline SVG illustration, from pasted markup or a file in the active theme. Sanitised on every render; keeps the page's fonts and currentColor. Use it where a Custom HTML block would lose its content in a pattern."
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
 msgctxt "block keyword"
-msgid "product"
+msgid "svg"
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block keyword"
+msgid "illustration"
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block keyword"
+msgid "drawing"
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block keyword"
+msgid "vector"
+msgstr ""
+
+#: blocks/svg/build/block.json
+#: blocks/svg/src/block.json
+msgctxt "block keyword"
+msgid "inline"
 msgstr ""
 
 #: blocks/testimonial-grid/build/block.json
