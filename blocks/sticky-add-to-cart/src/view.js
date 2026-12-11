@@ -15,7 +15,10 @@
 		return;
 	}
 
-	new window.IntersectionObserver( ( [ entry ] ) => {
+	new window.IntersectionObserver( ( entries ) => {
+		// A batch can hold several entries for the form (WooCommerce re-renders
+		// it while hydrating); the last one is its current state.
+		const entry = entries[ entries.length - 1 ];
 		// Only show once the form is above the viewport, never while it is still below the fold.
 		bar.hidden = entry.isIntersecting || entry.boundingClientRect.top > 0;
 	} ).observe( form );

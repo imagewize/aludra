@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - **`aludra/sticky-add-to-cart` was missing on custom product templates.** The Block Hooks entry matched the template slug exactly (`single-product`), so a product assigned to any other template under Product → Template (Winespring's `single-product-wide-gallery`, for instance) lost the bar. A hooked `wp_template` now also matches its `single-product-*` variants, which covers theme-provided custom templates and WordPress's per-product `single-product-{post_name}` templates. Template parts still match exactly, so the free shipping bar is unchanged. The existing guards still apply: a template that already contains the block is skipped and the header copy is dropped, so each page gets one bar. New `aludra_store_block_hook_template_matches()`, with tests.
+- **`aludra/sticky-add-to-cart`: the bar showed while the add to cart form was still on screen.** Two causes. WordPress 7 drops boolean values passed to `get_block_wrapper_attributes()`, so `'hidden' => true` never reached the markup and the bar rendered visible before any script ran; it is now `'hidden' => 'hidden'`. And `view.js` read only the first entry of each IntersectionObserver batch, but WooCommerce re-renders the form while hydrating and the batch can hold a stale entry for it, so the bar sometimes stayed visible until the form crossed the viewport edge; it now reads the last entry. Block version 1.0.1.
 
 ## [2.45.0] - 2026-12-04
 
