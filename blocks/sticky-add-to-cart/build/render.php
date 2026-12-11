@@ -29,7 +29,8 @@ $aludra_stc_label   = $aludra_stc_product->is_type( 'simple' )
 $aludra_stc_wrapper = get_block_wrapper_attributes(
 	array(
 		'class'  => 'aludra-sticky-cart',
-		'hidden' => true,
+		// A string, not `true`: WordPress 7 drops boolean values from the wrapper attributes.
+		'hidden' => 'hidden',
 	)
 );
 ?>
