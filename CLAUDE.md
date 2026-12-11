@@ -578,10 +578,10 @@ Once the version bump is on `main`, tag it and release from the tag. **The relea
 ```bash
 git switch main && git pull --ff-only
 git tag vX.Y.Z && git push origin vX.Y.Z
-gh release create vX.Y.Z --verify-tag --title vX.Y.Z --notes "..."
+gh release create vX.Y.Z --verify-tag --title vX.Y.Z --generate-notes
 ```
 
-Publishing runs `create-release.yml`, which attaches `aludra.zip`. Never move or delete a published tag.
+`--generate-notes` fills the release page with the merged pull requests since the last tag, so give every PR a clear title. Publishing runs `create-release.yml`, which attaches `aludra.zip`. Never move or delete a published tag.
 
 ## Releasing to WordPress.org
 
