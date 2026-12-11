@@ -570,6 +570,19 @@ This overrides any default footer/trailer behavior — omit these lines entirely
 - "Co-Authored-By: Claude Sonnet 4.5" ❌
 - Overly long messages with unnecessary details ❌
 
+### Tagging and the GitHub release
+
+Once the version bump is on `main`, tag it and release from the tag. **The release title is the tag**
+(`v2.46.0`), never "Release 2.46.0" or "Aludra 2.46.0":
+
+```bash
+git switch main && git pull --ff-only
+git tag vX.Y.Z && git push origin vX.Y.Z
+gh release create vX.Y.Z --verify-tag --title vX.Y.Z --generate-notes
+```
+
+`--generate-notes` fills the release page with the merged pull requests since the last tag, so give every PR a clear title. Publishing runs `create-release.yml`, which attaches `aludra.zip`. Never move or delete a published tag.
+
 ## Releasing to WordPress.org
 
 WordPress.org releases are committed to SVN from your machine with

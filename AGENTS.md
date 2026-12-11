@@ -85,6 +85,10 @@ install they have Aludra installed on; adjust paths and site names accordingly.
   `readme.txt` and `CHANGELOG.md` is separate and still moves on its own — see CLAUDE.md
   "Version Management".
 
+## Releasing
+- Tag `vX.Y.Z` after the version bump is on `main`, then `gh release create vX.Y.Z --verify-tag --title vX.Y.Z --generate-notes`.
+- The release title equals the tag (`v2.46.0`), not "Release 2.46.0". Never move or delete a published tag.
+
 ## Architecture Notes
 - Blocks are auto-discovered at runtime by scanning `blocks/*/build/block.json`.
 - Carousel only allows Slide children; Slide is constrained to Carousel.

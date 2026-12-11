@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.45.0
+Stable tag: 2.46.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -256,6 +256,11 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.46.0 =
+* Added: Product Gallery block for WooCommerce single product templates. It shows the product's featured and gallery images as a slider with Prev / Next controls, a counter and optional thumbnails, or as a two-column grid. The slider scrolls and swipes without JavaScript.
+* Fixed: the Sticky Add to Cart bar is now also added to custom product templates (single-product-*), not only the default single product template.
+* Fixed: the Sticky Add to Cart bar no longer shows while the add to cart form is still on screen. WordPress 7 dropped its hidden attribute, and the page script could read a stale observer entry.
 
 = 2.45.0 =
 * Added: Hero Photo block, a full-bleed photo hero with the eyebrow, heading, lead text and buttons over the image. The photo is a regular Image block, so alt text and responsive sizes work as usual. Light, medium or strong overlay, and a Centered style. New section pattern: Section: Hero Photo
