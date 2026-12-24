@@ -1,0 +1,193 @@
+/**
+ * Live search panel; the shared part is in store.css.
+ */
+.aludra-live-search {
+	--aludra-dialog-from: translateX(2rem);
+	inset: 1rem 1rem 1rem auto;
+	height: auto;
+	max-height: none;
+	width: min(32rem, calc(100vw - 2rem));
+}
+
+.aludra-live-search .aludra-dialog__content {
+	padding: 1.25rem 2rem 2rem;
+}
+
+.aludra-live-search .aludra-dialog__close {
+	inset-block-start: 1.5rem;
+	inset-inline-end: 1.5rem;
+}
+
+.aludra-live-search__form {
+	align-items: center;
+	border-bottom: 2px solid currentcolor;
+	display: flex;
+	gap: 0.5rem;
+	margin: 0 0 1.5rem;
+	padding-inline-end: 2.75rem;
+}
+
+.aludra-live-search__form:focus-within {
+	border-color: var(--wp--preset--color--accent, currentcolor);
+}
+
+.aludra-live-search .aludra-live-search__input {
+	appearance: none;
+	background: none;
+	border: 0;
+	border-radius: 0;
+	box-shadow: none;
+	color: inherit;
+	font-family: var(--wp--preset--font-family--display, inherit);
+	font-size: 1.5rem;
+	font-weight: 600;
+	min-height: 3.25rem;
+	outline: 0; /* The line under the field shows focus. */
+	padding: 0;
+	width: 100%;
+}
+
+.aludra-live-search .aludra-live-search__input::placeholder {
+	color: inherit;
+	font-weight: 400;
+	opacity: 0.7;
+}
+
+/* The Clear button does this, in the theme's own look. */
+.aludra-live-search__input::-webkit-search-cancel-button {
+	display: none;
+}
+
+.aludra-live-search__clear {
+	background: none;
+	border: 0;
+	color: inherit;
+	cursor: pointer;
+	font: inherit;
+	font-size: 0.9375rem;
+	min-height: 2.75rem;
+	padding: 0 0.5rem;
+}
+
+.aludra-live-search__clear:hover {
+	text-decoration: underline;
+}
+
+.aludra-live-search__input:placeholder-shown + .aludra-live-search__clear {
+	visibility: hidden;
+}
+
+.aludra-live-search__status {
+	font-size: 0.9375rem;
+	margin: 0 0 1.25rem;
+}
+
+.aludra-live-search__status:empty {
+	margin: 0;
+}
+
+/* The list speaks for itself; the count is there for screen readers. */
+.aludra-live-search.has-results .aludra-live-search__status {
+	clip-path: inset(50%);
+	height: 1px;
+	overflow: hidden;
+	position: absolute;
+	width: 1px;
+}
+
+.aludra-live-search .aludra-live-search__heading {
+	font-size: 1.125rem;
+	margin: 0 0 1rem;
+}
+
+.aludra-live-search__list,
+.aludra-live-search__categories {
+	display: grid;
+	gap: 1rem;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.aludra-live-search__categories {
+	gap: 0.5rem;
+}
+
+.aludra-live-search__categories a {
+	color: inherit;
+	display: inline-block;
+	font-size: 1.125rem;
+	padding-block: 0.25rem;
+	text-decoration: none;
+}
+
+.aludra-live-search__product {
+	align-items: center;
+	color: inherit;
+	display: grid;
+	gap: 1.25rem;
+	grid-template-columns: 4.5rem minmax(0, 1fr);
+	text-decoration: none;
+}
+
+.aludra-live-search__product img {
+	aspect-ratio: 4 / 5;
+	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
+.aludra-live-search__name {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 0.25rem;
+}
+
+.aludra-live-search__product:hover .aludra-live-search__name,
+.aludra-live-search__categories a:hover {
+	text-decoration: underline;
+	text-underline-offset: 0.2em;
+}
+
+.aludra-live-search__price del {
+	margin-inline-end: 0.35em;
+	opacity: 0.7;
+}
+
+.aludra-live-search__price ins {
+	text-decoration: none;
+}
+
+.aludra-live-search__all {
+	display: block;
+	margin-top: 1.5rem;
+	text-align: center;
+	text-decoration: none;
+}
+
+.aludra-live-search__results {
+	transition: opacity 0.15s;
+}
+
+.aludra-live-search[aria-busy="true"] .aludra-live-search__results {
+	opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+
+	.aludra-live-search {
+		border-radius: 0;
+		height: 100dvh;
+		inset: 0;
+		width: 100%;
+	}
+
+	.aludra-live-search .aludra-dialog__content {
+		padding-inline: 1.25rem;
+	}
+
+	.aludra-live-search .aludra-dialog__close {
+		inset-inline-end: 0.75rem;
+	}
+}
