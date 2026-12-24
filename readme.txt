@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.47.0
+Stable tag: 2.47.1
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -257,6 +257,9 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.47.1 =
+* Fixed: the thumbnails of the Product Gallery block no longer make the page scroll sideways on phones. They shrink to fit and wrap to a second row when there are many.
 
 = 2.47.0 =
 * Added: Quick View for WooCommerce. "Select options" on a product card opens a panel to choose a variation and add it to the cart without leaving the page. Without JavaScript the button still opens the product page.
