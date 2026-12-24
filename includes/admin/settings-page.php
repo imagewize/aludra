@@ -98,7 +98,7 @@ function aludra_sanitize_store_hooks( $input ) {
 		get_option( \Aludra\ALUDRA_STORE_HOOKS_OPTION, array() ),
 		$input,
 		get_stylesheet(),
-		array_keys( \Aludra\aludra_store_block_hooks() )
+		array_merge( array_keys( \Aludra\aludra_store_block_hooks() ), array_keys( \Aludra\aludra_store_features() ) )
 	);
 }
 
@@ -443,6 +443,9 @@ function aludra_get_block_glyph( $slug ) {
 		'photo-grid'             => '<rect x="3" y="3" width="6" height="6" rx="1"/><rect x="9.5" y="3" width="6" height="6" rx="1"/><rect x="16" y="3" width="5" height="6" rx="1"/><rect x="3" y="9.5" width="6" height="6" rx="1"/><rect x="9.5" y="9.5" width="6" height="6" rx="1"/><rect x="16" y="9.5" width="5" height="6" rx="1"/>',
 		'free-shipping-bar'      => '<rect x="2" y="7" width="13" height="9" rx="1.5"/><path d="M15 10h4l3 3v3h-7"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="18" cy="18" r="1.8"/>',
 		'sticky-add-to-cart'     => '<rect x="3" y="14" width="18" height="6" rx="1.5"/><path d="M7 17h5"/><path d="M3 5h18M3 9h10"/>',
+		'quick-view'             => '<rect x="3" y="4" width="18" height="16" rx="1.5"/><rect x="11" y="11" width="8" height="7" rx="1"/>',
+		'live-search'            => '<circle cx="10" cy="10" r="6"/><path d="m19 19-4.5-4.5M8 10h4M10 8v4" stroke-linecap="round"/>',
+		'cart-suggestions'       => '<path d="M3 5h3l2 10h9l2-7H7"/><circle cx="9" cy="19" r="1.5"/><circle cx="16" cy="19" r="1.5"/>',
 		'product-gallery'        => '<rect x="3" y="4" width="14" height="12" rx="1.5"/><path d="M7 20h6M20 8v4M20 12l-1.5-1.5M20 12l-1.5 1.5" stroke-linecap="round"/>',
 		'instagram-embed'        => '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17" cy="7" r="0.9" fill="currentColor" stroke="none"/>',
 	);
@@ -712,6 +715,18 @@ function aludra_render_store_tab( $blocks, $enabled_blocks ) {
 
 					aludra_render_store_hook_card( $slug, $block_name, $blocks[ $slug ]['label'], $placements[ $block_name ] ?? '', $on, $status );
 				}
+
+				foreach ( \Aludra\aludra_store_features() as $name => $feature ) {
+					aludra_render_store_hook_card(
+						substr( $name, strlen( 'aludra/' ) ),
+						$name,
+						$feature['label'],
+						$feature['description'],
+						\Aludra\aludra_store_block_hook_enabled( $name ),
+						$woocommerce ? '' : __( 'Needs WooCommerce', 'aludra' ),
+						__( 'Works without placing a block', 'aludra' )
+					);
+				}
 				?>
 			</div>
 		</section>
@@ -737,8 +752,9 @@ function aludra_render_store_tab( $blocks, $enabled_blocks ) {
  * @param string $placement  Where the block is added.
  * @param bool   $on         Whether the hook is on for the active theme.
  * @param string $status     Why it cannot apply, or '' when it can.
+ * @param string $ready      Status text when it can apply. Default: "Template found".
  */
-function aludra_render_store_hook_card( $slug, $block_name, $label, $placement, $on, $status ) {
+function aludra_render_store_hook_card( $slug, $block_name, $label, $placement, $on, $status, $ready = '' ) {
 	$field       = \Aludra\ALUDRA_STORE_HOOKS_OPTION . '[blocks][' . $block_name . ']';
 	$checkbox_id = 'aludra_store_' . $slug;
 	?>
@@ -773,7 +789,7 @@ function aludra_render_store_hook_card( $slug, $block_name, $label, $placement, 
 		</div>
 		<p class="aludra-card-desc"><?php echo esc_html( $placement ); ?></p>
 		<span class="aludra-status <?php echo esc_attr( $status ? 'is-blocked' : 'is-ready' ); ?>">
-			<?php echo esc_html( $status ? $status : __( 'Template found', 'aludra' ) ); ?>
+			<?php echo esc_html( $status ? $status : ( $ready ? $ready : __( 'Template found', 'aludra' ) ) ); ?>
 		</span>
 	</article>
 	<?php

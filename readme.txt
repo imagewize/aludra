@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.46.0
+Stable tag: 2.47.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -25,6 +25,7 @@ You rarely start from an empty block. You pick a section — a hero that already
 * **21 section patterns** — one page band each, grouped into Heroes, Proof, Features & Services, Layout and Convert. Every content block has one
 * **8 page patterns** — homepage, landing, service, services overview, pricing, about, team and contact, offered when you create a new page
 * **5 header and footer patterns** — a header with a mega menu, a dark header with social icons and full-screen search, a shop header with account and mini cart (WooCommerce), a four-column link footer and a footer with a call-to-action band. Select the header or footer in the Site Editor and choose Replace to use one, in any block theme
+* **Store features for WooCommerce** — quick view on product cards, live product search and suggestions in the mini cart. On by default for the Winespring theme and its child themes; switch them per theme under Settings → Aludra → Store
 * **36 blocks** — grouped into six inserter categories that follow the order a page gets built in, and individually enable/disable-able under Settings → Aludra
 * **13 more patterns** — five pre-configured carousels and eight mega menu layouts for menu template parts
 * **Show or hide any section per device** — every Aludra block works with the block editor's own visibility controls, so a band can be hidden on mobile, tablet or desktop (WordPress 7.0 and later). No extra markup or scripts: core adds one class and one media query
@@ -256,6 +257,12 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.47.0 =
+* Added: Quick View for WooCommerce. "Select options" on a product card opens a panel to choose a variation and add it to the cart without leaving the page. Without JavaScript the button still opens the product page.
+* Added: Live Search for WooCommerce. A Search block that is limited to products and shows only a button opens a panel with matching products while typing.
+* Added: Cart Suggestions for WooCommerce. The mini cart suggests products to add: cross-sells first, then related products, then best sellers.
+* These three are on by default for the Winespring theme and its child themes. Switch them per theme under Settings > Aludra > Store.
 
 = 2.46.0 =
 * Added: Product Gallery block for WooCommerce single product templates. It shows the product's featured and gallery images as a slider with Prev / Next controls, a counter and optional thumbnails, or as a two-column grid. The slider scrolls and swipes without JavaScript.

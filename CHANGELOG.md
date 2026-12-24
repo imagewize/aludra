@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.47.0] - 2026-12-24
+
+### Added
+- **Quick View** (WooCommerce): **Select options** on a product card opens a panel to choose a variation and add it to the cart without leaving the page. It shows color swatches from WooCommerce's attribute colors, follows the chosen variation's photo and price, strikes through sold-out combinations, and starts with the color picked on the card when a theme's swatches carry `data-attribute` and `value`. The button stays a link, so it opens the product page without JavaScript, on a modified click, or when the request fails. Filters: `aludra_quick_view_supports`, `aludra_quick_view_variation_limit`.
+- **Live Search** (WooCommerce): a Search block that is limited to products and shows only a button now opens a panel with matching products while typing, and the main categories before that. Enter goes to the normal results page. Filter: `aludra_live_search_query`.
+- **Cart Suggestions** (WooCommerce): the mini cart suggests products to add, from the cart's cross-sells, then the same categories and tags, then best sellers. Nothing is requested until the visitor reaches for the cart. Filters: `aludra_cart_suggestions`, `aludra_cart_suggestions_limit`.
+- These are features, not blocks, so there is nothing to place. They are on by default for Winespring and its child themes, and can be switched per theme under **Settings → Aludra → Store**. Themes can round the panels with `--aludra-dialog-radius`.
+
 ## [2.46.0] - 2026-12-11
 
 ### Added

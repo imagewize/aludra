@@ -12,6 +12,8 @@ Then activate Aviendha, activate Aludra, and open **Settings → Aludra** — th
 
 **For WooCommerce stores, pair it with [Winespring](https://github.com/imagewize/winespring)**, the store theme built alongside Aludra's store blocks and patterns. With Winespring active, Aludra adds the Free Shipping Progress bar to the announcement bar and the Sticky Add to Cart bar to product pages on its own, through the WordPress Block Hooks API, so the theme stays free of plugin blocks as WordPress.org requires. Both can be switched off for the active theme under **Settings → Aludra → Store**, and other themes can be switched on there or by default with the `aludra_store_block_hooks_themes` filter. The store patterns work on any theme with WooCommerce active.
 
+Winespring and its child themes also get three store features that need no block: **Quick View** (choose a variation from a product card), **Live Search** (products while typing, from the header's product search icon) and **Cart Suggestions** (products to add in the mini cart). Switch them on for another theme, or off, under **Settings → Aludra → Store**.
+
 ## Colours on any theme
 
 Aludra's blocks and patterns name their colours with the slugs of Aviendha's palette, the same convention as the [Ollie](https://olliewp.com/docs/theme/ollie-color-palette/) family of themes: `base` (page background), `contrast` (text), `primary` (brand), `primary-alt`, `primary-accent`, `main`, `secondary`, `main-accent`, `tertiary`, `border-light`, `accent`, `terracotta`, `sand-deep` and `white`. A theme that defines these, such as Aviendha, Ixian, Winespring or an Ollie-based theme, fits as it is: Aludra adds nothing, and every colour comes from the theme.

@@ -3,7 +3,7 @@
  * Plugin Name: Aludra
  * Plugin URI: https://github.com/imagewize/aludra
  * Description: Everything a page builder gives you, inside the editor you already have: 36 blocks, 22 section patterns and 8 page layouts. No second editor, no shortcodes, any theme.
- * Version: 2.46.0
+ * Version: 2.47.0
  * Requires at least: 7.0
  * Requires PHP: 7.4
  * Author: Jasper Frumau
@@ -23,12 +23,16 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ALUDRA_VERSION', '2.46.0' );
+define( 'ALUDRA_VERSION', '2.47.0' );
 define( 'ALUDRA_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ALUDRA_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 
 require_once ALUDRA_PLUGIN_DIR . 'includes/woocommerce.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/block-hooks.php';
+require_once ALUDRA_PLUGIN_DIR . 'includes/store-features.php';
+require_once ALUDRA_PLUGIN_DIR . 'includes/quick-view.php';
+require_once ALUDRA_PLUGIN_DIR . 'includes/live-search.php';
+require_once ALUDRA_PLUGIN_DIR . 'includes/cart-suggestions.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/palette.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/abilities.php';
 require_once ALUDRA_PLUGIN_DIR . 'includes/svg.php';
