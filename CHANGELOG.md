@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.47.1] - 2026-12-24
+
+### Fixed
+- **`aludra/product-gallery`: the thumbnail row made the page scroll sideways on phones.** The thumbnails had a fixed 4.5rem width in a row that could not wrap, so five of them were wider than a 390px screen. They now shrink to 3.5rem to stay on one row and wrap when there are more. Wider screens look the same. Block version 1.0.1.
+
 ## [2.47.0] - 2026-12-24
 
 ### Added
