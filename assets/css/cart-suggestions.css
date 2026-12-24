@@ -1,0 +1,112 @@
+/**
+ * Suggestions in the mini cart: a row of cards that scrolls sideways.
+ */
+.aludra-cart-suggestions:not(:empty) {
+	margin-top: 1.5rem;
+	padding: 0 0 1rem;
+}
+
+.aludra-cart-suggestions .aludra-cart-suggestions__heading {
+	font-family: inherit;
+	font-size: 1rem;
+	font-weight: 600;
+	margin: 0 0 0.75rem;
+	outline: 0; /* Only focused by the script, after a card is added. */
+}
+
+.aludra-cart-suggestions__list {
+	display: flex;
+	gap: 0.5rem;
+	list-style: none;
+	margin: 0;
+	overflow-x: auto;
+	padding: 0 0 0.5rem;
+	scroll-snap-type: x proximity;
+	scrollbar-width: thin;
+}
+
+.aludra-cart-suggestions__item {
+	align-items: center;
+	background: var(--wp--preset--color--tertiary, #f2f2f2);
+	box-sizing: border-box;
+	display: grid;
+	flex: 0 0 min(20rem, 88%);
+	gap: 0.25rem 0.875rem;
+	grid-template-columns: 3.75rem minmax(0, 1fr) auto;
+	margin: 0;
+	padding: 0.75rem;
+	scroll-snap-align: start;
+}
+
+.aludra-cart-suggestions__item:only-child {
+	flex-basis: 100%;
+}
+
+.aludra-cart-suggestions__item img {
+	aspect-ratio: 4 / 5;
+	display: block;
+	height: auto;
+	object-fit: cover;
+	width: 100%;
+}
+
+.aludra-cart-suggestions__text {
+	font-size: 0.875rem;
+	line-height: 1.35;
+}
+
+.aludra-cart-suggestions__name {
+	color: inherit;
+	display: block;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.aludra-cart-suggestions__name:hover {
+	text-decoration: underline;
+}
+
+.aludra-cart-suggestions__price del {
+	margin-inline-end: 0.35em;
+	opacity: 0.7;
+}
+
+.aludra-cart-suggestions__price ins {
+	text-decoration: none;
+}
+
+.aludra-cart-suggestions__add {
+	align-items: center;
+	background: var(--wp--preset--color--contrast, #111);
+	border: 0;
+	color: var(--wp--preset--color--base, #fff);
+	cursor: pointer;
+	display: flex;
+	font: inherit;
+	font-size: 0.875rem;
+	font-weight: 600;
+	min-height: 2.75rem;
+	padding: 0 0.875rem;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.aludra-cart-suggestions__add:hover {
+	opacity: 0.85;
+}
+
+.aludra-cart-suggestions__add:focus-visible {
+	outline: 2px solid var(--wp--preset--color--accent, currentcolor);
+	outline-offset: 2px;
+}
+
+.aludra-cart-suggestions__add[aria-disabled="true"] {
+	cursor: progress;
+	opacity: 0.6;
+}
+
+.aludra-cart-suggestions__error {
+	font-size: 0.8125rem;
+	grid-column: 1 / -1;
+	margin: 0;
+}
