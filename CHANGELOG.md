@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.47.0] - 2026-12-24
 
 ### Added
 - **Quick View** (WooCommerce): **Select options** on a product card opens a panel to choose a variation and add it to the cart without leaving the page. It shows color swatches from WooCommerce's attribute colors, follows the chosen variation's photo and price, strikes through sold-out combinations, and starts with the color picked on the card when a theme's swatches carry `data-attribute` and `value`. The button stays a link, so it opens the product page without JavaScript, on a modified click, or when the request fails. Filters: `aludra_quick_view_supports`, `aludra_quick_view_variation_limit`.
