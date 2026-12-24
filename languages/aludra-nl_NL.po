@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Aludra 2.41.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
-"POT-Creation-Date: 2026-12-11T00:28:17+00:00\n"
+"POT-Creation-Date: 2026-12-24T08:07:37+00:00\n"
 "PO-Revision-Date: 2026-11-11 09:00+0700\n"
 "Last-Translator: Jasper Frumau <jasper@imagewize.nl>\n"
 "Language-Team: Dutch <nl@li.org>\n"
@@ -18,17 +18,17 @@ msgstr ""
 "_:1,gettext:1,__:1,_e:1,esc_html__:1,esc_html_e:1,esc_attr__:1,esc_attr_e:1,_x:1,esc_html_x:1,esc_attr_x:1\n"
 
 #. Plugin Name of the plugin
-#: aludra.php includes/abilities.php:727 includes/admin/settings-page.php:22
+#: aludra.php:3 includes/abilities.php:727 includes/admin/settings-page.php:22
 msgid "Aludra"
 msgstr "Aludra"
 
 #. Plugin URI of the plugin
-#: aludra.php
+#: aludra.php:4
 msgid "https://github.com/imagewize/aludra"
 msgstr "https://github.com/imagewize/aludra"
 
 #. Description of the plugin
-#: aludra.php
+#: aludra.php:5
 #, fuzzy
 msgid ""
 "Everything a page builder gives you, inside the editor you already have: 36 "
@@ -40,106 +40,106 @@ msgstr ""
 "shortcodes, elk thema."
 
 #. Author of the plugin
-#: aludra.php
+#: aludra.php:9
 msgid "Jasper Frumau"
 msgstr "Jasper Frumau"
 
 #. Author URI of the plugin
-#: aludra.php
+#: aludra.php:10
 msgid "https://github.com/imagewize"
 msgstr "https://github.com/imagewize"
 
-#: aludra.php:65
+#: aludra.php:69
 msgid "Aludra Icon"
 msgstr "Aludra-icoon"
 
-#: aludra.php:400 aludra.php:683
+#: aludra.php:404 aludra.php:687
 msgid "Aludra: Heroes"
 msgstr "Aludra: Heroes"
 
-#: aludra.php:405 aludra.php:687
+#: aludra.php:409 aludra.php:691
 msgid "Aludra: Proof"
 msgstr "Aludra: Bewijs"
 
-#: aludra.php:410 aludra.php:691
+#: aludra.php:414 aludra.php:695
 msgid "Aludra: Features & Services"
 msgstr "Aludra: Features & diensten"
 
-#: aludra.php:415 aludra.php:695
+#: aludra.php:419 aludra.php:699
 msgid "Aludra: Layout"
 msgstr "Aludra: Indeling"
 
-#: aludra.php:420 aludra.php:699
+#: aludra.php:424 aludra.php:703
 msgid "Aludra: Convert"
 msgstr "Aludra: Converteren"
 
-#: aludra.php:425
+#: aludra.php:429
 msgid "Aludra: Navigation"
 msgstr "Aludra: Navigatie"
 
-#: aludra.php:444 aludra.php:707
+#: aludra.php:448 aludra.php:711
 msgid "Menus"
 msgstr "Menus"
 
-#: aludra.php:445
+#: aludra.php:449
 msgid "Template parts for navigation and mega menu content"
 msgstr "Sjabloononderdelen voor navigatie en mega menu-inhoud"
 
-#: aludra.php:679
+#: aludra.php:683
 msgid "Aludra: Full Pages"
 msgstr "Aludra: Volledige pagina's"
 
-#: aludra.php:680
+#: aludra.php:684
 msgid "Complete page layouts assembled from Aludra sections."
 msgstr "Complete paginalay-outs samengesteld uit Aludra-secties."
 
-#: aludra.php:684
+#: aludra.php:688
 msgid "Opening sections for a page."
 msgstr "Openingssecties voor een pagina."
 
-#: aludra.php:688
+#: aludra.php:692
 msgid "Stats, trust signals, reviews and comparisons."
 msgstr "Cijfers, vertrouwenssignalen, reviews en vergelijkingen."
 
-#: aludra.php:692
+#: aludra.php:696
 msgid "Sections describing what you do."
 msgstr "Secties die beschrijven wat je doet."
 
-#: aludra.php:696
+#: aludra.php:700
 msgid "Structural sections and content bands."
 msgstr "Structurele secties en contentbanden."
 
-#: aludra.php:700
+#: aludra.php:704
 msgid "Pricing, FAQ, contact and call-to-action sections."
 msgstr "Secties voor prijzen, FAQ, contact en call-to-action."
 
-#: aludra.php:703
+#: aludra.php:707
 msgid "Aludra: Carousels"
 msgstr "Aludra: Carrousels"
 
-#: aludra.php:704
+#: aludra.php:708
 msgid "Pre-configured Aludra carousel setups."
 msgstr "Vooraf ingestelde Aludra-carrousels."
 
-#: aludra.php:708
+#: aludra.php:712
 msgid "Mega menu patterns for navigation template parts."
 msgstr "Mega menu-patronen voor navigatie-sjabloononderdelen."
 
-#: aludra.php:714
+#: aludra.php:718
 #, fuzzy
 msgid "Aludra: Dev Examples"
 msgstr "Aludra: Heroes"
 
-#: aludra.php:715
+#: aludra.php:719
 msgid ""
 "Development reference: blocks and style variations no shipped pattern shows."
 msgstr ""
 
-#: aludra.php:722
+#: aludra.php:726
 msgid "Aludra: Store"
 msgstr "Aludra: Winkel"
 
-#: aludra.php:723
+#: aludra.php:727
 msgid "WooCommerce sections: product grids and category showcases."
 msgstr "WooCommerce-secties: productrasters en categorie-overzichten."
 
@@ -221,8 +221,8 @@ msgid "Show image %d"
 msgstr "Toon afbeelding %d"
 
 #: blocks/sticky-add-to-cart/build/render.php:27
-#: blocks/sticky-add-to-cart/src/render.php:27
-#: blocks/sticky-add-to-cart/build/index.js:1
+#: blocks/sticky-add-to-cart/src/render.php:27 includes/quick-view.php:108
+#: includes/quick-view.php:267 blocks/sticky-add-to-cart/build/index.js:1
 #: blocks/sticky-add-to-cart/src/edit.js:23
 msgid "Add to cart"
 msgstr "In winkelwagen"
@@ -804,78 +804,78 @@ msgid ""
 msgstr ""
 
 #. translators: %s: block name
-#: includes/admin/settings-page.php:501
+#: includes/admin/settings-page.php:504
 #, php-format
 msgid "Enable %s block"
 msgstr "Blok %s inschakelen"
 
 #. translators: %s: parent block name
-#: includes/admin/settings-page.php:513
+#: includes/admin/settings-page.php:516
 #, php-format
 msgid "Requires %s"
 msgstr "Vereist %s"
 
 #. translators: %d: total number of blocks
-#: includes/admin/settings-page.php:573
+#: includes/admin/settings-page.php:576
 #, php-format
 msgid "Page builder · %d blocks for any block theme"
 msgstr "Paginabouwer · %d blokken voor elk blokthema"
 
-#: includes/admin/settings-page.php:582
+#: includes/admin/settings-page.php:585
 msgid "Start"
 msgstr "Start"
 
-#: includes/admin/settings-page.php:583 includes/admin/start-tab.php:345
+#: includes/admin/settings-page.php:586 includes/admin/start-tab.php:345
 msgid "Blocks"
 msgstr "Blokken"
 
-#: includes/admin/settings-page.php:584 blocks/mega-menu/build/index.js:1
+#: includes/admin/settings-page.php:587 blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/IconPicker.jsx:34
 msgid "Store"
 msgstr "Winkel"
 
-#: includes/admin/settings-page.php:600
+#: includes/admin/settings-page.php:603
 msgid "enabled"
 msgstr "ingeschakeld"
 
-#: includes/admin/settings-page.php:603
+#: includes/admin/settings-page.php:606
 msgid "Enable all"
 msgstr "Alles inschakelen"
 
-#: includes/admin/settings-page.php:604
+#: includes/admin/settings-page.php:607
 msgid "Disable all"
 msgstr "Alles uitschakelen"
 
 #. translators: %d: number of blocks in category
-#: includes/admin/settings-page.php:631
+#: includes/admin/settings-page.php:634
 #, php-format
 msgid "%d block"
 msgid_plural "%d blocks"
 msgstr[0] "%d blok"
 msgstr[1] "%d blokken"
 
-#: includes/admin/settings-page.php:646 includes/admin/settings-page.php:720
+#: includes/admin/settings-page.php:649 includes/admin/settings-page.php:735
 msgid "Save changes"
 msgstr "Wijzigingen opslaan"
 
-#: includes/admin/settings-page.php:647
+#: includes/admin/settings-page.php:650
 msgid ""
 "Disabled blocks are hidden from the inserter and their assets stop loading."
 msgstr ""
 "Uitgeschakelde blokken verdwijnen uit de inserter en hun bestanden worden "
 "niet meer geladen."
 
-#: includes/admin/settings-page.php:665
+#: includes/admin/settings-page.php:668
 msgid "Added as the last block of the announcement bar template part."
 msgstr ""
 "Toegevoegd als laatste blok van het sjabloononderdeel voor de "
 "aankondigingsbalk."
 
-#: includes/admin/settings-page.php:666
+#: includes/admin/settings-page.php:669
 msgid "Added before the footer on the single product template."
 msgstr "Toegevoegd vóór de footer in het sjabloon voor losse producten."
 
-#: includes/admin/settings-page.php:674
+#: includes/admin/settings-page.php:677
 msgid ""
 "Aludra adds these WooCommerce blocks to the active theme's templates with "
 "the WordPress Block Hooks API. They are on by default for the Winespring "
@@ -889,7 +889,7 @@ msgstr ""
 "een thema pluginblokken meelevert, dus plaatst Aludra ze. Voor andere "
 "thema's kun je ze hier inschakelen."
 
-#: includes/admin/settings-page.php:677
+#: includes/admin/settings-page.php:680
 msgid ""
 "Sticky Add to Cart works with any WooCommerce block theme, since each one "
 "has a single product template. Free Shipping Progress needs a template part "
@@ -904,36 +904,41 @@ msgstr ""
 "blok, en als je het daar verwijdert, blijft het voor dat sjabloon weg."
 
 #. translators: %s: active theme name
-#: includes/admin/settings-page.php:686
+#: includes/admin/settings-page.php:689
 #, php-format
 msgid "Active theme: %s"
 msgstr "Actief thema: %s"
 
-#: includes/admin/settings-page.php:703 includes/admin/start-tab.php:234
+#: includes/admin/settings-page.php:706 includes/admin/settings-page.php:726
+#: includes/admin/start-tab.php:234
 msgid "Needs WooCommerce"
 msgstr "Vereist WooCommerce"
 
-#: includes/admin/settings-page.php:705
+#: includes/admin/settings-page.php:708
 msgid "Turned off in the Blocks tab"
 msgstr "Uitgeschakeld in de tab Blokken"
 
 #. translators: %s: template or template part slug
-#: includes/admin/settings-page.php:708
+#: includes/admin/settings-page.php:711
 #, php-format
 msgid "This theme has no matching %s template"
 msgstr "Dit thema heeft geen passend sjabloon %s"
 
-#: includes/admin/settings-page.php:721
+#: includes/admin/settings-page.php:727
+msgid "Works without placing a block"
+msgstr "Werkt zonder een blok te plaatsen"
+
+#: includes/admin/settings-page.php:736
 msgid "Choices are saved for the active theme only."
 msgstr "Keuzes worden alleen voor het actieve thema opgeslagen."
 
 #. translators: %s: block name
-#: includes/admin/settings-page.php:769
+#: includes/admin/settings-page.php:785
 #, php-format
 msgid "Add %s automatically"
 msgstr "%s automatisch toevoegen"
 
-#: includes/admin/settings-page.php:776
+#: includes/admin/settings-page.php:792
 msgid "Template found"
 msgstr "Sjabloon gevonden"
 
@@ -1151,6 +1156,138 @@ msgstr ": tekst in je achtergrondkleur is slecht leesbaar op deze kleur."
 #: includes/admin/start-tab.php:455
 msgid "Save brand colour"
 msgstr "Merkkleur opslaan"
+
+#: includes/cart-suggestions.php:146
+msgid "You may also like"
+msgstr "Misschien ook iets voor jou"
+
+#. translators: %s: product name.
+#: includes/cart-suggestions.php:157
+#, php-format
+msgid "Add %s to cart"
+msgstr "%s toevoegen aan winkelwagen"
+
+#: includes/cart-suggestions.php:157
+msgid "+ Add"
+msgstr "+ Toevoegen"
+
+#. translators: %s: product name.
+#: includes/cart-suggestions.php:160
+#, php-format
+msgid "Choose options for %s"
+msgstr "Opties kiezen voor %s"
+
+#: includes/cart-suggestions.php:160
+msgid "Options"
+msgstr "Opties"
+
+#: includes/live-search.php:53 includes/live-search.php:84
+msgid "Search products"
+msgstr "Producten zoeken"
+
+#: includes/live-search.php:54
+msgid "Searching…"
+msgstr "Zoeken…"
+
+#: includes/live-search.php:55
+msgid "Search is not available right now. Press Enter to see the results page."
+msgstr "Zoeken lukt nu niet. Druk op Enter voor de pagina met resultaten."
+
+#: includes/live-search.php:84
+msgid "Search for…"
+msgstr "Zoek naar…"
+
+#: includes/live-search.php:85
+msgid "Clear"
+msgstr "Wissen"
+
+#: includes/live-search.php:91
+msgid "Shop by category"
+msgstr "Shop per categorie"
+
+#: includes/live-search.php:161
+#, php-format
+msgid "%s product found"
+msgid_plural "%s products found"
+msgstr[0] "%s product gevonden"
+msgstr[1] "%s producten gevonden"
+
+#: includes/live-search.php:163
+#, php-format
+msgid "No products found for “%s”"
+msgstr "Geen producten gevonden voor ‘%s’"
+
+#: includes/live-search.php:189 blocks/mega-menu/build/index.js:1
+#: blocks/mega-menu/src/components/IconPicker.jsx:36
+msgid "Products"
+msgstr "Producten"
+
+#. translators: %s: number of products.
+#: includes/live-search.php:207
+#, php-format
+msgid "View all %s results"
+msgstr "Bekijk alle %s resultaten"
+
+#: includes/quick-view.php:109
+msgid "Adding…"
+msgstr "Toevoegen…"
+
+#: includes/quick-view.php:110
+msgid "Sold out"
+msgstr "Uitverkocht"
+
+#: includes/quick-view.php:111
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
+#: includes/store-features.php:30
+msgid "Quick View"
+msgstr "Snel bekijken"
+
+#: includes/store-features.php:31
+msgid ""
+"Select options on a product card opens a panel to choose a variation and add "
+"it to the cart, without leaving the page."
+msgstr ""
+"Opties selecteren op een productkaart opent een paneel waarin je een "
+"variatie kiest en aan de winkelwagen toevoegt, zonder de pagina te verlaten."
+
+#: includes/store-features.php:34
+msgid "Live Search"
+msgstr "Direct zoeken"
+
+#: includes/store-features.php:35
+msgid ""
+"The product search icon in the header opens a panel that shows matching "
+"products while typing."
+msgstr ""
+"Het zoekicoon voor producten in de header opent een paneel dat tijdens het "
+"typen passende producten toont."
+
+#: includes/store-features.php:38
+msgid "Cart Suggestions"
+msgstr "Suggesties in winkelwagen"
+
+#: includes/store-features.php:39
+msgid ""
+"The mini cart suggests products to go with its contents: cross-sells first, "
+"then products from the same categories and best sellers."
+msgstr ""
+"De mini-winkelwagen stelt producten voor die bij de inhoud passen: eerst "
+"cross-sells, daarna producten uit dezelfde categorieën en bestsellers."
+
+#: includes/store-features.php:89
+msgid "Close"
+msgstr "Sluiten"
+
+#: includes/store-features.php:90
+msgid "Added to cart"
+msgstr "Toegevoegd aan winkelwagen"
+
+#: includes/store-features.php:91
+msgid "This could not be added to the cart. Please try again."
+msgstr ""
+"Dit kon niet aan de winkelwagen worden toegevoegd. Probeer het opnieuw."
 
 #: assets/js/editor-section-schemes.js:70
 msgid "Page"
@@ -1952,11 +2089,6 @@ msgid "Cart"
 msgstr "Winkelwagen"
 
 #: blocks/mega-menu/build/index.js:1
-#: blocks/mega-menu/src/components/IconPicker.jsx:36
-msgid "Products"
-msgstr "Producten"
-
-#: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/IconPicker.jsx:37
 msgid "Portfolio"
 msgstr "Portfolio"
@@ -2546,7 +2678,9 @@ msgstr "Toon miniaturen"
 #: blocks/product-gallery/build/index.js:1
 #: blocks/product-gallery/src/edit.js:63
 msgid "Shows the product's featured and gallery images on the front end."
-msgstr "Toont de uitgelichte afbeelding en de galerijafbeeldingen van het product op de voorkant."
+msgstr ""
+"Toont de uitgelichte afbeelding en de galerijafbeeldingen van het product op "
+"de voorkant."
 
 #: blocks/search-overlay-trigger/build/index.js:1
 #: blocks/search-overlay-trigger/src/edit.js:29
@@ -3604,7 +3738,10 @@ msgid ""
 "The product's featured and gallery images as a slider with Prev and Next "
 "controls, or as a grid. Place it in the single product template in place of "
 "the WooCommerce gallery."
-msgstr "De uitgelichte afbeelding en de galerijafbeeldingen van het product als slider met Vorige- en Volgende-knoppen, of als raster. Plaats het in het enkele-producttemplate in plaats van de WooCommerce-galerij."
+msgstr ""
+"De uitgelichte afbeelding en de galerijafbeeldingen van het product als "
+"slider met Vorige- en Volgende-knoppen, of als raster. Plaats het in het "
+"enkele-producttemplate in plaats van de WooCommerce-galerij."
 
 #: blocks/product-gallery/build/block.json
 #: blocks/product-gallery/src/block.json

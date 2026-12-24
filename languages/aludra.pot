@@ -2,140 +2,140 @@
 # This file is distributed under the GPL v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Aludra 2.45.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-11T00:28:17+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-24T08:07:37+00:00\n"
+"Project-Id-Version: Aludra 2.46.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
 "X-Domain: aludra\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: aludra.php
+#: aludra.php:3
 #: includes/abilities.php:727
 #: includes/admin/settings-page.php:22
 msgid "Aludra"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: aludra.php
+#: aludra.php:4
 msgid "https://github.com/imagewize/aludra"
 msgstr ""
 
 #. Description of the plugin
-#: aludra.php
+#: aludra.php:5
 msgid "Everything a page builder gives you, inside the editor you already have: 36 blocks, 22 section patterns and 8 page layouts. No second editor, no shortcodes, any theme."
 msgstr ""
 
 #. Author of the plugin
-#: aludra.php
+#: aludra.php:9
 msgid "Jasper Frumau"
 msgstr ""
 
 #. Author URI of the plugin
-#: aludra.php
+#: aludra.php:10
 msgid "https://github.com/imagewize"
 msgstr ""
 
-#: aludra.php:65
+#: aludra.php:69
 msgid "Aludra Icon"
 msgstr ""
 
-#: aludra.php:400
-#: aludra.php:683
+#: aludra.php:404
+#: aludra.php:687
 msgid "Aludra: Heroes"
 msgstr ""
 
-#: aludra.php:405
-#: aludra.php:687
+#: aludra.php:409
+#: aludra.php:691
 msgid "Aludra: Proof"
 msgstr ""
 
-#: aludra.php:410
-#: aludra.php:691
+#: aludra.php:414
+#: aludra.php:695
 msgid "Aludra: Features & Services"
 msgstr ""
 
-#: aludra.php:415
-#: aludra.php:695
+#: aludra.php:419
+#: aludra.php:699
 msgid "Aludra: Layout"
 msgstr ""
 
-#: aludra.php:420
-#: aludra.php:699
+#: aludra.php:424
+#: aludra.php:703
 msgid "Aludra: Convert"
 msgstr ""
 
-#: aludra.php:425
+#: aludra.php:429
 msgid "Aludra: Navigation"
 msgstr ""
 
-#: aludra.php:444
-#: aludra.php:707
+#: aludra.php:448
+#: aludra.php:711
 msgid "Menus"
 msgstr ""
 
-#: aludra.php:445
+#: aludra.php:449
 msgid "Template parts for navigation and mega menu content"
 msgstr ""
 
-#: aludra.php:679
+#: aludra.php:683
 msgid "Aludra: Full Pages"
 msgstr ""
 
-#: aludra.php:680
+#: aludra.php:684
 msgid "Complete page layouts assembled from Aludra sections."
 msgstr ""
 
-#: aludra.php:684
+#: aludra.php:688
 msgid "Opening sections for a page."
 msgstr ""
 
-#: aludra.php:688
+#: aludra.php:692
 msgid "Stats, trust signals, reviews and comparisons."
 msgstr ""
 
-#: aludra.php:692
+#: aludra.php:696
 msgid "Sections describing what you do."
 msgstr ""
 
-#: aludra.php:696
+#: aludra.php:700
 msgid "Structural sections and content bands."
 msgstr ""
 
-#: aludra.php:700
+#: aludra.php:704
 msgid "Pricing, FAQ, contact and call-to-action sections."
 msgstr ""
 
-#: aludra.php:703
+#: aludra.php:707
 msgid "Aludra: Carousels"
 msgstr ""
 
-#: aludra.php:704
+#: aludra.php:708
 msgid "Pre-configured Aludra carousel setups."
 msgstr ""
 
-#: aludra.php:708
+#: aludra.php:712
 msgid "Mega menu patterns for navigation template parts."
 msgstr ""
 
-#: aludra.php:714
+#: aludra.php:718
 msgid "Aludra: Dev Examples"
 msgstr ""
 
-#: aludra.php:715
+#: aludra.php:719
 msgid "Development reference: blocks and style variations no shipped pattern shows."
 msgstr ""
 
-#: aludra.php:722
+#: aludra.php:726
 msgid "Aludra: Store"
 msgstr ""
 
-#: aludra.php:723
+#: aludra.php:727
 msgid "WooCommerce sections: product grids and category showcases."
 msgstr ""
 
@@ -144,7 +144,7 @@ msgstr ""
 #: blocks/free-shipping-bar/src/render.php:37
 #: blocks/free-shipping-bar/build/index.js:2
 #: blocks/free-shipping-bar/src/edit.js:24
-#, php-format,js-format
+#, js-format,php-format
 msgid "Free shipping on orders over %s"
 msgstr ""
 
@@ -172,7 +172,7 @@ msgstr ""
 #: blocks/instagram-embed/src/render.php:44
 #: blocks/instagram-embed/build/index.js:2
 #: blocks/instagram-embed/src/edit.js:76
-#, php-format,js-format
+#, js-format,php-format
 msgid "Loads content from instagram.com — @%s"
 msgstr ""
 
@@ -219,6 +219,8 @@ msgstr ""
 
 #: blocks/sticky-add-to-cart/build/render.php:27
 #: blocks/sticky-add-to-cart/src/render.php:27
+#: includes/quick-view.php:108
+#: includes/quick-view.php:267
 #: blocks/sticky-add-to-cart/build/index.js:1
 #: blocks/sticky-add-to-cart/src/edit.js:23
 msgid "Add to cart"
@@ -684,115 +686,120 @@ msgid "WooCommerce: the product images as a slider with Prev / Next controls or 
 msgstr ""
 
 #. translators: %s: block name
-#: includes/admin/settings-page.php:501
+#: includes/admin/settings-page.php:504
 #, php-format
 msgid "Enable %s block"
 msgstr ""
 
 #. translators: %s: parent block name
-#: includes/admin/settings-page.php:513
+#: includes/admin/settings-page.php:516
 #, php-format
 msgid "Requires %s"
 msgstr ""
 
 #. translators: %d: total number of blocks
-#: includes/admin/settings-page.php:573
+#: includes/admin/settings-page.php:576
 #, php-format
 msgid "Page builder · %d blocks for any block theme"
 msgstr ""
 
-#: includes/admin/settings-page.php:582
+#: includes/admin/settings-page.php:585
 msgid "Start"
 msgstr ""
 
-#: includes/admin/settings-page.php:583
+#: includes/admin/settings-page.php:586
 #: includes/admin/start-tab.php:345
 msgid "Blocks"
 msgstr ""
 
-#: includes/admin/settings-page.php:584
+#: includes/admin/settings-page.php:587
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/IconPicker.jsx:34
 msgid "Store"
 msgstr ""
 
-#: includes/admin/settings-page.php:600
+#: includes/admin/settings-page.php:603
 msgid "enabled"
 msgstr ""
 
-#: includes/admin/settings-page.php:603
+#: includes/admin/settings-page.php:606
 msgid "Enable all"
 msgstr ""
 
-#: includes/admin/settings-page.php:604
+#: includes/admin/settings-page.php:607
 msgid "Disable all"
 msgstr ""
 
 #. translators: %d: number of blocks in category
-#: includes/admin/settings-page.php:631
+#: includes/admin/settings-page.php:634
 #, php-format
 msgid "%d block"
 msgid_plural "%d blocks"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/admin/settings-page.php:646
-#: includes/admin/settings-page.php:720
+#: includes/admin/settings-page.php:649
+#: includes/admin/settings-page.php:735
 msgid "Save changes"
 msgstr ""
 
-#: includes/admin/settings-page.php:647
+#: includes/admin/settings-page.php:650
 msgid "Disabled blocks are hidden from the inserter and their assets stop loading."
 msgstr ""
 
-#: includes/admin/settings-page.php:665
+#: includes/admin/settings-page.php:668
 msgid "Added as the last block of the announcement bar template part."
 msgstr ""
 
-#: includes/admin/settings-page.php:666
+#: includes/admin/settings-page.php:669
 msgid "Added before the footer on the single product template."
 msgstr ""
 
-#: includes/admin/settings-page.php:674
+#: includes/admin/settings-page.php:677
 msgid "Aludra adds these WooCommerce blocks to the active theme's templates with the WordPress Block Hooks API. They are on by default for the Winespring theme, which is built for them: WordPress.org does not let a theme ship plugin blocks, so Aludra places them instead. Other themes can switch them on here."
 msgstr ""
 
-#: includes/admin/settings-page.php:677
+#: includes/admin/settings-page.php:680
 msgid "Sticky Add to Cart works with any WooCommerce block theme, since each one has a single product template. Free Shipping Progress needs a template part with the slug announcement-bar, which Winespring provides. A hooked block shows up in the Site Editor like any other block, and removing it there keeps it removed for that template."
 msgstr ""
 
 #. translators: %s: active theme name
-#: includes/admin/settings-page.php:686
+#: includes/admin/settings-page.php:689
 #, php-format
 msgid "Active theme: %s"
 msgstr ""
 
-#: includes/admin/settings-page.php:703
+#: includes/admin/settings-page.php:706
+#: includes/admin/settings-page.php:726
 #: includes/admin/start-tab.php:234
 msgid "Needs WooCommerce"
 msgstr ""
 
-#: includes/admin/settings-page.php:705
+#: includes/admin/settings-page.php:708
 msgid "Turned off in the Blocks tab"
 msgstr ""
 
 #. translators: %s: template or template part slug
-#: includes/admin/settings-page.php:708
+#: includes/admin/settings-page.php:711
 #, php-format
 msgid "This theme has no matching %s template"
 msgstr ""
 
-#: includes/admin/settings-page.php:721
+#: includes/admin/settings-page.php:727
+msgid "Works without placing a block"
+msgstr ""
+
+#: includes/admin/settings-page.php:736
 msgid "Choices are saved for the active theme only."
 msgstr ""
 
 #. translators: %s: block name
-#: includes/admin/settings-page.php:769
+#: includes/admin/settings-page.php:785
 #, php-format
 msgid "Add %s automatically"
 msgstr ""
 
-#: includes/admin/settings-page.php:776
+#: includes/admin/settings-page.php:792
 msgid "Template found"
 msgstr ""
 
@@ -955,6 +962,127 @@ msgstr ""
 
 #: includes/admin/start-tab.php:455
 msgid "Save brand colour"
+msgstr ""
+
+#: includes/cart-suggestions.php:146
+msgid "You may also like"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/cart-suggestions.php:157
+#, php-format
+msgid "Add %s to cart"
+msgstr ""
+
+#: includes/cart-suggestions.php:157
+msgid "+ Add"
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/cart-suggestions.php:160
+#, php-format
+msgid "Choose options for %s"
+msgstr ""
+
+#: includes/cart-suggestions.php:160
+msgid "Options"
+msgstr ""
+
+#: includes/live-search.php:53
+#: includes/live-search.php:84
+msgid "Search products"
+msgstr ""
+
+#: includes/live-search.php:54
+msgid "Searching…"
+msgstr ""
+
+#: includes/live-search.php:55
+msgid "Search is not available right now. Press Enter to see the results page."
+msgstr ""
+
+#: includes/live-search.php:84
+msgid "Search for…"
+msgstr ""
+
+#: includes/live-search.php:85
+msgid "Clear"
+msgstr ""
+
+#: includes/live-search.php:91
+msgid "Shop by category"
+msgstr ""
+
+#: includes/live-search.php:161
+#, php-format
+msgid "%s product found"
+msgid_plural "%s products found"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/live-search.php:163
+#, php-format
+msgid "No products found for “%s”"
+msgstr ""
+
+#: includes/live-search.php:189
+#: blocks/mega-menu/build/index.js:1
+#: blocks/mega-menu/src/components/IconPicker.jsx:36
+msgid "Products"
+msgstr ""
+
+#. translators: %s: number of products.
+#: includes/live-search.php:207
+#, php-format
+msgid "View all %s results"
+msgstr ""
+
+#: includes/quick-view.php:109
+msgid "Adding…"
+msgstr ""
+
+#: includes/quick-view.php:110
+msgid "Sold out"
+msgstr ""
+
+#: includes/quick-view.php:111
+msgid "Unavailable"
+msgstr ""
+
+#: includes/store-features.php:30
+msgid "Quick View"
+msgstr ""
+
+#: includes/store-features.php:31
+msgid "Select options on a product card opens a panel to choose a variation and add it to the cart, without leaving the page."
+msgstr ""
+
+#: includes/store-features.php:34
+msgid "Live Search"
+msgstr ""
+
+#: includes/store-features.php:35
+msgid "The product search icon in the header opens a panel that shows matching products while typing."
+msgstr ""
+
+#: includes/store-features.php:38
+msgid "Cart Suggestions"
+msgstr ""
+
+#: includes/store-features.php:39
+msgid "The mini cart suggests products to go with its contents: cross-sells first, then products from the same categories and best sellers."
+msgstr ""
+
+#: includes/store-features.php:89
+msgid "Close"
+msgstr ""
+
+#: includes/store-features.php:90
+msgid "Added to cart"
+msgstr ""
+
+#: includes/store-features.php:91
+msgid "This could not be added to the cart. Please try again."
 msgstr ""
 
 #: assets/js/editor-section-schemes.js:70
@@ -1803,11 +1931,6 @@ msgstr ""
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/IconPicker.jsx:35
 msgid "Cart"
-msgstr ""
-
-#: blocks/mega-menu/build/index.js:1
-#: blocks/mega-menu/src/components/IconPicker.jsx:36
-msgid "Products"
 msgstr ""
 
 #: blocks/mega-menu/build/index.js:1
