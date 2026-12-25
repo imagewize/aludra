@@ -45,6 +45,8 @@ phpcs.xml
 
 # Package manager files
 # The root package-lock.json is committed: it pins the npm workspace install.
+# A block folder never needs its own.
+blocks/*/package-lock.json
 yarn.lock
 pnpm-lock.yaml
 
