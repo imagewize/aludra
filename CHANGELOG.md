@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.48.3] - 2026-12-26
+
+### Fixed
+- **Five more blocks did not look the same in the editor as on the site.** The site itself does not change.
+  - `about`: extra space above the first paragraph and the list, 27px in total. This was also the 27px in `spine-section` when it holds an About block.
+  - `contact-section`: two columns on phones and tablets instead of one, and white text where the site uses the muted and accent colours. Its editor stylesheet repeated the front-end rules without the responsive ones, so it is removed.
+  - `cta-columns`: up to 64px too tall, with extra space at the sides. Its editor stylesheet is removed too.
+  - `feature-list-grid`: the cards ignored the maximum width, and were too narrow on phones.
+  - `hero-banner`: the button arrow, the background glow and the lead's colour were missing, and the buttons did not stack on phones.
+- Block versions: about 1.0.2, contact-section 1.1.2, cta-columns 1.1.1, feature-list-grid 1.0.2, hero-banner 1.0.4.
+
 ## [2.48.2] - 2026-12-26
 
 ### Fixed
