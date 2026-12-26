@@ -1,12 +1,10 @@
 import {
 	useBlockProps,
-	InnerBlocks,
+	useInnerBlocksProps,
 	InspectorControls,
 } from '@wordpress/block-editor';
 import { PanelBody, SelectControl, ToggleControl } from '@wordpress/components';
 import { __ } from '@wordpress/i18n';
-
-import './editor.scss';
 
 /**
  * Block template structure - Simplified to just CTA cards
@@ -329,6 +327,13 @@ export default function Edit( { attributes, setAttributes } ) {
 		className: `cta-columns ${ getBackgroundClass( colorVariant ) }`.trim(),
 	} );
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor keep the
+	   `> *` rules in style.scss from matching. */
+	const innerBlocksProps = useInnerBlocksProps( blockProps, {
+		template: TEMPLATE,
+		templateLock: false,
+	} );
+
 	return (
 		<>
 			<InspectorControls>
@@ -376,9 +381,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 			</InspectorControls>
 
-			<div { ...blockProps }>
-				<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-			</div>
+			<div { ...innerBlocksProps } />
 		</>
 	);
 }
