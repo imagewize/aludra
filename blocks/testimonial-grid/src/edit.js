@@ -1,5 +1,6 @@
 import {
 	useBlockProps,
+	useInnerBlocksProps,
 	InnerBlocks,
 	InspectorControls,
 	withColors,
@@ -584,6 +585,15 @@ const Edit = compose(
 		</div>
 	);
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor would leave this
+	   flex row with one child and stack the cards. */
+	const innerBlocksProps = useInnerBlocksProps( blockProps, {
+		template: TEMPLATE,
+		templateLock: false,
+		renderAppender: InnerBlocks.ButtonBlockAppender,
+		placeholder,
+	} );
+
 	return (
 		<Fragment>
 			<InspectorControls group="color">
@@ -735,14 +745,7 @@ const Edit = compose(
 					) }
 				</PanelBody>
 			</InspectorControls>
-			<div { ...blockProps }>
-				<InnerBlocks
-					template={ TEMPLATE }
-					templateLock={ false }
-					renderAppender={ InnerBlocks.ButtonBlockAppender }
-					placeholder={ placeholder }
-				/>
-			</div>
+			<div { ...innerBlocksProps } />
 		</Fragment>
 	);
 } );

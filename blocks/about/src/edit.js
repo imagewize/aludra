@@ -1,7 +1,5 @@
 import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
 
-import './editor.scss';
-
 const TEMPLATE = [
 	[
 		'core/heading',
@@ -31,9 +29,18 @@ const TEMPLATE = [
 		'core/list',
 		{ className: 'about-section__list' },
 		[
-			[ 'core/list-item', { content: 'First benefit or service highlight' } ],
-			[ 'core/list-item', { content: 'Second benefit or service highlight' } ],
-			[ 'core/list-item', { content: 'Third benefit or service highlight' } ],
+			[
+				'core/list-item',
+				{ content: 'First benefit or service highlight' },
+			],
+			[
+				'core/list-item',
+				{ content: 'Second benefit or service highlight' },
+			],
+			[
+				'core/list-item',
+				{ content: 'Third benefit or service highlight' },
+			],
 		],
 	],
 	[

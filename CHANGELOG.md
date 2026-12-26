@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.48.2] - 2026-12-26
+
+### Fixed
+- **Six more blocks did not show the layout of the front end in the editor**, for the same reason as in 2.48.1: the two wrapper divs of `<InnerBlocks>`. `aludra/comparison-row` stacked its four cells in the first column, `aludra/testimonial-grid` stacked its cards, and `aludra/hero-split` put the media under the text. In `aludra/spine-section`, `aludra/icon-grid` and `aludra/service-blocks` the `parent > child` rules did not match, which changed widths and spacing. All six now use `useInnerBlocksProps`. The saved markup does not change.
+- `aludra/hero-split` and `aludra/service-blocks`: the editor stylesheet no longer sets its own padding, which differed from the front end (for Service Blocks, on phones).
+- **Eight blocks had their own padding in the editor**, mostly the phone values, so they were shorter than on the site or indented on phones: `about`, `contact-section`, `cta-banner`, `hero-banner`, `photo-grid`, `review-profiles`, `services-block` and `stat-rail`. The front-end stylesheet already loads in the editor, so that padding is gone. Six of them no longer have an editor stylesheet. `cta-banner` and `photo-grid` also use `useInnerBlocksProps` now, because the wrapper divs added a gap above the title.
+- Block versions: comparison-row 1.0.1, testimonial-grid 1.0.2, hero-split 1.3.1, spine-section 1.0.5, icon-grid 1.0.1, service-blocks 1.1.1, about 1.0.1, contact-section 1.1.1, cta-banner 1.1.2, hero-banner 1.0.3, photo-grid 1.0.1, review-profiles 1.0.2, services-block 1.0.2, stat-rail 1.1.1.
+
 ## [2.48.1] - 2026-12-26
 
 ### Fixed

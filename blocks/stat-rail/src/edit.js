@@ -1,7 +1,5 @@
 import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
 
-import './editor.scss';
-
 const ALLOWED_BLOCKS = [ 'aludra/stat-item' ];
 
 const TEMPLATE = [

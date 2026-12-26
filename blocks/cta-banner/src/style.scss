@@ -16,11 +16,12 @@
  */
 .wp-block-aludra-cta-banner {
 	--aludra-cta-bg: var(--wp--preset--color--primary, #9f1239);
+
 	/* `base`, not `white`: the pairing has to survive a dark style variation,
 	   where `primary` is a *light* colour and white-on-primary drops to ~2.7:1.
 	   `base` is the page surface, so it inverts with the palette and stays
 	   readable in both — the same pairing the themes' own button element uses. */
-	--aludra-cta-text: var(--wp--preset--color--base, #ffffff);
+	--aludra-cta-text: var(--wp--preset--color--base, #fff);
 
 	background: var(--aludra-cta-bg);
 	color: var(--aludra-cta-text);

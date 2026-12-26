@@ -35,6 +35,7 @@
 	   `var(--aludra-band-card, var(--wp--preset--color--base, #fff))` — the
 	   fallback is their standalone (own-band) colour, so this only takes effect
 	   inside a spine. */
+
 	/* `base`, not `white`: cards published onto this band inherit the page's
 	   `contrast` for text, so a hardcoded white card is unreadable under a dark
 	   style variation. `base` stays one step off the band in either scheme. */
@@ -49,11 +50,13 @@
 	.spine-section__shell {
 		max-width: var(--wp--style--global--wide-size, 1200px);
 		margin-inline: auto;
-		/* Shared section gutter. Matches hero-split, stat-rail, services-block et al.,
-		   which all use the flat `50` step: the named `medium`/`large` presets are
-		   clamps, so they drift away from the rest of the library between 768px and
-		   1366px. */
+
+		/* Shared section gutter. Matches hero-split, stat-rail, services-block
+		   et al., which all use the flat `50` step: the named `medium`/`large`
+		   presets are clamps, so they drift away from the rest of the library
+		   between 768px and 1366px. */
 		padding-inline: var(--wp--preset--spacing--50, 24px);
+
 		/* A full-bleed child (the carousel's work rail) cancels this gutter with
 		   a negative margin; publish it so the bleed matches exactly instead of
 		   using the theme's content padding, which can be wider and push the
@@ -76,8 +79,8 @@
 	   so the two read as one system. */
 	.spine-section__label {
 		margin: 0;
-		font-family: var( --wp--preset--font-family--mono, ui-monospace, monospace );
-		font-size: var( --wp--preset--font-size--x-small, 0.72rem );
+		font-family: var(--wp--preset--font-family--mono, ui-monospace, monospace);
+		font-size: var(--wp--preset--font-size--x-small, 0.72rem);
 		font-weight: 600;
 		letter-spacing: 0.14em;
 		text-transform: uppercase;
@@ -90,7 +93,7 @@
 			content: "";
 			width: 1.5rem;
 			height: 1px;
-			background: currentColor;
+			background: currentcolor;
 			translate: 0 -0.28em;
 		}
 
@@ -103,8 +106,8 @@
 
 	.spine-section__heading {
 		margin: 0.9rem 0 0;
-		font-family: var( --wp--preset--font-family--display, sans-serif );
-		font-size: var( --wp--preset--font-size--x-large, 1.7rem );
+		font-family: var(--wp--preset--font-family--display, sans-serif);
+		font-size: var(--wp--preset--font-size--x-large, 1.7rem);
 		letter-spacing: -0.02em;
 		line-height: 1.15;
 
@@ -116,7 +119,7 @@
 	.spine-section__aside {
 		margin: 0.75rem 0 0;
 		color: var(--wp--preset--color--secondary, #57534e);
-		font-size: var( --wp--preset--font-size--base, 0.95rem );
+		font-size: var(--wp--preset--font-size--base, 0.95rem);
 		max-width: 26ch;
 
 		&:empty {
@@ -145,6 +148,7 @@
 	   these blocks don't share a naming convention for it — about uses
 	   `__content`, services-block `__inner`, faq-tabs a raw core/columns. */
 	.spine-section__content {
+
 		> .wp-block-aludra-about,
 		> .wp-block-aludra-services-block,
 		> .wp-block-aludra-review-profiles,
@@ -174,6 +178,7 @@
 	}
 
 	@media (max-width: 860px) {
+
 		/* minmax(0, 1fr), not 1fr: a bare `1fr` is `minmax(auto, 1fr)`, whose
 		   automatic minimum is the track's min-content width. An overflowing
 		   child — the work rail, whose five 16-19rem columns are far wider

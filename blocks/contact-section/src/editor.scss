@@ -1,17 +1,18 @@
 /**
  * Editor-only styles for aludra/contact-section.
  *
- * The `style` stylesheet already loads in the editor, but the block editor adds
- * default block spacing to inner blocks. Re-assert the grid on the group element
- * and neutralise the editor's margin so the preview matches the frontend.
+ * The `style` stylesheet already loads in the editor, but the block editor
+ * adds default block spacing to inner blocks. Re-assert the grid on the group
+ * element and neutralise the editor's margin so the preview matches the
+ * frontend.
  */
 .wp-block-aludra-contact-section {
+
 	/* Show the section's own background in the block editor. The `style`
 	   stylesheet already sets --aludra-contact-bg (and its is-style-light
 	   override), so this just reads the same custom property rather than
 	   forcing dark regardless of style. */
 	background: var(--aludra-contact-bg, #1a1a1a);
-	padding: 60px 24px;
 
 	/* Force two-column layout visible in editor */
 	.contact-section__grid {
@@ -35,7 +36,7 @@
 	/* Keep the form card visible in editor */
 	.contact-section__card {
 		background: var(--aludra-contact-card-bg, rgba(255, 255, 255, 0.04));
-		border: 1px solid var(--aludra-contact-card-border, rgba(255, 255, 255, 0.10));
+		border: 1px solid var(--aludra-contact-card-border, rgba(255, 255, 255, 0.1));
 		border-radius: 12px;
 		padding: 32px 28px;
 	}

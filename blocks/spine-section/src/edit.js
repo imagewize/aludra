@@ -1,5 +1,6 @@
 import {
 	useBlockProps,
+	useInnerBlocksProps,
 	InnerBlocks,
 	RichText,
 	InspectorControls,
@@ -13,13 +14,20 @@ export default function Edit( { attributes, setAttributes } ) {
 	const { label, heading, aside, tint } = attributes;
 
 	const blockProps = useBlockProps( {
-		className: [
-			'wp-block-aludra-spine-section',
-			tint ? 'is-tinted' : '',
-		]
+		className: [ 'wp-block-aludra-spine-section', tint ? 'is-tinted' : '' ]
 			.filter( Boolean )
 			.join( ' ' ),
 	} );
+
+	/* Not <InnerBlocks>: its two wrapper divs in the editor keep the
+	   `.spine-section__content > …` rules in style.scss from matching. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'spine-section__content' },
+		{
+			templateLock: false,
+			renderAppender: InnerBlocks.ButtonBlockAppender,
+		}
+	);
 
 	return (
 		<>
@@ -76,14 +84,7 @@ export default function Edit( { attributes, setAttributes } ) {
 							) }
 						/>
 					</div>
-					<div className="spine-section__content">
-						<InnerBlocks
-							templateLock={ false }
-							renderAppender={
-								InnerBlocks.ButtonBlockAppender
-							}
-						/>
-					</div>
+					<div { ...innerBlocksProps } />
 				</div>
 			</div>
 		</>

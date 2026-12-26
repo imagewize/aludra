@@ -1,7 +1,5 @@
 import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
 
-import './editor.scss';
-
 /**
  * Build a single review item: round avatar photo and a centred quote.
  *

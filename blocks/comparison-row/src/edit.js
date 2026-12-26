@@ -1,6 +1,6 @@
 import {
 	useBlockProps,
-	InnerBlocks,
+	useInnerBlocksProps,
 	RichText,
 	InspectorControls,
 } from '@wordpress/block-editor';
@@ -27,6 +27,15 @@ export default function Edit( { attributes, setAttributes } ) {
 
 	const blockProps = useBlockProps( { className: 'comparison-row' } );
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor would be one grid
+	   item, with all four cells stacked in it. The label shares the grid with
+	   the cells, so `children` is placed by hand after it. */
+	const { children, ...innerBlocksProps } = useInnerBlocksProps( blockProps, {
+		allowedBlocks: [ 'aludra/comparison-cell' ],
+		template: TEMPLATE,
+		templateLock: 'all',
+	} );
+
 	return (
 		<>
 			<InspectorControls>
@@ -45,7 +54,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 			</InspectorControls>
 
-			<div { ...blockProps }>
+			<div { ...innerBlocksProps }>
 				<div className="comparison-row__param">
 					<RichText
 						tagName="p"
@@ -68,11 +77,7 @@ export default function Edit( { attributes, setAttributes } ) {
 						placeholder={ __( 'key.name (optional)', 'aludra' ) }
 					/>
 				</div>
-				<InnerBlocks
-					allowedBlocks={ [ 'aludra/comparison-cell' ] }
-					template={ TEMPLATE }
-					templateLock="all"
-				/>
+				{ children }
 			</div>
 		</>
 	);

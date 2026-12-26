@@ -2,7 +2,7 @@
 	"$schema": "https://schemas.wp.org/trunk/block.json",
 	"apiVersion": 3,
 	"name": "aludra/about",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"title": "About Section",
 	"category": "aludra-layout",
 	"icon": "admin-page",
@@ -24,7 +24,6 @@
 	},
 	"textdomain": "aludra",
 	"editorScript": "file:./index.js",
-	"editorStyle": "file:./index.css",
 	"style": "file:./style-index.css",
 	"attributes": {
 		"align": {

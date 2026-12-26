@@ -174,20 +174,13 @@
 
 		&:not(.has-background) {
 			background:
-				radial-gradient(
-					1100px 520px at 78% 18%,
-					color-mix(in srgb, var(--wp--preset--color--primary, #9f1239) 28%, transparent),
-					transparent 65%
-				),
-				radial-gradient(
-					800px 600px at 8% 95%,
-					color-mix(in srgb, var(--wp--preset--color--contrast, #211c1a) 90%, transparent),
-					transparent 70%
-				),
+				radial-gradient(1100px 520px at 78% 18%, color-mix(in srgb, var(--wp--preset--color--primary, #9f1239) 28%, transparent), transparent 65%),
+				radial-gradient(800px 600px at 8% 95%, color-mix(in srgb, var(--wp--preset--color--contrast, #211c1a) 90%, transparent), transparent 70%),
 				var(--wp--preset--color--main, #2b1a20);
 		}
 
 		&:not(.has-text-color) {
+
 			.hero-split__eyebrow {
 				color: color-mix(in oklch, var(--wp--preset--color--primary, #9f1239) 30%, var(--wp--preset--color--base, #faf7f2));
 
@@ -222,6 +215,10 @@
 			box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25), 0 32px 64px -20px rgba(0, 0, 0, 0.55);
 		}
 
+		/* The night rules repeat selectors from the default style above, so they
+		   have to come after it. */
+		/* stylelint-disable no-descending-specificity */
+
 		/* glow tied to the theme's primary so the CTA pops off the dark bg */
 		.hero-split__ctas .wp-block-button__link {
 			box-shadow:
@@ -233,7 +230,7 @@
 		   the `main` background; brighten it (hover settles back on primary).
 		   Only when the author hasn't picked a background. */
 		.hero-split__ctas .wp-block-button:not(.is-style-outline) .wp-block-button__link:not(.has-background) {
-			background: color-mix(in oklch, var(--wp--preset--color--primary, #9f1239) 82%, white);
+			background: color-mix(in oklch, var(--wp--preset--color--primary, #9f1239) 82%, #fff);
 
 			&:hover,
 			&:focus-visible {
@@ -252,6 +249,8 @@
 			}
 		}
 
+		/* stylelint-enable no-descending-specificity */
+
 		/* ember line along the bottom edge */
 		&::after {
 			content: "";
@@ -260,13 +259,7 @@
 			right: 0;
 			bottom: 0;
 			height: 3px;
-			background: linear-gradient(
-				90deg,
-				transparent,
-				var(--wp--preset--color--primary, #9f1239) 30%,
-				color-mix(in srgb, var(--wp--preset--color--primary, #9f1239) 45%, #fff) 55%,
-				transparent 90%
-			);
+			background: linear-gradient(90deg, transparent, var(--wp--preset--color--primary, #9f1239) 30%, color-mix(in srgb, var(--wp--preset--color--primary, #9f1239) 45%, #fff) 55%, transparent 90%);
 			opacity: 0.8;
 			pointer-events: none;
 		}

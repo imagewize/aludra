@@ -1,7 +1,5 @@
 import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
 
-import './editor.scss';
-
 /**
  * Icon URLs are resolved at render time via the aludra/icon block binding
  * (registered in aludra.php). window.aludraIcons — injected on

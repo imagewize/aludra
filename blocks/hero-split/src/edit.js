@@ -1,4 +1,4 @@
-import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, useInnerBlocksProps } from '@wordpress/block-editor';
 
 import './editor.scss';
 
@@ -102,11 +102,16 @@ export default function Edit() {
 		className: 'wp-block-aludra-hero-split',
 	} );
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor would leave
+	   this flex row with one child and stack the media under the text. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'hero-split__inner' },
+		{ template: TEMPLATE, templateLock: false }
+	);
+
 	return (
 		<div { ...blockProps }>
-			<div className="hero-split__inner">
-				<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-			</div>
+			<div { ...innerBlocksProps } />
 		</div>
 	);
 }
