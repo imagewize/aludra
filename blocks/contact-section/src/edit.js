@@ -1,6 +1,4 @@
-import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
-
-import './editor.scss';
+import { useBlockProps, useInnerBlocksProps } from '@wordpress/block-editor';
 
 /**
  * Icon URLs are resolved at render time via the aludra/icon block binding
@@ -243,11 +241,16 @@ export default function Edit() {
 		className: 'wp-block-aludra-contact-section',
 	} );
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor keep the
+	   inner blocks one level too deep for the layout in style.scss. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'contact-section__inner' },
+		{ template: TEMPLATE, templateLock: false }
+	);
+
 	return (
 		<div { ...blockProps }>
-			<div className="contact-section__inner">
-				<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-			</div>
+			<div { ...innerBlocksProps } />
 		</div>
 	);
 }
