@@ -9,6 +9,7 @@
  */
 
 .editor-styles-wrapper .wp-block-aludra-spine-section {
+
 	.spine-section__spine {
 		position: static;
 	}
@@ -16,6 +17,7 @@
 	.spine-section__label,
 	.spine-section__heading,
 	.spine-section__aside {
+
 		&:empty {
 			display: revert;
 		}
