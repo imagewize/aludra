@@ -46,11 +46,13 @@
 	.split-section__shell {
 		max-width: var(--wp--style--global--wide-size, 1200px);
 		margin-inline: auto;
-		/* Shared section gutter. Matches hero-split, stat-rail, services-block et al.,
-		   which all use the flat `50` step: the named `medium`/`large` presets are
-		   clamps, so they drift away from the rest of the library between 768px and
-		   1366px. */
+
+		/* Shared section gutter. Matches hero-split, stat-rail, services-block
+		   et al., which all use the flat `50` step: the named `medium`/`large`
+		   presets are clamps, so they drift away from the rest of the library
+		   between 768px and 1366px. */
 		padding-inline: var(--wp--preset--spacing--50, 24px);
+
 		/* See spine-section: lets a nested work rail bleed by this gutter, not
 		   by the theme's (possibly wider) content padding. */
 		--aludra-rail-bleed: var(--wp--preset--spacing--50, 24px);
