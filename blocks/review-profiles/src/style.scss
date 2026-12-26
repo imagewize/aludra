@@ -10,9 +10,10 @@
  */
 .wp-block-aludra-review-profiles {
 	background: var(--wp--preset--color--primary, #f97316);
+
 	/* `base`, not `white` — see the note in cta-banner: white-on-primary fails
 	   AA under any dark style variation, where `primary` is a light colour. */
-	color: var(--wp--preset--color--base, #ffffff);
+	color: var(--wp--preset--color--base, #fff);
 	padding: 80px 0;
 
 	.review-profiles__content {
@@ -133,7 +134,7 @@
 	.review-profiles__item::before {
 		content: "\201C";
 		display: block;
-		font-family: var( --wp--preset--font-family--display, sans-serif );
+		font-family: var(--wp--preset--font-family--display, sans-serif);
 		font-size: 2.6rem;
 		font-weight: 800;
 		line-height: 0.6;
@@ -148,7 +149,7 @@
 
 	.review-profiles__quote {
 		color: inherit;
-		font-size: var( --wp--preset--font-size--base, 0.98rem );
+		font-size: var(--wp--preset--font-size--base, 0.98rem);
 		line-height: 1.6;
 		text-align: left;
 	}
@@ -160,8 +161,8 @@
 		margin-top: 1.1rem;
 		padding-top: 0.9rem;
 		border-top: 1px solid var(--wp--preset--color--border-light, #e5ded2);
-		font-family: var( --wp--preset--font-family--mono, ui-monospace, monospace );
-		font-size: var( --wp--preset--font-size--xx-small, 0.7rem );
+		font-family: var(--wp--preset--font-family--mono, ui-monospace, monospace);
+		font-size: var(--wp--preset--font-size--xx-small, 0.7rem);
 		letter-spacing: 0.06em;
 		color: var(--wp--preset--color--secondary, #57534e);
 	}
@@ -169,8 +170,8 @@
 	.review-profiles__attribution strong {
 		display: block;
 		margin-bottom: 0.15rem;
-		font-family: var( --wp--preset--font-family--primary, inherit );
-		font-size: var( --wp--preset--font-size--small, 0.85rem );
+		font-family: var(--wp--preset--font-family--primary, inherit);
+		font-size: var(--wp--preset--font-size--small, 0.85rem);
 		letter-spacing: 0;
 		color: var(--wp--preset--color--contrast, #1c1917);
 	}
