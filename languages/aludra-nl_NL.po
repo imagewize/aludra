@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Aludra 2.41.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
-"POT-Creation-Date: 2026-12-24T08:07:37+00:00\n"
+"POT-Creation-Date: 2026-12-26T01:26:30+00:00\n"
 "PO-Revision-Date: 2026-11-11 09:00+0700\n"
 "Last-Translator: Jasper Frumau <jasper@imagewize.nl>\n"
 "Language-Team: Dutch <nl@li.org>\n"
@@ -1157,27 +1157,27 @@ msgstr ": tekst in je achtergrondkleur is slecht leesbaar op deze kleur."
 msgid "Save brand colour"
 msgstr "Merkkleur opslaan"
 
-#: includes/cart-suggestions.php:146
+#: includes/cart-suggestions.php:151
 msgid "You may also like"
 msgstr "Misschien ook iets voor jou"
 
 #. translators: %s: product name.
-#: includes/cart-suggestions.php:157
+#: includes/cart-suggestions.php:162
 #, php-format
 msgid "Add %s to cart"
 msgstr "%s toevoegen aan winkelwagen"
 
-#: includes/cart-suggestions.php:157
+#: includes/cart-suggestions.php:162
 msgid "+ Add"
 msgstr "+ Toevoegen"
 
 #. translators: %s: product name.
-#: includes/cart-suggestions.php:160
+#: includes/cart-suggestions.php:165
 #, php-format
 msgid "Choose options for %s"
 msgstr "Opties kiezen voor %s"
 
-#: includes/cart-suggestions.php:160
+#: includes/cart-suggestions.php:165
 msgid "Options"
 msgstr "Opties"
 
@@ -1592,6 +1592,7 @@ msgid "Square"
 msgstr "Vierkant"
 
 #: blocks/carousel/build/index.js:1 blocks/carousel/src/edit.js:572
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:93
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:41
 msgid "None"
@@ -1914,37 +1915,51 @@ msgstr ""
 "Laat op 0 staan om het minimale bestelbedrag van de gratis verzendmethode in "
 "de verzendzone van de bezoeker te gebruiken."
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:80
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:82
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/LayoutPicker.jsx:31
 msgid "Overlay"
 msgstr "Overlay"
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:84
-#, fuzzy
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:86
 msgid "Overlay strength"
-msgstr "Overlay-instellingen"
+msgstr "Sterkte van de overlay"
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:85
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:87
 msgid ""
-"Darkens the photo so the text stays readable. Check the contrast on the real "
-"photo."
-msgstr ""
+"Darkens the photo so the light text stays readable. None leaves the photo as "
+"it is and makes the text dark, for light photos. Check the contrast on the "
+"real photo."
+msgstr "Maakt de foto donkerder, zodat de lichte tekst leesbaar blijft. 'Geen' laat de foto zoals die is en maakt de tekst donker, voor lichte foto's. Controleer het contrast op de echte foto."
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:91
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:94
 #, fuzzy
 msgid "Light"
 msgstr "Licht"
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:93
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:96
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:53
 msgid "Medium"
 msgstr "Middel"
 
-#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:97
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:100
 msgid "Strong"
-msgstr ""
+msgstr "Sterk"
+
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:107
+msgid "Small screens"
+msgstr "Kleine schermen"
+
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:110
+msgid "Text below the photo"
+msgstr "Tekst onder de foto"
+
+#: blocks/hero-photo/build/index.js:1 blocks/hero-photo/src/edit.js:111
+msgid ""
+"On phones and tablets, shows the whole photo first and the text under it, on "
+"the page background."
+msgstr "Toont op telefoons en tablets eerst de hele foto en daaronder de tekst, op de achtergrond van de pagina."
 
 #: blocks/instagram-embed/build/index.js:1
 #: blocks/instagram-embed/src/edit.js:97
@@ -3460,7 +3475,9 @@ msgctxt "block description"
 msgid ""
 "Full-bleed photo hero: the photo fills the band edge to edge, with an "
 "overlay and the eyebrow, heading, lead and buttons set over it. Text sits "
-"bottom left by default; the Centered style centres it."
+"bottom left by default; the Middle left and Centered styles move it. The "
+"overlay can be left out for dark text on a light photo, and the text can go "
+"below the photo on phones and tablets."
 msgstr ""
 
 #: blocks/hero-photo/build/block.json blocks/hero-photo/src/block.json
@@ -3490,6 +3507,11 @@ msgstr "afbeelding"
 msgctxt "block style label"
 msgid "Bottom left"
 msgstr ""
+
+#: blocks/hero-photo/build/block.json blocks/hero-photo/src/block.json
+msgctxt "block style label"
+msgid "Middle left"
+msgstr "Midden links"
 
 #: blocks/hero-photo/build/block.json blocks/hero-photo/src/block.json
 #, fuzzy

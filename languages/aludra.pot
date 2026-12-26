@@ -8,7 +8,7 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-24T08:07:37+00:00\n"
+"POT-Creation-Date: 2026-12-26T01:26:30+00:00\n"
 "Project-Id-Version: Aludra 2.47.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
 "X-Domain: aludra\n"
@@ -964,27 +964,27 @@ msgstr ""
 msgid "Save brand colour"
 msgstr ""
 
-#: includes/cart-suggestions.php:146
+#: includes/cart-suggestions.php:151
 msgid "You may also like"
 msgstr ""
 
 #. translators: %s: product name.
-#: includes/cart-suggestions.php:157
+#: includes/cart-suggestions.php:162
 #, php-format
 msgid "Add %s to cart"
 msgstr ""
 
-#: includes/cart-suggestions.php:157
+#: includes/cart-suggestions.php:162
 msgid "+ Add"
 msgstr ""
 
 #. translators: %s: product name.
-#: includes/cart-suggestions.php:160
+#: includes/cart-suggestions.php:165
 #, php-format
 msgid "Choose options for %s"
 msgstr ""
 
-#: includes/cart-suggestions.php:160
+#: includes/cart-suggestions.php:165
 msgid "Options"
 msgstr ""
 
@@ -1423,6 +1423,8 @@ msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:572
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:93
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:41
 msgid "None"
@@ -1765,37 +1767,52 @@ msgid "Leave at 0 to use the minimum order amount of the free shipping method in
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:80
+#: blocks/hero-photo/src/edit.js:82
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/LayoutPicker.jsx:31
 msgid "Overlay"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:84
+#: blocks/hero-photo/src/edit.js:86
 msgid "Overlay strength"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:85
-msgid "Darkens the photo so the text stays readable. Check the contrast on the real photo."
+#: blocks/hero-photo/src/edit.js:87
+msgid "Darkens the photo so the light text stays readable. None leaves the photo as it is and makes the text dark, for light photos. Check the contrast on the real photo."
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:91
+#: blocks/hero-photo/src/edit.js:94
 msgid "Light"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:93
+#: blocks/hero-photo/src/edit.js:96
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:53
 msgid "Medium"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:97
+#: blocks/hero-photo/src/edit.js:100
 msgid "Strong"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:107
+msgid "Small screens"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:110
+msgid "Text below the photo"
+msgstr ""
+
+#: blocks/hero-photo/build/index.js:1
+#: blocks/hero-photo/src/edit.js:111
+msgid "On phones and tablets, shows the whole photo first and the text under it, on the page background."
 msgstr ""
 
 #: blocks/instagram-embed/build/index.js:1
@@ -3391,7 +3408,7 @@ msgstr ""
 #: blocks/hero-photo/build/block.json
 #: blocks/hero-photo/src/block.json
 msgctxt "block description"
-msgid "Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Centered style centres it."
+msgid "Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Middle left and Centered styles move it. The overlay can be left out for dark text on a light photo, and the text can go below the photo on phones and tablets."
 msgstr ""
 
 #: blocks/hero-photo/build/block.json
@@ -3424,6 +3441,12 @@ msgstr ""
 #: blocks/hero-photo/src/block.json
 msgctxt "block style label"
 msgid "Bottom left"
+msgstr ""
+
+#: blocks/hero-photo/build/block.json
+#: blocks/hero-photo/src/block.json
+msgctxt "block style label"
+msgid "Middle left"
 msgstr ""
 
 #: blocks/hero-photo/build/block.json
