@@ -261,6 +261,7 @@ Each block follows standard WordPress block structure:
 
 = 2.48.2 =
 * Fixed: the Comparison Row, Testimonial Grid, Hero Split, Spine Section, Icon Grid and Service Blocks blocks now have the same layout in the editor as on the site. In the first three, items that belong side by side were stacked. The site itself looks the same.
+* Fixed: eight more blocks no longer have a different padding in the editor than on the site.
 
 = 2.48.1 =
 * Fixed: the Hero Photo and Split Section blocks now have the same layout in the editor as on the site. The photo was small and behind the text, and the two panes were stacked. The site itself looks the same.
