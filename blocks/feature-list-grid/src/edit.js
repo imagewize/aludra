@@ -1,4 +1,4 @@
-import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, useInnerBlocksProps } from '@wordpress/block-editor';
 
 /**
  * InnerBlocks template for feature list grid
@@ -302,9 +302,12 @@ export default function Edit() {
 		className: 'wp-block-aludra-feature-list-grid',
 	} );
 
-	return (
-		<div { ...blockProps }>
-			<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-		</div>
-	);
+	/* Not <InnerBlocks>: its two wrapper divs in the editor keep the
+	   `> *` rules in style.scss from matching. */
+	const innerBlocksProps = useInnerBlocksProps( blockProps, {
+		template: TEMPLATE,
+		templateLock: false,
+	} );
+
+	return <div { ...innerBlocksProps } />;
 }
