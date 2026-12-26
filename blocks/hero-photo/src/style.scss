@@ -35,6 +35,16 @@
 		background: linear-gradient(to top, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 100%), transparent) 0%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 90%), transparent) 55%, color-mix(in srgb, var(--wp--preset--color--main, #1a1a1a) calc(var(--hero-photo-overlay) * 30%), transparent) 100%);
 	}
 
+	/* No overlay: the photo is light enough to carry dark text. */
+	&.hero-photo--overlay-none {
+		background: var(--wp--preset--color--base, #fff);
+		color: var(--wp--preset--color--contrast, #1a1a1a);
+	}
+
+	&.hero-photo--overlay-none::after {
+		display: none;
+	}
+
 	.hero-photo__inner {
 		width: 100%;
 		max-width: var(--wp--style--global--wide-size, 64rem);
@@ -111,6 +121,25 @@
 		color: #fff;
 	}
 
+	/* ─── MIDDLE LEFT STYLE ─── */
+	&.is-style-middle-left {
+		align-items: center;
+
+		.hero-photo__inner {
+			padding-top: 96px;
+			padding-bottom: 96px;
+		}
+
+		/* Narrower than the default: at mid-height the text sits beside the
+		   subject, not under it. Below this width there is no room beside it. */
+		@media (min-width: 1024px) {
+
+			.hero-photo__content {
+				max-width: min(32%, 640px);
+			}
+		}
+	}
+
 	/* ─── CENTERED STYLE ─── */
 	&.is-style-centered {
 		align-items: center;
@@ -142,6 +171,51 @@
 		.hero-photo__inner {
 			padding-top: 96px;
 			padding-bottom: 48px;
+		}
+	}
+
+	/* ─── TEXT BELOW THE PHOTO ───
+	   Up to 1023px, not only on phones: on a tablet the text would still cover
+	   the subject. The text leaves the photo, so it takes the page's own
+	   colours whatever the overlay is. Last in the file, so it wins over the
+	   styles and the phone rules above. */
+	@media (max-width: 1023px) {
+
+		&.hero-photo--stacked {
+			display: block;
+			min-height: 0;
+			background: var(--wp--preset--color--base, #fff);
+			color: var(--wp--preset--color--contrast, #1a1a1a);
+
+			&::after {
+				display: none;
+			}
+
+			.hero-photo__inner {
+				max-width: none;
+				padding: 0;
+			}
+
+			.hero-photo__image {
+				position: static;
+
+				img {
+					height: auto;
+					aspect-ratio: 3 / 2;
+				}
+			}
+
+			.hero-photo__content {
+				max-width: none;
+				padding: 32px var(--wp--preset--spacing--50, 24px) 48px;
+			}
+		}
+	}
+
+	@media (max-width: 600px) {
+
+		&.hero-photo--stacked .hero-photo__image img {
+			aspect-ratio: 4 / 5;
 		}
 	}
 }
