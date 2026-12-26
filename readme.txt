@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.47.1
+Stable tag: 2.48.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -181,7 +181,8 @@ It's WordPress's official frontend reactivity system. The mega menu block uses i
 **Hero Photo Block**
 * Full-bleed photo hero: the photo fills the band edge to edge, with the eyebrow, heading, lead text and buttons over it
 * The photo is a regular Image block, so alt text, responsive sizes and the media library work as usual
-* Light, medium or strong overlay tinted with the theme's dark colour; a Centered style centres the text
+* Light, medium or strong overlay tinted with the theme's dark colour, or none for dark text on a light photo
+* Text bottom left, middle left or centred, and optionally below the photo on phones and tablets
 
 **Load Waterfall Block**
 * Animated network load-time waterfall panel with an LCP marker, for hero sections that need to show off site speed
@@ -257,6 +258,11 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.48.0 =
+* Added: the Hero Photo block can leave out its overlay, for dark text on a light photo.
+* Added: the Hero Photo block can show its text below the photo on phones and tablets instead of over it.
+* Added: a Middle left style for the Hero Photo block. Existing heroes look the same.
 
 = 2.47.1 =
 * Fixed: the thumbnails of the Product Gallery block no longer make the page scroll sideways on phones. They shrink to fit and wrap to a second row when there are many.

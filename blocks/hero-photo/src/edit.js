@@ -4,7 +4,9 @@ import {
 	InnerBlocks,
 	InspectorControls,
 } from '@wordpress/block-editor';
-import { PanelBody, SelectControl } from '@wordpress/components';
+import { PanelBody, SelectControl, ToggleControl } from '@wordpress/components';
+
+import { heroPhotoClassName } from './save';
 
 import './editor.scss';
 
@@ -71,7 +73,7 @@ const TEMPLATE = [
 
 export default function Edit( { attributes, setAttributes } ) {
 	const blockProps = useBlockProps( {
-		className: `wp-block-aludra-hero-photo hero-photo--overlay-${ attributes.overlay }`,
+		className: heroPhotoClassName( attributes ),
 	} );
 
 	return (
@@ -83,11 +85,12 @@ export default function Edit( { attributes, setAttributes } ) {
 						__next40pxDefaultSize
 						label={ __( 'Overlay strength', 'aludra' ) }
 						help={ __(
-							'Darkens the photo so the text stays readable. Check the contrast on the real photo.',
+							'Darkens the photo so the light text stays readable. None leaves the photo as it is and makes the text dark, for light photos. Check the contrast on the real photo.',
 							'aludra'
 						) }
 						value={ attributes.overlay }
 						options={ [
+							{ label: __( 'None', 'aludra' ), value: 'none' },
 							{ label: __( 'Light', 'aludra' ), value: 'light' },
 							{
 								label: __( 'Medium', 'aludra' ),
@@ -99,6 +102,20 @@ export default function Edit( { attributes, setAttributes } ) {
 							},
 						] }
 						onChange={ ( overlay ) => setAttributes( { overlay } ) }
+					/>
+				</PanelBody>
+				<PanelBody title={ __( 'Small screens', 'aludra' ) }>
+					<ToggleControl
+						__nextHasNoMarginBottom
+						label={ __( 'Text below the photo', 'aludra' ) }
+						help={ __(
+							'On phones and tablets, shows the whole photo first and the text under it, on the page background.',
+							'aludra'
+						) }
+						checked={ attributes.stackOnMobile }
+						onChange={ ( stackOnMobile ) =>
+							setAttributes( { stackOnMobile } )
+						}
 					/>
 				</PanelBody>
 			</InspectorControls>
