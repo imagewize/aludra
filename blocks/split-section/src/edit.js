@@ -1,6 +1,6 @@
 import {
 	useBlockProps,
-	InnerBlocks,
+	useInnerBlocksProps,
 	RichText,
 	InspectorControls,
 } from '@wordpress/block-editor';
@@ -41,6 +41,13 @@ export default function Edit( { attributes, setAttributes } ) {
 			.filter( Boolean )
 			.join( ' ' ),
 	} );
+
+	/* Not <InnerBlocks>: that puts two wrapper divs around the panes in the
+	   editor, so the grid would hold one child and stack them. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'split-section__panes', style: panesStyle( mediaWidth ) },
+		{ template: TEMPLATE, templateLock: false, renderAppender: false }
+	);
 
 	return (
 		<>
@@ -135,16 +142,7 @@ export default function Edit( { attributes, setAttributes } ) {
 							) }
 						/>
 					</div>
-					<div
-						className="split-section__panes"
-						style={ panesStyle( mediaWidth ) }
-					>
-						<InnerBlocks
-							template={ TEMPLATE }
-							templateLock={ false }
-							renderAppender={ false }
-						/>
-					</div>
+					<div { ...innerBlocksProps } />
 				</div>
 			</div>
 		</>

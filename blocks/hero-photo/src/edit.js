@@ -1,7 +1,7 @@
 import { __ } from '@wordpress/i18n';
 import {
 	useBlockProps,
-	InnerBlocks,
+	useInnerBlocksProps,
 	InspectorControls,
 } from '@wordpress/block-editor';
 import { PanelBody, SelectControl, ToggleControl } from '@wordpress/components';
@@ -76,6 +76,13 @@ export default function Edit( { attributes, setAttributes } ) {
 		className: heroPhotoClassName( attributes ),
 	} );
 
+	/* Not <InnerBlocks>: that puts two wrapper divs around the photo in the
+	   editor, and the photo would then fill the inner one, not the hero. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'hero-photo__inner' },
+		{ template: TEMPLATE, templateLock: false }
+	);
+
 	return (
 		<>
 			<InspectorControls>
@@ -120,9 +127,7 @@ export default function Edit( { attributes, setAttributes } ) {
 				</PanelBody>
 			</InspectorControls>
 			<div { ...blockProps }>
-				<div className="hero-photo__inner">
-					<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-				</div>
+				<div { ...innerBlocksProps } />
 			</div>
 		</>
 	);
