@@ -4,5 +4,5 @@
 		'wp-block-editor',
 		'wp-blocks'
 	),
-	'version' => '105df7c938d9a761071b'
+	'version' => '5b19229d6f094a24ce68'
 );
