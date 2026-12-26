@@ -8,6 +8,26 @@
  */
 .wp-block-aludra-hero-photo {
 
+	/* Core makes every inner block list `position: relative`. The photo has to
+	   fill the hero, not the text column. */
+	.hero-photo__inner {
+		position: static;
+	}
+
+	/* The editor writes `height: auto` on the image itself, so a photo taller
+	   than the hero would be cropped at the bottom instead of around its
+	   object-position. */
+	.hero-photo__image img {
+		height: 100% !important;
+	}
+
+	@media (max-width: 1023px) {
+
+		&.hero-photo--stacked .hero-photo__image img {
+			height: auto !important;
+		}
+	}
+
 	.hero-photo__image:has(.components-placeholder),
 	.hero-photo__image:has(.block-editor-media-placeholder) {
 		position: relative;
