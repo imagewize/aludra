@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.48.0] - 2026-12-26
+
+### Added
+- **`aludra/hero-photo`: no overlay, for light photos.** The overlay option gains **None**: the photo stays as it is and the text and outline button take the theme's `contrast` colour. Until now even the light overlay darkened the photo, and the text was always light.
+- **`aludra/hero-photo`: text below the photo on small screens.** A new **Text below the photo** switch (`stackOnMobile`, off by default) shows the whole photo first and the text under it on the page background, up to 1023px. Above that the text stays over the photo. It works with every overlay and style.
+- **`aludra/hero-photo`: Middle left style**, with the text at mid-height in a narrower column beside the subject.
+- Existing heroes keep their markup and their look. Dev example `patterns-dev/hero-photo-stacked.php`. Block version 1.1.0.
+
 ## [2.47.1] - 2026-12-24
 
 ### Fixed
