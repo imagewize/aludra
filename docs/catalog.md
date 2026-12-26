@@ -26,7 +26,7 @@ Aviendha palette); `–` means it has none and shows the page behind it.
 | [`aludra/feature-list-grid`](#aludrafeature-list-grid) | aludra-features | – | – | 5 |
 | [`aludra/free-shipping-bar`](#aludrafree-shipping-bar) | aludra-convert | – | – | 1 |
 | [`aludra/hero-banner`](#aludrahero-banner) | aludra-hero | default (default), canvas | main | 7 |
-| [`aludra/hero-photo`](#aludrahero-photo) | aludra-hero | default (default), centered | main | 1 |
+| [`aludra/hero-photo`](#aludrahero-photo) | aludra-hero | default (default), middle-left, centered | main | 2 |
 | [`aludra/hero-split`](#aludrahero-split) | aludra-hero | default (default), night | – | 5 |
 | [`aludra/icon-grid`](#aludraicon-grid) | aludra-features | – | base | 1 |
 | [`aludra/instagram-embed`](#aludrainstagram-embed) | aludra-proof | – | base | 1 |
@@ -268,15 +268,16 @@ Full-width hero with an eyebrow badge, heading, lead text, and dual CTA buttons.
 
 **Hero Photo**
 
-Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Centered style centres it.
+Full-bleed photo hero: the photo fills the band edge to edge, with an overlay and the eyebrow, heading, lead and buttons set over it. Text sits bottom left by default; the Middle left and Centered styles move it. The overlay can be left out for dark text on a light photo, and the text can go below the photo on phones and tablets.
 
-- Styles: `default (default)`, `centered`
+- Styles: `default (default)`, `middle-left`, `centered`
 - Starts on: `main`
 - Parts: `__content`, `__ctas`, `__eyebrow`, `__image`, `__inner`, `__lead`, `__title`
 - Inner blocks: `core/button`, `core/buttons`, `core/group`, `core/heading`, `core/image`, `core/paragraph`
-- Colour slugs read: `base`, `main`, `primary`
+- Colour slugs read: `base`, `contrast`, `main`, `primary`
 - Examples:
   - [`patterns/section-hero-photo.php`](../patterns/section-hero-photo.php) (default)
+  - [`patterns-dev/hero-photo-stacked.php`](../patterns-dev/hero-photo-stacked.php) (middle-left)
 
 ## aludra/hero-split
 
