@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.48.1] - 2026-12-26
+
+### Fixed
+- **`aludra/hero-photo` and `aludra/split-section`: the editor did not show the layout of the front end.** `<InnerBlocks>` puts two wrapper divs around its blocks in the editor. The hero's photo filled the inner wrapper, so it was small and behind the text, and the split section's grid held one child, so its panes were stacked. Both now use `useInnerBlocksProps`, which adds no wrappers. The saved markup and the front end do not change. Block versions 1.1.1 and 1.0.3.
+- `aludra/hero-photo`: the photo keeps its `object-position` crop in the editor, which writes `height: auto` on the image.
+
 ## [2.48.0] - 2026-12-26
 
 ### Added

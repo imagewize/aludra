@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.48.0
+Stable tag: 2.48.1
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -258,6 +258,9 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.48.1 =
+* Fixed: the Hero Photo and Split Section blocks now have the same layout in the editor as on the site. The photo was small and behind the text, and the two panes were stacked. The site itself looks the same.
 
 = 2.48.0 =
 * Added: the Hero Photo block can leave out its overlay, for dark text on a light photo.
