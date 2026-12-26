@@ -1,4 +1,4 @@
-import { useBlockProps, InnerBlocks } from '@wordpress/block-editor';
+import { useBlockProps, useInnerBlocksProps } from '@wordpress/block-editor';
 
 import './editor.scss';
 
@@ -83,11 +83,16 @@ export default function Edit() {
 		className: 'wp-block-aludra-hero-banner',
 	} );
 
+	/* Not <InnerBlocks>: its two wrapper divs in the editor keep the
+	   `> *` rules in style.scss from matching. */
+	const innerBlocksProps = useInnerBlocksProps(
+		{ className: 'hero-banner__content' },
+		{ template: TEMPLATE, templateLock: false }
+	);
+
 	return (
 		<div { ...blockProps }>
-			<div className="hero-banner__content">
-				<InnerBlocks template={ TEMPLATE } templateLock={ false } />
-			</div>
+			<div { ...innerBlocksProps } />
 		</div>
 	);
 }
