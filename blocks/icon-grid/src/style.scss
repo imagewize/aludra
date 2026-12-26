@@ -1,8 +1,8 @@
 /**
  * Frontend + editor styles for aludra/icon-grid.
  *
- * Theme colour presets are referenced with fallbacks so themes that define these
- * slugs keep their palette while any other theme gets neutral defaults.
+ * Theme colour presets are referenced with fallbacks so themes that define
+ * these slugs keep their palette while any other theme gets neutral defaults.
  */
 .wp-block-aludra-icon-grid {
 	background: var(--wp--preset--color--base, #fff);

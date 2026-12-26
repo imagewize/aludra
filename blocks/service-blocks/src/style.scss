@@ -199,6 +199,7 @@
  * responsive overrides in the base block need no variant counterpart.
  */
 .wp-block-aludra-service-blocks.is-style-steps {
+
 	.service-block__num {
 		display: flex !important;
 		align-items: center !important;
@@ -216,11 +217,7 @@
 		   mixed from whatever `primary` resolves to, so the badge stays
 		   correct under twilight and any other style variation. */
 		color: var(--wp--preset--color--primary, #9f1239) !important;
-		background: color-mix(
-			in srgb,
-			var(--wp--preset--color--primary, #9f1239) 12%,
-			transparent
-		) !important;
+		background: color-mix(in srgb, var(--wp--preset--color--primary, #9f1239) 12%, transparent) !important;
 	}
 
 	/* Realigns the body under the title: the numeral column is now
