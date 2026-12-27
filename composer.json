@@ -62,9 +62,9 @@
         ],
         "i18n:compile": [
             "msgfmt --check -o languages/aludra-nl_NL.mo languages/aludra-nl_NL.po",
-            "rm -f languages/*.json",
-            "wp i18n make-json languages/aludra-nl_NL.po --no-purge",
-            "@php -r 'foreach ( glob( \"languages/*.json\" ) as $f ) { $j = json_decode( file_get_contents( $f ), true ); if ( false !== strpos( $j[\"source\"] ?? \"\", \"/src/\" ) ) { unlink( $f ); } }'"
+            "rm -rf languages/.tmp && mkdir languages/.tmp && cp languages/aludra-nl_NL.po languages/.tmp/",
+            "wp i18n make-json languages/.tmp/aludra-nl_NL.po",
+            "@php -r 'array_map( \"unlink\", glob( \"languages/*.json\" ) ); foreach ( glob( \"languages/.tmp/*.json\" ) as $f ) { $j = json_decode( file_get_contents( $f ), true ); false === strpos( $j[\"source\"] ?? \"\", \"/src/\" ) ? rename( $f, \"languages/\" . basename( $f ) ) : unlink( $f ); } unlink( \"languages/.tmp/aludra-nl_NL.po\" ); rmdir( \"languages/.tmp\" );'"
         ]
     }
 }
