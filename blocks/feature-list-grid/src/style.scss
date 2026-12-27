@@ -38,8 +38,8 @@
 
 /* Feature list checkmarks - remove default bullets */
 .wp-block-aludra-feature-list-grid .feature-list-grid__list {
-	list-style: none !important;
-	padding-left: 0 !important;
+	list-style: none;
+	padding-left: 0;
 }
 
 .wp-block-aludra-feature-list-grid .feature-list-grid__list li {
@@ -47,7 +47,7 @@
 	padding-left: 2rem;
 	margin-bottom: 0.75rem;
 	line-height: 1.8;
-	list-style: none !important;
+	list-style: none;
 }
 
 .wp-block-aludra-feature-list-grid .feature-list-grid__list li::before {

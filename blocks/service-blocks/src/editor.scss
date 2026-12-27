@@ -7,13 +7,13 @@
 .wp-block-aludra-service-blocks {
 
 	.service-blocks__list.wp-block-group {
-		display: flex !important;
-		flex-direction: column !important;
-		gap: 2px !important;
+		display: flex;
+		flex-direction: column;
+		gap: 2px;
 	}
 
 	.service-blocks__list.wp-block-group > * {
-		margin-block-start: 0 !important;
+		margin-block-start: 0;
 	}
 
 	.service-block.wp-block-group {
@@ -24,21 +24,21 @@
 	}
 
 	.service-block.wp-block-group > * {
-		margin-block-start: 0 !important;
+		margin-block-start: 0;
 	}
 
 	.service-block__header.wp-block-group {
-		display: flex !important;
-		flex-direction: row !important;
-		align-items: center !important;
-		gap: 16px !important;
+		display: flex;
+		flex-direction: row;
+		align-items: center;
+		gap: 16px;
 	}
 
 	.service-block__header.wp-block-group > * {
-		margin-block-start: 0 !important;
+		margin-block-start: 0;
 	}
 
 	.service-block__body.wp-block-group > * {
-		margin-block-start: 0 !important;
+		margin-block-start: 0;
 	}
 }

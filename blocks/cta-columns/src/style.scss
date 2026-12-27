@@ -99,6 +99,9 @@
 		padding: 3rem 0; /* Vertical only - horizontal handled by WordPress */
 	}
 
+	/* The `!important` below is needed: the patterns set these paddings and
+	   font sizes inline or through preset classes. */
+
 	/* Adjust card padding on mobile (internal padding is fine) */
 	.cta-columns__cards .wp-block-column {
 		padding: 2rem 1.5rem !important;

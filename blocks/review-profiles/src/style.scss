@@ -24,35 +24,35 @@
 	}
 
 	.review-profiles__content > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── TITLE ─── */
 	.review-profiles__title {
 		color: inherit;
 		font-size: clamp(1.5rem, 3.5vw, 2rem);
-		margin-bottom: 40px !important;
+		margin-bottom: 40px;
 	}
 
 	/* ─── GRID ─── */
 	.review-profiles__grid {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(3, 1fr);
 		gap: 32px;
 	}
 
 	.review-profiles__grid > .wp-block-group {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* ─── ITEM ─── */
 	.review-profiles__item {
-		gap: 16px !important;
+		gap: 16px;
 	}
 
-	.review-profiles__avatar {
-		margin: 0 auto !important;
+	.review-profiles__item > .review-profiles__avatar {
+		margin: 0 auto;
 	}
 
 	.review-profiles__avatar img {
@@ -119,9 +119,9 @@
 	   float to the middle of the card. */
 	.review-profiles__item {
 		position: relative;
-		gap: 0 !important;
-		justify-content: flex-start !important;
-		align-items: flex-start !important;
+		gap: 0;
+		justify-content: flex-start;
+		align-items: flex-start;
 		background: var(--wp--preset--color--base, #faf7f2);
 		border: 1px solid var(--wp--preset--color--border-light, #e5ded2);
 		border-radius: 12px;

@@ -21,7 +21,7 @@
 	}
 
 	.about-section__content > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── TITLE ─── */
@@ -30,7 +30,7 @@
 		font-size: clamp(1.5rem, 3.5vw, 2rem);
 		font-weight: 400;
 		line-height: 1.3;
-		margin-bottom: 24px !important;
+		margin-bottom: 24px;
 	}
 
 	/* ─── LEAD / CLOSING ─── */
@@ -39,20 +39,20 @@
 		color: inherit;
 		font-size: 1.1rem;
 		line-height: 1.6;
-		margin-bottom: 24px !important;
+		margin-bottom: 24px;
 	}
 
 	.about-section__list-intro {
 		color: inherit;
 		font-size: 1.1rem;
-		margin-bottom: 8px !important;
+		margin-bottom: 8px;
 	}
 
 	/* ─── OFFER LIST ─── */
 	.about-section__list {
 		color: inherit;
 		font-size: 1.1rem;
-		margin-bottom: 24px !important;
+		margin-bottom: 24px;
 		padding-left: 1.2em;
 	}
 

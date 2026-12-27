@@ -199,13 +199,13 @@
 		}
 
 		.faq-questions-column {
-			flex-basis: 100% !important;
+			flex-basis: 100%;
 			width: 100%;
 			padding-right: 0; /* Remove extra padding on mobile */
 		}
 
 		.faq-content-column {
-			flex-basis: 100% !important;
+			flex-basis: 100%;
 			width: 100%;
 			display: none; /* Hide on mobile - accordion uses cloned content */
 		}
@@ -242,13 +242,13 @@
 		}
 
 		.faq-questions-column {
-			flex-basis: 100% !important;
+			flex-basis: 100%;
 			width: 100%;
 			padding-right: 0;
 		}
 
 		.faq-content-column {
-			flex-basis: 100% !important;
+			flex-basis: 100%;
 			width: 100%;
 			display: none;
 		}

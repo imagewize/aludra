@@ -8,9 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
-- **Themes can restyle five blocks without `!important`** (#103). `feature-cards`, `hero-banner`, `icon-grid`, `photo-grid` and `cta-banner` no longer mark their styles `!important`, so a theme rule with higher specificity now wins. The only exception on the front end is the radius and padding of the stacked hero search on phones, which has to beat inline styles.
+- **Themes can restyle 17 blocks with fewer or no `!important`** (#103). The blocks are `about`, `cta-banner`, `faq-tabs`, `feature-cards`, `feature-list-grid`, `hero-banner`, `hero-photo`, `hero-split`, `icon-grid`, `photo-grid`, `pricing-tiers`, `review-profiles`, `service-blocks`, `service-intro`, `services-block`, `testimonial-grid` and `trust-bar`. A theme rule with higher specificity now wins.
+  - Kept where it has to beat inline styles, preset classes or editor styles: the stacked hero search and the `cta-columns` sizes on phones, and the `hero-banner` and `hero-photo` image rules in the editor.
   - A colour, size or spacing picked in the editor on an inner block now applies where the block's `!important` used to override it.
   - A theme that already overrides these blocks with `!important` keeps working.
+  - `carousel` and `mega-menu` are unchanged.
 
 ## [2.48.3] - 2026-12-26
 
