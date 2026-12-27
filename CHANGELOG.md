@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **Themes can restyle five blocks without `!important`** (#103). `feature-cards`, `hero-banner`, `icon-grid`, `photo-grid` and `cta-banner` no longer mark their styles `!important`, so a theme rule with higher specificity now wins. The only exception on the front end is the radius and padding of the stacked hero search on phones, which has to beat inline styles.
+  - A colour, size or spacing picked in the editor on an inner block now applies where the block's `!important` used to override it.
+  - A theme that already overrides these blocks with `!important` keeps working.
+
 ## [2.48.3] - 2026-12-26
 
 ### Fixed

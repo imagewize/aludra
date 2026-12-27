@@ -17,56 +17,56 @@
 
 	/* Reset WP flow layout margin on direct children */
 	.icon-grid__inner > * {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* Section header */
 	.icon-grid__label {
-		display: inline-block !important;
-		font-size: 11px !important;
-		font-weight: 700 !important;
-		letter-spacing: 0.12em !important;
-		text-transform: uppercase !important;
-		color: var(--wp--preset--color--terracotta, var(--wp--preset--color--primary, #9f1239)) !important;
-		margin-bottom: 12px !important;
-		line-height: 1.4 !important;
+		display: inline-block;
+		font-size: 11px;
+		font-weight: 700;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		color: var(--wp--preset--color--terracotta, var(--wp--preset--color--primary, #9f1239));
+		margin-bottom: 12px;
+		line-height: 1.4;
 	}
 
 	.icon-grid__title {
-		font-size: clamp(1.6rem, 3.5vw, 2.2rem) !important;
-		line-height: 1.2 !important;
-		color: var(--wp--preset--color--main, #0e0e0e) !important;
-		margin-bottom: 16px !important;
+		font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+		line-height: 1.2;
+		color: var(--wp--preset--color--main, #0e0e0e);
+		margin-bottom: 16px;
 	}
 
 	.icon-grid__lead {
-		font-size: 1.05rem !important;
-		color: var(--wp--preset--color--main-accent, #78716c) !important;
+		font-size: 1.05rem;
+		color: var(--wp--preset--color--main-accent, #78716c);
 		max-width: 560px;
-		line-height: 1.8 !important;
-		margin-bottom: 48px !important;
-		font-weight: 300 !important;
+		line-height: 1.8;
+		margin-bottom: 48px;
+		font-weight: 300;
 	}
 
 	/* Grid container */
 	.icon-grid__grid {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
 		gap: 16px;
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	.icon-grid__grid > .wp-block-group {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* Individual item card */
 	.icon-grid__item {
-		display: flex !important;
-		align-items: center !important;
-		gap: 12px !important;
+		display: flex;
+		align-items: center;
+		gap: 12px;
 		padding: 18px 20px;
 		background: var(--wp--preset--color--tertiary, #fafaf8);
 		border: 1px solid rgba(0, 0, 0, 0.08);
@@ -80,8 +80,8 @@
 	}
 
 	.icon-grid__item > * {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* Icon wrapper */
@@ -105,10 +105,10 @@
 
 	/* Item text */
 	.icon-grid__text {
-		font-size: 14px !important;
-		color: var(--wp--preset--color--main, #2d2d2d) !important;
-		line-height: 1.5 !important;
-		font-weight: 400 !important;
+		font-size: 14px;
+		color: var(--wp--preset--color--main, #2d2d2d);
+		line-height: 1.5;
+		font-weight: 400;
 		align-self: center;
 	}
 

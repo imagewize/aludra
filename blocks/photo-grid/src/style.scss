@@ -21,19 +21,19 @@
 	}
 
 	.photo-grid__content > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── TITLE + LEAD ─── */
 	.photo-grid__title {
 		color: inherit;
 		font-size: clamp(1.5rem, 3.5vw, 2rem);
-		margin-bottom: 8px !important;
+		margin-bottom: 8px;
 	}
 
 	.photo-grid__lead {
 		color: var(--wp--preset--color--secondary, #57534e);
-		margin-bottom: 32px !important;
+		margin-bottom: 32px;
 	}
 
 	/*
@@ -44,21 +44,21 @@
 	 * of photos rather than a set of separate cards.
 	 */
 	.photo-grid__grid {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(3, 1fr);
 		gap: 4px;
 	}
 
 	.photo-grid__grid > * {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* ─── PHOTO ───
 	 * `aspect-ratio` forces the square regardless of the uploaded image's own
 	 * proportions; `object-fit: cover` crops rather than distorts. */
 	.photo-grid__photo {
-		margin: 0 !important;
+		margin: 0;
 	}
 
 	.photo-grid__photo img {
