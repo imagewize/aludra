@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-26T01:26:30+00:00\n"
-"Project-Id-Version: Aludra 2.47.1\n"
+"POT-Creation-Date: 2026-12-27T02:58:41+00:00\n"
+"Project-Id-Version: Aludra 2.49.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/aludra\n"
 "X-Domain: aludra\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -1149,28 +1149,28 @@ msgstr ""
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:192
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:596
+#: blocks/testimonial-grid/src/edit.js:606
 msgid "Arrow Color"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:198
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:602
+#: blocks/testimonial-grid/src/edit.js:612
 msgid "Arrow Background"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:205
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:609
+#: blocks/testimonial-grid/src/edit.js:619
 msgid "Arrow Hover Color"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:212
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:616
+#: blocks/testimonial-grid/src/edit.js:626
 msgid "Arrow Hover Background"
 msgstr ""
 
@@ -1212,7 +1212,7 @@ msgstr ""
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:283
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:650
+#: blocks/testimonial-grid/src/edit.js:660
 msgid "Slides to Scroll"
 msgstr ""
 
@@ -1273,28 +1273,28 @@ msgstr ""
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:378
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:718
+#: blocks/testimonial-grid/src/edit.js:728
 msgid "Autoplay"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:386
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:726
+#: blocks/testimonial-grid/src/edit.js:736
 msgid "Autoplay Speed (ms)"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:402
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:711
+#: blocks/testimonial-grid/src/edit.js:721
 msgid "Infinite Loop"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:409
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:659
+#: blocks/testimonial-grid/src/edit.js:669
 msgid "Animation Speed (ms)"
 msgstr ""
 
@@ -1336,14 +1336,14 @@ msgstr ""
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:460
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:683
+#: blocks/testimonial-grid/src/edit.js:693
 msgid "Show Arrows"
 msgstr ""
 
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:467
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:690
+#: blocks/testimonial-grid/src/edit.js:700
 msgid "Show Dots"
 msgstr ""
 
@@ -1424,7 +1424,7 @@ msgstr ""
 #: blocks/carousel/build/index.js:1
 #: blocks/carousel/src/edit.js:572
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:93
+#: blocks/hero-photo/src/edit.js:100
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:41
 msgid "None"
@@ -1520,54 +1520,54 @@ msgid "Competitor"
 msgstr ""
 
 #: blocks/comparison-row/build/index.js:1
-#: blocks/comparison-row/src/edit.js:33
+#: blocks/comparison-row/src/edit.js:42
 msgid "Filter category"
 msgstr ""
 
 #: blocks/comparison-row/build/index.js:1
-#: blocks/comparison-row/src/edit.js:35
+#: blocks/comparison-row/src/edit.js:44
 msgid "Category"
 msgstr ""
 
 #: blocks/comparison-row/build/index.js:1
-#: blocks/comparison-row/src/edit.js:36
+#: blocks/comparison-row/src/edit.js:45
 msgid "Which filter pill reveals this row. Reuse the exact same spelling across rows that should share a pill — case and wording must match. Leave blank and the row only ever shows under \"Full Spectrum\"."
 msgstr ""
 
 #: blocks/comparison-row/build/index.js:1
-#: blocks/comparison-row/src/edit.js:58
+#: blocks/comparison-row/src/edit.js:67
 msgid "PARAMETER"
 msgstr ""
 
 #: blocks/comparison-row/build/index.js:1
-#: blocks/comparison-row/src/edit.js:68
+#: blocks/comparison-row/src/edit.js:77
 msgid "key.name (optional)"
 msgstr ""
 
 #: blocks/comparison-table/build/index.js:1
 #: blocks/comparison-table/src/edit.js:87
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:27
+#: blocks/spine-section/src/edit.js:35
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:48
+#: blocks/split-section/src/edit.js:55
 msgid "Section"
 msgstr ""
 
 #: blocks/comparison-table/build/index.js:1
 #: blocks/comparison-table/src/edit.js:89
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:29
+#: blocks/spine-section/src/edit.js:37
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:77
+#: blocks/split-section/src/edit.js:84
 msgid "Tinted background"
 msgstr ""
 
 #: blocks/comparison-table/build/index.js:1
 #: blocks/comparison-table/src/edit.js:90
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:30
+#: blocks/spine-section/src/edit.js:38
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:78
+#: blocks/split-section/src/edit.js:85
 msgid "Alternate sections use a tint so consecutive sections read as separate bands."
 msgstr ""
 
@@ -1579,9 +1579,9 @@ msgstr ""
 #: blocks/comparison-table/build/index.js:1
 #: blocks/comparison-table/src/edit.js:123
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:63
+#: blocks/spine-section/src/edit.js:71
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:122
+#: blocks/split-section/src/edit.js:129
 msgid "Section heading"
 msgstr ""
 
@@ -1596,49 +1596,49 @@ msgid "Filter pills are built on the front end from each row’s category, and e
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:335
+#: blocks/cta-columns/src/edit.js:340
 msgid "Appearance Settings"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:337
+#: blocks/cta-columns/src/edit.js:342
 msgid "Section Background Color"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:341
+#: blocks/cta-columns/src/edit.js:346
 msgid "Default (White/Transparent)"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:348
+#: blocks/cta-columns/src/edit.js:353
 msgid "Light Gray"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:352
+#: blocks/cta-columns/src/edit.js:357
 msgid "Light Blue"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:355
+#: blocks/cta-columns/src/edit.js:360
 msgid "Dark"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:360
+#: blocks/cta-columns/src/edit.js:365
 msgid "Choose the background color for the entire CTA section (cards remain dark blue)"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:366
+#: blocks/cta-columns/src/edit.js:371
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:88
+#: blocks/split-section/src/edit.js:95
 msgid "Reveal on scroll"
 msgstr ""
 
 #: blocks/cta-columns/build/index.js:1
-#: blocks/cta-columns/src/edit.js:371
+#: blocks/cta-columns/src/edit.js:376
 msgid "Fade and slide the section into view as it enters the viewport."
 msgstr ""
 
@@ -1767,51 +1767,51 @@ msgid "Leave at 0 to use the minimum order amount of the free shipping method in
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:82
+#: blocks/hero-photo/src/edit.js:89
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/LayoutPicker.jsx:31
 msgid "Overlay"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:86
+#: blocks/hero-photo/src/edit.js:93
 msgid "Overlay strength"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:87
+#: blocks/hero-photo/src/edit.js:94
 msgid "Darkens the photo so the light text stays readable. None leaves the photo as it is and makes the text dark, for light photos. Check the contrast on the real photo."
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:94
+#: blocks/hero-photo/src/edit.js:101
 msgid "Light"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:96
+#: blocks/hero-photo/src/edit.js:103
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/components/StylePanel.jsx:53
 msgid "Medium"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:100
+#: blocks/hero-photo/src/edit.js:107
 msgid "Strong"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:107
+#: blocks/hero-photo/src/edit.js:114
 msgid "Small screens"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:110
+#: blocks/hero-photo/src/edit.js:117
 msgid "Text below the photo"
 msgstr ""
 
 #: blocks/hero-photo/build/index.js:1
-#: blocks/hero-photo/src/edit.js:111
+#: blocks/hero-photo/src/edit.js:118
 msgid "On phones and tablets, shows the whole photo first and the text under it, on the page background."
 msgstr ""
 
@@ -2289,9 +2289,9 @@ msgstr ""
 #: blocks/mega-menu/build/index.js:1
 #: blocks/mega-menu/src/edit.js:152
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:53
+#: blocks/spine-section/src/edit.js:61
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:112
+#: blocks/split-section/src/edit.js:119
 msgid "Label"
 msgstr ""
 
@@ -2635,37 +2635,37 @@ msgid "Optional HTML ID for this slide"
 msgstr ""
 
 #: blocks/spine-section/build/index.js:1
-#: blocks/spine-section/src/edit.js:73
+#: blocks/spine-section/src/edit.js:81
 msgid "One-line aside (optional)"
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:50
+#: blocks/split-section/src/edit.js:57
 msgid "Media on the right"
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:51
+#: blocks/split-section/src/edit.js:58
 msgid "Swaps the two panes. The header stays centred either way."
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:61
+#: blocks/split-section/src/edit.js:68
 msgid "Media width"
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:62
+#: blocks/split-section/src/edit.js:69
 msgid "Share of the row given to the media pane. Both panes stack on narrow screens regardless."
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:89
+#: blocks/split-section/src/edit.js:96
 msgid "The two panes travel in from opposite sides as the section enters the viewport. Front end only; respects reduced-motion."
 msgstr ""
 
 #: blocks/split-section/build/index.js:1
-#: blocks/split-section/src/edit.js:132
+#: blocks/split-section/src/edit.js:139
 msgid "One-line lead (optional)"
 msgstr ""
 
@@ -2805,37 +2805,37 @@ msgid "Describe the drawing if it carries meaning. Leave empty for a decorative 
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:583
+#: blocks/testimonial-grid/src/edit.js:584
 msgid "Click plus (+) to add testimonial cards"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:633
+#: blocks/testimonial-grid/src/edit.js:643
 msgid "Carousel Settings"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:637
+#: blocks/testimonial-grid/src/edit.js:647
 msgid "Slides to Show (Desktop)"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:644
+#: blocks/testimonial-grid/src/edit.js:654
 msgid "Number of cards visible at once on desktop when carousel is active (4+ cards)"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:669
+#: blocks/testimonial-grid/src/edit.js:679
 msgid "Card Spacing (px)"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:677
+#: blocks/testimonial-grid/src/edit.js:687
 msgid "Space between slides in carousel mode"
 msgstr ""
 
 #: blocks/testimonial-grid/build/index.js:1
-#: blocks/testimonial-grid/src/edit.js:698
+#: blocks/testimonial-grid/src/edit.js:708
 msgid "Dots Bottom Spacing"
 msgstr ""
 

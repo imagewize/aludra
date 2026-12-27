@@ -5,7 +5,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [2.49.0] - 2026-12-27
 
 ### Changed
 - **Themes can restyle 17 blocks with fewer or no `!important`** (#103). The blocks are `about`, `cta-banner`, `faq-tabs`, `feature-cards`, `feature-list-grid`, `hero-banner`, `hero-photo`, `hero-split`, `icon-grid`, `photo-grid`, `pricing-tiers`, `review-profiles`, `service-blocks`, `service-intro`, `services-block`, `testimonial-grid` and `trust-bar`. A theme rule with higher specificity now wins.

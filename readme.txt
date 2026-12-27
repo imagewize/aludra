@@ -4,7 +4,7 @@ Tags: patterns, page-builder, blocks, sections, landing-page
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 2.48.3
+Stable tag: 2.49.0
 License: GPL v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -258,6 +258,9 @@ Each block follows standard WordPress block structure:
 5. FAQ section with the first answer expanded
 
 == Changelog ==
+
+= 2.49.0 =
+* Changed: themes can restyle 17 blocks without !important. The blocks look the same, but a theme rule with higher specificity now wins, and a colour, size or spacing picked on an inner block now applies where the block used to override it.
 
 = 2.48.3 =
 * Fixed: About, Contact Section, CTA Columns, Feature List Grid and Hero Banner have the same layout and colors in the editor as on the site. The site itself looks the same.
