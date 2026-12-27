@@ -25,13 +25,13 @@
 	}
 
 	.hero-split__inner > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── CONTENT ─── */
 	.hero-split__content {
 		flex: 1 1 380px;
-		gap: 20px !important;
+		gap: 20px;
 	}
 
 	/* Small caps kicker above the H1, with an accent dot marker. */
@@ -76,7 +76,7 @@
 	}
 
 	.hero-split__ctas.wp-block-buttons {
-		margin-top: 8px !important;
+		margin-top: 8px;
 	}
 
 	/* Directional arrow + lift on the primary CTA. `currentColor` (via CSS
@@ -146,7 +146,7 @@
 	}
 
 	.hero-split__image {
-		margin: 0 !important;
+		margin: 0;
 	}
 
 	.hero-split__image img {

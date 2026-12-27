@@ -18,7 +18,7 @@
 	/* Section header */
 	.feature-cards__header {
 		text-align: center;
-		margin-bottom: 56px !important;
+		margin-bottom: 56px;
 	}
 
 	.feature-cards__eyebrow {
@@ -27,36 +27,36 @@
 		font-weight: 800;
 		letter-spacing: 3px;
 		text-transform: uppercase;
-		color: var(--wp--preset--color--primary, #9f1239) !important;
-		margin-bottom: 12px !important;
+		color: var(--wp--preset--color--primary, #9f1239);
+		margin-bottom: 12px;
 	}
 
 	.feature-cards__header h2 {
 		font-size: clamp(1.75rem, 3vw, 2.25rem);
 		font-weight: 800;
-		color: var(--wp--preset--color--main, #1a1a1a) !important;
+		color: var(--wp--preset--color--main, #1a1a1a);
 		line-height: 1.2;
-		margin-bottom: 14px !important;
+		margin-bottom: 14px;
 	}
 
 	.feature-cards__lead {
 		font-size: 1.05rem;
-		color: var(--wp--preset--color--main-accent, #78716c) !important;
+		color: var(--wp--preset--color--main-accent, #78716c);
 		line-height: 1.8;
 		max-width: 520px;
-		margin: 0 auto !important;
+		margin: 0 auto;
 	}
 
 	/* Cards grid */
 	.feature-cards__grid {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 		gap: 20px;
 	}
 
 	/* Suppress is-layout-flow margin on grid children */
 	.feature-cards__grid > .wp-block-group {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* Individual card.
@@ -68,7 +68,7 @@
 		background: var(--aludra-band-card, var(--wp--preset--color--base, #fff));
 		border: 1px solid rgba(0, 0, 0, 0.08);
 		border-radius: 10px;
-		padding: 32px 28px !important;
+		padding: 32px 28px;
 
 		/* The card is a vertical flex layout, so core applies the *theme's*
 		   block gap between icon, heading and paragraph — which then stacks on
@@ -109,7 +109,7 @@
 		height: 52px;
 		background: var(--wp--preset--color--primary-accent, #fde8ec);
 		border-radius: 12px;
-		margin-bottom: 18px !important;
+		margin-bottom: 18px;
 		flex-shrink: 0;
 	}
 
@@ -123,17 +123,17 @@
 	.feature-card h4 {
 		font-size: 0.95rem;
 		font-weight: 700;
-		color: var(--wp--preset--color--main, #1a1a1a) !important;
-		margin-bottom: 10px !important;
+		color: var(--wp--preset--color--main, #1a1a1a);
+		margin-bottom: 10px;
 		line-height: 1.3;
 	}
 
 	/* Card paragraph */
 	.feature-card p {
 		font-size: 0.875rem;
-		color: var(--wp--preset--color--main-accent, #78716c) !important;
+		color: var(--wp--preset--color--main-accent, #78716c);
 		line-height: 1.7;
-		margin: 0 !important;
+		margin: 0;
 	}
 
 	@media (max-width: 640px) {

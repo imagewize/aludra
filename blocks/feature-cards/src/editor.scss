@@ -7,7 +7,7 @@
  */
 .wp-block-aludra-feature-cards {
 	.feature-cards__grid.wp-block-group {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
 		gap: 20px;
 
@@ -17,6 +17,6 @@
 	}
 
 	.feature-cards__grid.wp-block-group > * {
-		margin-block-start: 0 !important;
+		margin-block-start: 0;
 	}
 }

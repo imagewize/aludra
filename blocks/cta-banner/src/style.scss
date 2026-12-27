@@ -36,7 +36,7 @@
 	}
 
 	.cta-banner__content > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── TITLE ─── */
@@ -45,7 +45,7 @@
 		font-size: clamp(1.75rem, 4vw, 2.5rem);
 		font-weight: 700;
 		line-height: 1.2;
-		margin-bottom: 20px !important;
+		margin-bottom: 20px;
 	}
 
 	/* ─── LEAD ─── */
@@ -54,7 +54,7 @@
 		opacity: 0.9;
 		font-size: 1.1rem;
 		max-width: 640px;
-		margin: 0 auto 32px !important;
+		margin: 0 auto 32px;
 		line-height: 1.6;
 	}
 

@@ -20,16 +20,16 @@
 	}
 
 	.services-block__inner > * {
-		margin-top: 0 !important;
+		margin-top: 0;
 	}
 
 	/* ─── HEADER ─── */
 	.services-block__header {
-		margin-bottom: 40px !important;
+		margin-bottom: 40px;
 	}
 
 	.services-block__header .wp-block-heading {
-		margin-bottom: 12px !important;
+		margin-bottom: 12px;
 	}
 
 	.services-block__lead {
@@ -40,14 +40,14 @@
 
 	/* ─── GRID ─── */
 	.services-block__grid {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: repeat(2, 1fr);
 		gap: 24px;
 	}
 
 	.services-block__grid > .wp-block-group {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* ─── CARD ─── */
@@ -56,12 +56,12 @@
 		border-radius: 12px;
 		padding: 24px;
 		box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
-		gap: 16px !important;
+		gap: 16px;
 	}
 
 	.services-block__card > * {
-		margin-top: 0 !important;
-		margin-bottom: 0 !important;
+		margin-top: 0;
+		margin-bottom: 0;
 	}
 
 	/* Icon badge */
@@ -82,12 +82,12 @@
 
 	/* Content column */
 	.services-block__content {
-		gap: 8px !important;
+		gap: 8px;
 	}
 
 	.services-block__content .wp-block-heading {
 		font-size: 1.05rem;
-		color: var(--wp--preset--color--main, #1a1a1a) !important;
+		color: var(--wp--preset--color--main, #1a1a1a);
 	}
 
 	.services-block__content p {
@@ -104,7 +104,7 @@
 		}
 
 		.services-block__card {
-			flex-wrap: wrap !important;
+			flex-wrap: wrap;
 		}
 	}
 }
@@ -140,7 +140,7 @@
 	}
 
 	.services-block__header {
-		margin-bottom: 2rem !important;
+		margin-bottom: 2rem;
 	}
 
 	/* The index is a CSS counter rather than an authored `01`/`02` span, so it
@@ -156,9 +156,9 @@
 	}
 
 	.services-block__card {
-		display: grid !important;
+		display: grid;
 		grid-template-columns: auto 1fr auto;
-		gap: 1.25rem !important;
+		gap: 1.25rem;
 		align-items: start;
 		background: transparent;
 		border-radius: 0;
@@ -189,8 +189,8 @@
 	}
 
 	.services-block__icon img {
-		width: 34px !important;
-		height: 34px !important;
+		width: 34px;
+		height: 34px;
 	}
 
 	.services-block__content .wp-block-heading {

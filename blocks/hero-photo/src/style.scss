@@ -58,7 +58,7 @@
 		position: absolute;
 		inset: 0;
 		z-index: -2;
-		margin: 0 !important;
+		margin: 0;
 		max-width: none;
 
 		img {
@@ -75,7 +75,7 @@
 		max-width: 640px;
 
 		> * {
-			margin-top: 0 !important;
+			margin-top: 0;
 		}
 	}
 
@@ -86,14 +86,14 @@
 		text-transform: uppercase;
 		color: inherit;
 		opacity: 0.85;
-		margin-bottom: 16px !important;
+		margin-bottom: 16px;
 	}
 
 	.hero-photo__title {
 		font-size: clamp(2.2rem, 5.5vw, 3.6rem);
 		line-height: 1.1;
 		color: inherit;
-		margin-bottom: 20px !important;
+		margin-bottom: 20px;
 	}
 
 	.hero-photo__lead {
@@ -102,7 +102,7 @@
 		color: inherit;
 		opacity: 0.9;
 		max-width: 540px;
-		margin-bottom: 32px !important;
+		margin-bottom: 32px;
 	}
 
 	/* ─── CTA BUTTONS ─── */
